@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { brands, yuan } from '../../utils/site';
+import { monthlyPlans, oneTimePlans, perGb } from '../../utils/plans';
+const tiers = [
+  { name: '≤150GB/月', test: (g: number) => g <= 150 },
+  { name: '151–500GB/月', test: (g: number) => g > 150 && g <= 500 },
+  { name: '501GB–1TB/月', test: (g: number) => g > 500 && g <= 1024 },
+  { name: '>1TB/月', test: (g: number) => g > 1024 },
+];
+---
+<BaseLayout title="V2Ray机场价格对比：20家套餐月付、年付与流量" description="V2Ray机场价格中心：汇总20家机场套餐的最低记录月付、年付与年付折月，按流量档位比较每GB成本，并标注历史限时价与一次性总量包，价格均为历史公开档案标价。" crumbs={[{ name: '套餐价格', href: '/pricing/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Pricing Research</span>
+      <h1>V2Ray机场套餐价格中心</h1>
+      <div class="notice" style="max-width:900px">价格来自 2026-12-01 核实的历史公开档案，不是实时售价，未叠加优惠码。年付折月 = 年付总价 ÷ 12，需一次付清，<strong>不能按该价格按月购买</strong>。一次性总量包不可视为月流量。</div>
+      <div class="grid grid-3" style="margin:22px 0">
+        <a class="card link-card" href="/pricing/value/"><div class="kicker">VALUE</div><h2 style="font-size:20px">性价比对比</h2><p class="muted small mb0">按每GB成本与长周期折算比较。</p></a>
+        <a class="card link-card" href="/pricing/pay-as-you-go/"><div class="kicker">PAY AS YOU GO</div><h2 style="font-size:20px">按量付费与一次性流量包</h2><p class="muted small mb0">不限时总量包与月付的区别。</p></a>
+        <a class="card link-card" href="/airports/budget/"><div class="kicker">BUDGET</div><h2 style="font-size:20px">便宜机场</h2><p class="muted small mb0">低月付与低年付档位汇总。</p></a>
+        <a class="card link-card" href="/pricing/monthly/"><div class="kicker">MONTHLY</div><h2 style="font-size:20px">月付套餐比较</h2><p class="muted small mb0">{monthlyPlans.length} 个月付周期套餐，可按价格、流量、每GB成本排序。</p></a>
+        <a class="card link-card" href="/pricing/annual/"><div class="kicker">YEARLY</div><h2 style="font-size:20px">年付套餐比较</h2><p class="muted small mb0">含年付折月与一次付清说明。</p></a>
+        <a class="card link-card" href="/deals/"><div class="kicker">COUPONS</div><h2 style="font-size:20px">优惠码中心</h2><p class="muted small mb0">20个优惠码及适用范围。</p></a>
+      </div>
+      <h2>20家最低记录价格总览</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>“限时”标记为历史限时价，不保证在售。年付折月需一次付清。</caption>
+          <thead><tr><th>#</th><th>品牌</th><th class="num">最低月付</th><th>月付档流量</th><th class="num">最低年付</th><th class="num">年付折月</th></tr></thead>
+          <tbody>
+            {brands.map((b) => (
+              <tr>
+                <td class="num">{String(b.order).padStart(2, '0')}</td>
+                <td class="nowrap"><a href={`/brands/${b.slug}/#pricing`}>{b.name}</a></td>
+                <td class="num">{yuan(b.minMonthly.price)}{b.historicalPriceFlags.some((f) => f.includes('限时')) && <span class="flag-hist"> 限时</span>}</td>
+                <td>{b.minMonthly.plan} · {b.minMonthly.traffic}</td>
+                <td class="num">{yuan(b.minYearly.price)}</td>
+                <td class="num">{yuan(b.minYearly.perMonth)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="margin-top:36px">机场流量套餐比较（按月流量档位）</h2>
+      <p class="muted">每个档位列出月付价格最低的 5 个周期套餐，并计算每GB月成本，便于对比“流量套餐”的性价比。</p>
+      <div class="grid grid-2">
+        {tiers.map((t) => {
+          const list = monthlyPlans.filter((x) => x.plan.traffic.gb && t.test(x.plan.traffic.gb)).sort((a, b) => a.plan.prices.monthly!.value - b.plan.prices.monthly!.value).slice(0, 5);
+          return (
+            <div class="card">
+              <h3>{t.name}</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>品牌 · 套餐</th><th>流量</th><th class="num">月付</th><th class="num">元/GB</th></tr></thead>
+                  <tbody>{list.map((x) => <tr><td><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a> · {x.plan.name}</td><td class="nowrap">{x.plan.traffic.raw}</td><td class="num">{yuan(x.plan.prices.monthly!.value, x.plan.prices.monthly!.from)}</td><td class="num">{perGb(x.plan.prices.monthly!.value, x.plan.traffic.gb)}</td></tr>)}</tbody>
+                </table>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      <h2 style="margin-top:36px">一次性总量包</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>一次性包为总量额度，通常不限时，不可与月流量直接比较；部分品牌一次性包有设备数限制（如浪网）。</caption>
+          <thead><tr><th>品牌</th><th>套餐</th><th>总量</th><th class="num">价格</th><th class="num">元/GB</th></tr></thead>
+          <tbody>{oneTimePlans.map((x) => <tr><td class="nowrap"><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a></td><td>{x.plan.name}</td><td class="nowrap">{x.plan.traffic.raw}</td><td class="num">{yuan(x.plan.prices.oneTime!.value)}</td><td class="num">{perGb(x.plan.prices.oneTime!.value, x.plan.traffic.gb)}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="muted small" style="margin-top:18px">预算建议见 <a href="/guides/budget/">预算指南</a>；自行计算请用 <a href="/tools/pricing-calculator/">套餐计算器</a> 与 <a href="/tools/traffic-calculator/">流量计算器</a>。</p>
+    </div>
+  </section>
+</BaseLayout>

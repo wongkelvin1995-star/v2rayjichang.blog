@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+import { brands } from '../../utils/site';
+---
+<BaseLayout title="VMess与VLESS协议查询：20家机场协议资料检索工具" description="VMess与VLESS协议查询工具：检索20家机场资料中的VMess、VLESS、Shadowsocks、Trojan、AnyTLS记录与证据类型。只查询已有品牌资料，不测试或扫描任何服务器。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '协议查询', href: '/tools/protocol-check/' }]}>
+  <ToolData />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>VMess与VLESS协议资料查询</h1>
+      <p class="muted" style="max-width:860px">本工具只检索本站品牌资料库中的协议记录（核实 2026-12-01），<strong>不会连接、测试或扫描任何服务器</strong>，也无法判断某个订阅的实际协议。查到记录也需注意证据类型：历史样本、品牌宣传、公开教程或第三方记录都不等于当前所有套餐可用。</p>
+      <form class="card" id="pc-form" style="margin:16px 0" onsubmit="return false">
+        <div class="form-grid">
+          <label class="field">协议
+            <select id="pc-proto">
+              <option value="VMess">VMess</option><option value="VLESS" selected>VLESS</option><option value="SS">Shadowsocks</option><option value="Trojan">Trojan</option><option value="AnyTLS">AnyTLS</option>
+            </select>
+          </label>
+          <label class="field">品牌
+            <select id="pc-brand"><option value="">全部20家</option>{brands.map((b) => <option value={b.slug}>{b.displayName}</option>)}</select>
+          </label>
+        </div>
+      </form>
+      <p id="pc-sum" aria-live="polite"></p>
+      <div class="table-wrap"><table><thead><tr><th>品牌</th><th>是否有记录</th><th>资料原文</th><th>状态（VMess/VLESS）</th></tr></thead><tbody id="pc-rows"></tbody></table></div>
+      <p class="muted small" style="margin-top:14px">协议知识：<a href="/protocols/vmess/">VMess</a> · <a href="/protocols/vless/">VLESS</a> · <a href="/protocols/shadowsocks/">Shadowsocks</a> · <a href="/protocols/trojan/">Trojan</a> · <a href="/protocols/vmess-vs-vless/">VMess与VLESS的区别</a></p>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, esc, badge } from '../../scripts/tooldata';
+  const { brands, labels } = loadData();
+  const raw = JSON.parse(document.getElementById('pc-raw')?.textContent || '{}') as Record<string, string>;
+  const MATCH: Record<string, RegExp> = { VMess: /vmess/i, VLESS: /vless/i, SS: /\bSS\b|shadowsocks/i, Trojan: /trojan/i, AnyTLS: /anytls/i };
+  function run() {
+    const proto = (document.getElementById('pc-proto') as HTMLSelectElement).value;
+    const only = (document.getElementById('pc-brand') as HTMLSelectElement).value;
+    let hits = 0;
+    const list = brands.filter((b) => !only || b.slug === only);
+    document.getElementById('pc-rows')!.innerHTML = list.map((b) => {
+      const text = `${raw[b.slug] ?? ''} ${b.otherProtocols ?? ''}`;
+      const has = MATCH[proto].test(text);
+      if (has) hits++;
+      const st = proto === 'VMess' ? b.compat.vmess : proto === 'VLESS' ? b.compat.vless : null;
+      return `<tr><td class="nowrap"><a href="/brands/${b.slug}/#compat">${esc(b.name)}</a></td><td>${has ? '<span class="badge cond">有记录</span>' : '<span class="badge unk">无记录</span>'}</td><td class="small">${esc(raw[b.slug] ?? '—')}</td><td>${st ? badge(labels, st.s) + `<div class="muted xs">${esc(st.n)}</div>` : '<span class="muted xs">仅显示资料原文</span>'}</td></tr>`;
+    }).join('');
+    document.getElementById('pc-sum')!.innerHTML = `在 ${list.length} 家中，<strong>${hits}</strong> 家资料出现 ${esc(proto)} 记录。` + (proto === 'VMess' && hits === 0 ? ' 目前资料中没有任何品牌出现 VMess 记录。' : '');
+  }
+  document.getElementById('pc-form')!.addEventListener('change', run);
+  run();
+</script>
+<script type="application/json" id="pc-raw" set:html={JSON.stringify(Object.fromEntries(brands.map((b) => [b.slug, b.network.protocolsRaw ?? ''])))} />

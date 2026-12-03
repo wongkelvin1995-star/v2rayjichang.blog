@@ -1,0 +1,13 @@
+---
+import ProtocolCompatPage from '../../components/ProtocolCompatPage.astro';
+---
+<ProtocolCompatPage proto="vmess" title="VMess机场推荐2027：20家机场VMess支持资料核对" description="VMess机场怎么选？逐家核对20家机场的VMess协议资料：目前没有品牌有明确VMess记录。本页说明VMess机场的判断方法、需要向客服确认的问题以及相关协议知识。" h1="VMess机场资料核对：20家品牌VMess支持情况">
+  <Fragment slot="intro">很多人搜索“VMess机场推荐”，但现有资料里 20 家品牌都没有出现明确的 VMess 记录——不少品牌的历史样本是 VLESS 或 Shadowsocks。本页不会把任何品牌包装成“VMess机场”，而是告诉你怎样确认。协议原理见 <a href="/protocols/vmess/">VMess协议</a>。</Fragment>
+  <h2 style="margin-top:32px">VMess机场怎么选：购买前确认三件事</h2>
+  <ol>
+    <li><strong>订阅里是否包含 vmess:// 节点</strong>：向客服询问订阅格式，或在可退款/短周期套餐中导入后查看节点类型。</li>
+    <li><strong>客户端是否支持该账户的订阅格式</strong>：v2rayN、v2rayNG 支持 VMess，但前提是服务商提供兼容格式的订阅，参见 <a href="/clients/v2rayn/">v2rayN</a>、<a href="/clients/v2rayng/">v2rayNG</a>。</li>
+    <li><strong>套餐与账户差异</strong>：如灵动云仅破晓、凌霄可申请第三方订阅配置，其他套餐使用官方客户端。</li>
+  </ol>
+  <p>VMess 与 VLESS 的差别请看 <a href="/protocols/vmess-vs-vless/">VMess与VLESS的区别</a>；按客户端筛选请用 <a href="/compatibility/">兼容性查询</a>。</p>
+</ProtocolCompatPage>

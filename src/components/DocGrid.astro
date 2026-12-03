@@ -1,0 +1,17 @@
+---
+// 知识页卡片列表（统一卡片高度），数据来自 src/content/docs。
+import { docs } from '../utils/content';
+interface Props { section?: string; paths?: string[]; headingLevel?: 2 | 3; cols?: 2 | 3 }
+const { section, paths, headingLevel = 3, cols = 3 } = Astro.props;
+const list = paths ? paths.map((p) => docs.find((d) => d.frontmatter.path === p)).filter((d): d is NonNullable<typeof d> => Boolean(d)) : docs.filter((d) => d.frontmatter.section === section);
+const H = `h${headingLevel}` as 'h2' | 'h3';
+---
+<div class={`grid grid-${cols} doc-grid`}>
+  {list.map((d) => (
+    <a class="card link-card doc-card" href={d.frontmatter.path}>
+      <div class="kicker">{d.frontmatter.navLabel}</div>
+      <H class="h3">{d.frontmatter.h1}</H>
+      <p class="muted small mb0">{d.frontmatter.description}</p>
+    </a>
+  ))}
+</div>

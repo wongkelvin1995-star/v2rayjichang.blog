@@ -1,0 +1,5 @@
+---
+import { toolBrands, statusLabels } from '../utils/clientData';
+const json = JSON.stringify({ brands: toolBrands, labels: statusLabels }).replace(/</g, '\\u003c');
+---
+<script type="application/json" id="tool-data" set:html={json} />

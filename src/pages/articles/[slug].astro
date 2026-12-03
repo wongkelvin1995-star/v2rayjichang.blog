@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FaqList from '../../components/FaqList.astro';
+import { articles, GROUPS, readingChars } from '../../utils/content';
+import { brandBySlug, SITE, abs } from '../../utils/site';
+
+export function getStaticPaths() {
+  return articles.map((a) => ({ params: { slug: a.slug }, props: { slug: a.slug } }));
+}
+const { slug } = Astro.props as { slug: string };
+const a = articles.find((x) => x.slug === slug)!;
+const fm = a.frontmatter;
+const { Content } = a;
+const headings = a.getHeadings().filter((h) => h.depth === 2);
+const chars = readingChars(a.rawContent());
+const brandsRel = (fm.relatedBrands ?? []).map(brandBySlug).filter(Boolean);
+const sameGroup = articles.filter((x) => x.frontmatter.group === fm.group && x.slug !== slug).slice(0, 4);
+const path = `/articles/${slug}/`;
+const type = fm.group === 'C' || fm.group === 'A' ? 'TechArticle' : 'BlogPosting';
+const schema: Record<string, unknown>[] = [{
+  '@context': 'https://schema.org', '@type': type, headline: fm.h1, description: fm.description, inLanguage: 'zh-CN',
+  datePublished: fm.published, dateModified: fm.updated, keywords: (fm.keywords ?? []).join(','),
+  author: { '@type': 'Person', name: SITE.author, url: abs('/about/') },
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  mainEntityOfPage: abs(path), image: abs(SITE.ogImage), isPartOf: { '@type': 'Blog', name: `${SITE.name} 原创文章`, url: abs('/articles/') },
+}];
+if (fm.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fm.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+---
+<BaseLayout title={fm.title} description={fm.description} crumbs={[{ name: '技术文章', href: '/articles/' }, { name: fm.h1, href: path }]} schema={schema} ogType="article" published={fm.published} updated={fm.updated}>
+  <div class="wrap doc" style="grid-template-columns:minmax(0,1fr) 260px">
+    <article class="prose" style="min-width:0">
+      <div class="kicker mono" style="color:var(--violet);font-size:13px">#{String(fm.num).padStart(2, '0')} · {GROUPS[fm.group]}</div>
+      <h1>{fm.h1}</h1>
+      <p class="meta-line">
+        <span>作者：<a href="/about/">{SITE.author}</a></span>
+        <span>发布：<time datetime={fm.published}>{fm.published}</time></span>
+        <span>更新：<time datetime={fm.updated}>{fm.updated}</time></span>
+        <span>约 {Math.round(chars / 100) * 100} 字</span>
+        <button class="btn btn-sm" type="button" data-fav={`article:${slug}`} data-fav-title={fm.h1} data-fav-url={path} aria-pressed="false">☆ 收藏</button>
+      </p>
+      <p class="notice info small">本文基于公开资料整理，本站未做实际连接测试。品牌价格为历史公开档案标价（核实 {SITE.checkedDate}），兼容性以 <a href="/compatibility/">兼容性查询中心</a> 已核查的记录为准，购买前请以服务商结算页与客服答复确认。</p>
+      <Content />
+      {fm.sources && fm.sources.length > 0 && (
+        <section aria-labelledby="sources">
+          <h2 id="sources">资料来源</h2>
+          <ul>{fm.sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a></li>)}</ul>
+        </section>
+      )}
+      {fm.faq && fm.faq.length > 0 && (
+        <section aria-labelledby="faq">
+          <h2 id="faq">相关常见问题</h2>
+          <FaqList items={fm.faq} />
+        </section>
+      )}
+      <section aria-labelledby="limits">
+        <h2 id="limits">使用条件与限制说明</h2>
+        <p class="small muted">本文不构成购买保证。机场服务的套餐、协议、订阅政策与优惠可能随时调整；所有价格不代表实时售价。请遵守所在地法律法规使用网络服务。如发现资料错误，请通过 <a href="/contact/">联系与纠错</a> 反馈。</p>
+      </section>
+    </article>
+    <aside class="doc-toc" style="display:block">
+      <h2>本文目录</h2>
+      <ul>{headings.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+      {brandsRel.length > 0 && (
+        <>
+          <h2 style="margin-top:20px">相关品牌</h2>
+          <ul>{brandsRel.map((b) => <li><a href={`/brands/${b!.slug}/`}>{b!.displayName}资料页</a></li>)}</ul>
+        </>
+      )}
+      {fm.relatedLinks && fm.relatedLinks.length > 0 && (
+        <>
+          <h2 style="margin-top:20px">延伸阅读</h2>
+          <ul>{fm.relatedLinks.map((l) => <li><a href={l}>{l}</a></li>)}</ul>
+        </>
+      )}
+      <h2 style="margin-top:20px">同组文章</h2>
+      <ul>{sameGroup.map((x) => <li><a href={`/articles/${x.slug}/`}>{x.frontmatter.h1}</a></li>)}</ul>
+    </aside>
+  </div>
+</BaseLayout>

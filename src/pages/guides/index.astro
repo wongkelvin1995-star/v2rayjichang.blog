@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DocGrid from '../../components/DocGrid.astro';
+import { docsIn } from '../../utils/content';
+import { abs } from '../../utils/site';
+const list = docsIn('guides');
+const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'V2Ray教程', itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.frontmatter.h1, url: abs(p.frontmatter.path) })) }];
+---
+<BaseLayout title="V2Ray教程：机场选择、购买、订阅导入与TUN模式" description="V2Ray教程合集：机场怎么选、购买流程、订阅导入、TUN 模式、新手入门、网络质量与预算判断，以及故障排查与安全使用指南。" crumbs={[{ name: '使用指南', href: '/guides/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Guides</span>
+      <h1>V2Ray教程与使用指南</h1>
+      <p class="muted" style="max-width:860px">从选择机场、购买、导入订阅到开启 TUN 模式，按使用顺序排列。客户端的完整操作步骤集中在 <a href="/clients/v2rayn/guide/">v2rayN 使用教程</a> 与 <a href="/clients/v2rayng/guide/">v2rayNG 使用教程</a>，不为每家机场重复编写。</p>
+      <DocGrid section="guides" headingLevel={2} />
+      <h2 style="margin-top:34px">遇到问题</h2>
+      <DocGrid paths={['/troubleshooting/', '/troubleshooting/connection/', '/troubleshooting/subscription/']} />
+      <h2 style="margin-top:34px">安全与订阅</h2>
+      <DocGrid paths={['/security/', '/security/subscription/', '/subscription/']} />
+    </div>
+  </section>
+</BaseLayout>

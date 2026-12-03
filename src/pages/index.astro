@@ -1,0 +1,336 @@
+---
+// 首页：24 个摘要模块，每个模块只做摘要并链接到唯一的主题页，不展开完整内容。
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TopologyFigure from '../components/TopologyFigure.astro';
+import LingdongyunFlagship from '../components/LingdongyunFlagship.astro';
+import BrandCard from '../components/V2RayBrandIntelligenceCard.astro';
+import PermissionBadge from '../components/PermissionBadge.astro';
+import DocGrid from '../components/DocGrid.astro';
+import FaqList from '../components/FaqList.astro';
+import RegisterButton from '../components/RegisterButton.astro';
+import SpeedPeriods from '../components/SpeedPeriods.astro';
+import { brands, pricing, yuan, SITE, abs } from '../utils/site';
+import { articles, GROUPS, docs } from '../utils/content';
+import { monthlyPlans, yearlyPlans, perGb } from '../utils/plans';
+import { profileItems } from '../utils/faq';
+import { publishedPermissions, clientCatalog, releaseById, OS_LABEL, OS_PAGE, fmtDate, RELEASES_FETCHED_AT, permissionsFor, protocolsFor, scopeText, ITEM_LABEL, PERMISSION_LABEL } from '../utils/v2ray';
+import general from '../data/faq-general.json';
+import updates from '../data/updates.json';
+
+const top5 = brands.slice(0, 5);
+const cheapestMonthly = [...monthlyPlans].filter((x) => !/限时/.test(x.plan.name) && !x.plan.prices.monthly!.from).sort((a, b) => a.plan.prices.monthly!.value - b.plan.prices.monthly!.value).slice(0, 6);
+const cheapestYearly = [...yearlyPlans].sort((a, b) => a.plan.prices.yearly!.value - b.plan.prices.yearly!.value).slice(0, 6);
+const bigTraffic = [...monthlyPlans].filter((x) => (x.plan.traffic.gb ?? 0) >= 1024 && !x.plan.prices.monthly!.from).sort((a, b) => (perGb(a.plan.prices.monthly!.value, a.plan.traffic.gb) ?? 9) - (perGb(b.plan.prices.monthly!.value, b.plan.traffic.gb) ?? 9)).slice(0, 5);
+const apps = clientCatalog.filter((c) => c.kind !== 'core').slice(0, 8);
+const PERM_ORDER = ['allowed', 'conditional', 'discouraged', 'official_client_only'];
+const permGroups = PERM_ORDER.map((k) => [k, publishedPermissions.filter((p) => p.import_permission === k)] as const).filter(([, l]) => l.length);
+const protoBrands = (k: string) => brands.filter((b) => protocolsFor(b.slug).includes(k));
+const discounts = [...new Set(brands.map((b) => b.coupon.discount).filter(Boolean))].sort() as number[];
+const has = (p: string) => docs.some((d) => d.frontmatter.path === p);
+const P = (list: string[]) => list.filter(has);
+const homeFaq = [
+  { q: 'V2Ray机场是什么意思？', a: 'V2Ray机场通常指提供可在 V2Ray 系客户端（如 v2rayN、v2rayNG）中使用的代理订阅服务。并非所有机场都开放第三方订阅，有些套餐只能使用官方客户端，购买前需要分别确认协议、订阅格式与客户端。' },
+  { q: '灵动云排第一是因为测速最好吗？', a: '不是。灵动云是站方指定的首位推荐，展示顺序与商业合作和资料完整度有关，不是测速或兼容性排名。灵动云破晓、凌霄套餐可联系客服领取第三方订阅配置，其他套餐使用官方客户端。' },
+  { q: '年付折月价格可以按月购买吗？', a: '不可以。年付折月 = 年付总价 ÷ 12，只用于比较，年付需要一次付清。例如 ¥99/年折合 ¥8.25/月。' },
+  ...general.filter((g) => ['basic', 'client'].includes(g.category)).slice(0, 4).map((g) => ({ q: g.q, a: g.a })),
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, alternateName: SITE.englishName, url: `${SITE.url}/`, inLanguage: 'zh-CN', description: 'V2Ray机场推荐与V2Ray协议、客户端知识博客' },
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: 'V2Ray机场推荐', url: `${SITE.url}/`, inLanguage: 'zh-CN', dateModified: SITE.contentDate, author: { '@type': 'Person', name: SITE.author } },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: `${SITE.url}/`, logo: abs('/favicon.svg'), sameAs: [SITE.telegram] },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: '20家机场展示顺序', itemListElement: brands.map((b) => ({ '@type': 'ListItem', position: b.order, name: b.displayName, url: abs(`/brands/${b.slug}/`) })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: homeFaq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<BaseLayout fullTitle title={`V2Ray机场推荐（${SITE.year}）：20家机场资料、客户端下载与兼容性查询`} description={`V2Ray机场推荐（${SITE.year}）：20家机场的套餐价格、优惠码、节点协议、订阅规则与全时段节点延迟测试，附 V2Ray、VLESS、REALITY 协议百科和 v2rayN、v2rayNG 官方下载。`} schema={schema}>
+  <!-- 01 Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">V2Ray Airport Guide · {SITE.year}</span>
+        <h1 id="hero-title">V2Ray机场推荐（{SITE.year}）</h1>
+        <p class="lead">选 V2Ray 机场前先弄清三件事：节点用什么协议、能不能导入第三方客户端、你的客户端支持什么格式。本站整理 20 家机场的套餐价格、节点协议、订阅政策与节点延迟测试图，客户端版本来自 GitHub 与 App Store 官方接口。</p>
+        <div class="row" style="margin-top:18px">
+          <a class="btn btn-primary" href="/compatibility/">兼容性查询</a>
+          <a class="btn" href="/airports/">20家机场资料库</a>
+          <a class="btn" href="/download/">客户端下载</a>
+          <button class="btn" type="button" data-open-search>全站搜索 <kbd class="xs muted">/</kbd></button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>20</b><span>家机场资料</span></div>
+          <div class="stat"><b>{monthlyPlans.length + yearlyPlans.length}</b><span>条周期价格记录</span></div>
+          <div class="stat"><b>{apps.length + clientCatalog.filter((c) => c.kind === 'core').length}</b><span>个客户端与核心</span></div>
+          <div class="stat"><b>{publishedPermissions.length}</b><span>条已核查订阅规则</span></div>
+        </div>
+        <p class="muted xs" style="margin-top:12px">资料核实：{SITE.checkedDate} · 客户端版本核查：{fmtDate(RELEASES_FETCHED_AT)} · 本站含推广链接（<a href="/disclosure/">声明</a>）</p>
+      </div>
+      <TopologyFigure />
+    </div>
+  </section>
+
+  <!-- 02 快捷入口 -->
+  <section class="section section-tight" aria-label="快捷入口">
+    <div class="wrap">
+      <div class="chip-group">
+        {[['V2Ray', '/v2ray/'], ['Xray', '/core/xray/'], ['VMess', '/protocols/vmess/'], ['VLESS', '/protocols/vless/'], ['Trojan', '/protocols/trojan/'], ['Shadowsocks', '/protocols/shadowsocks/'], ['REALITY', '/protocols/reality/'], ['XTLS Vision', '/protocols/xtls-vision/'], ['v2rayN', '/clients/v2rayn/'], ['v2rayNG', '/clients/v2rayng/'], ['订阅', '/subscription/'], ['节点', '/nodes/']].map(([l, h]) => <a class="tag proto" href={h}>{l}</a>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 灵动云首位推荐 -->
+  <LingdongyunFlagship />
+
+  <!-- 04 推荐前五 -->
+  <section class="section" aria-labelledby="pick-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Top 5</span><h2 id="pick-h">V2Ray机场推荐前五</h2><p>站方展示顺序前五家（不是测速排名）。</p></div><a class="btn btn-sm" href="/ranking/">完整推荐榜 →</a></div>
+      <div class="bento">
+        {top5.map((b, i) => (
+          <article class={`card ${i === 0 ? 'b-8 card-accent' : 'b-4'}`}>
+            <div class="kicker">#{b.order}</div>
+            <h3><a href={`/brands/${b.slug}/`} style="color:inherit">{b.displayName}</a></h3>
+            <p class="muted small">{b.tagline}</p>
+            <div class="row small"><span>月付 <strong class="mono">{yuan(b.minMonthly.price)}</strong></span><span>年付 <strong class="mono">{yuan(b.minYearly.price)}</strong></span><span>优惠码 <code>{b.coupon.code}</code></span></div>
+            <p class="xs mb0" style="margin-top:8px">{protocolsFor(b.slug).map((p) => <span class="tag proto">{ITEM_LABEL[p] ?? p}</span>)}{permissionsFor(b.slug).map((p) => <><PermissionBadge permission={p.import_permission!} /> {permissionsFor(b.slug).length > 1 ? scopeText(p, (pricing[b.slug] ?? []).map((x) => x.name)) : ''} </>)}</p>
+            {profileItems(b, b.limitations)[0] && <p class="xs muted mb0" style="margin-top:8px">注意：{profileItems(b, b.limitations)[0]}</p>}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 04b 全时段节点测速 -->
+  <section class="section" id="speedtest" aria-labelledby="speed-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Latency · 24h</span><h2 id="speed-h">V2Ray机场全时段节点测速</h2><p>站长提供的 6 张节点延迟测试图，从凌晨低峰到晚间核心高峰，按北京时间排列。</p></div><a class="btn btn-sm" href="/speedtest/">测速说明 →</a></div>
+      <SpeedPeriods compact />
+    </div>
+  </section>
+
+  <!-- 04c 机场节点协议 -->
+  <section class="section" id="airport-protocols" aria-labelledby="ap-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Protocols in use</span><h2 id="ap-h">各机场使用的 V2Ray 协议</h2><p>按站长提供的品牌资料（2026-12-03）统计节点协议；协议不等于可以导入第三方客户端。</p></div><a class="btn btn-sm" href="/compatibility/">兼容性查询 →</a></div>
+      <div class="grid grid-4">
+        {['vless', 'shadowsocks', 'trojan', 'hysteria2'].map((k) => protoBrands(k)).map((list, i) => list.length > 0 && (
+          <div class="card">
+            <div class="kicker">{ITEM_LABEL[['vless', 'shadowsocks', 'trojan', 'hysteria2'][i]]}</div>
+            <div class="mono stat-num">{list.length}</div>
+            <p class="small mb0">{list.map((b, j) => <>{j > 0 && '、'}<a href={`/brands/${b.slug}/#clients`}>{b.name}</a></>)}</p>
+          </div>
+        ))}
+      </div>
+      <p class="small muted" style="margin-top:10px">{PERMISSION_LABEL.official_client_only}或{PERMISSION_LABEL.discouraged}的机场，即使节点用 VLESS，也应使用品牌官方客户端。协议原理见 <a href="/protocols/vless/">VLESS</a>、<a href="/protocols/shadowsocks/">Shadowsocks</a>、<a href="/protocols/trojan/">Trojan</a>，客户端支持见 <a href="/compatibility/matrix/">兼容矩阵</a>。</p>
+    </div>
+  </section>
+
+  <!-- 05 机场资料库 -->
+  <section class="section" id="brands" aria-labelledby="brands-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Airports</span><h2 id="brands-h">20家V2Ray机场资料库</h2><p>统一展示顺序；点击“加入对比”最多选 4 家。</p></div><a class="btn btn-sm" href="/airports/">机场资料库 →</a></div>
+      <nav aria-label="机场目录" class="chip-group" style="margin-bottom:18px">
+        {brands.map((b) => <a class="chip" href={`/brands/${b.slug}/`}>{String(b.order).padStart(2, '0')} {b.name}</a>)}
+      </nav>
+      <div class="brand-grid">{brands.map((b) => <BrandCard brand={b} />)}</div>
+    </div>
+  </section>
+
+  <!-- 06 兼容性查询 -->
+  <section class="section" id="compat" aria-labelledby="compat-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Compatibility</span><h2 id="compat-h">V2Ray兼容性查询</h2><p>按机场 → 套餐 → 系统 → 协议 → 客户端逐级核对；只采用已核查的品牌规则与客户端官方文档。</p></div><a class="btn btn-sm" href="/compatibility/">查询中心 →</a></div>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>各机场订阅规则（品牌资料）</h3>
+          <ul class="small mb0">{permGroups.map(([perm, list]) => <li><PermissionBadge permission={perm} /> {list.map((p, i) => <>{i > 0 && '、'}<a href={`/brands/${p.airport_id}/#clients`}>{p.airport_name}{perm === 'conditional' ? `（${p.package_scope.join('、')}）` : ''}</a></>)}</li>)}</ul>
+          <p class="xs muted mb0" style="margin-top:8px">节点协议与订阅政策分开判断：用 VLESS 的机场不一定能导入 v2rayN。</p>
+        </div>
+        <a class="card link-card" href="/compatibility/matrix/"><h3>兼容矩阵</h3><p class="muted small mb0">协议层、传输层、安全层与配置格式，按客户端官方文档列出，点击单元格看来源。</p></a>
+        <a class="card link-card" href="/tools/protocol-checker/"><h3>协议兼容性检查</h3><p class="muted small mb0">选择协议、传输与安全层，查看哪些客户端文档声明支持。</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 V2Ray 百科 -->
+  <section class="section" aria-labelledby="v2-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Encyclopedia</span><h2 id="v2-h">V2Ray百科</h2><p>V2Ray 是什么、发展历史、Project V，以及它和 VPN 的区别。</p></div><a class="btn btn-sm" href="/v2ray/">V2Ray百科 →</a></div>
+      <DocGrid paths={P(['/v2ray/', '/v2ray/history/', '/v2ray/project-v/', '/v2ray/vpn/'])} cols={2} />
+    </div>
+  </section>
+
+  <!-- 08 核心 -->
+  <section class="section" aria-labelledby="core-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Core</span><h2 id="core-h">Xray、V2Ray 与 V2Fly 核心</h2><p>客户端只是界面，真正处理协议的是核心。</p></div></div>
+      <DocGrid paths={P(['/core/xray/', '/core/v2ray/', '/core/v2fly/'])} />
+    </div>
+  </section>
+
+  <!-- 09 代理协议 -->
+  <section class="section" id="protocols" aria-labelledby="proto-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Protocols</span><h2 id="proto-h">V2Ray协议</h2><p>VMess、VLESS、Trojan、Shadowsocks 的认证方式、加密与适用场景。</p></div><a class="btn btn-sm" href="/protocols/">协议百科 →</a></div>
+      <DocGrid paths={P(['/protocols/vmess/', '/protocols/vless/', '/protocols/trojan/', '/protocols/shadowsocks/'])} cols={2} />
+    </div>
+  </section>
+
+  <!-- 10 安全层 -->
+  <section class="section" aria-labelledby="sec-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Security Layer</span><h2 id="sec-h">REALITY、XTLS Vision 与 TLS</h2><p>REALITY 与 Vision 需要 Xray 系核心，V2Fly 核心不支持。</p></div></div>
+      <DocGrid paths={P(['/protocols/reality/', '/protocols/xtls-vision/', '/protocols/tls/'])} />
+    </div>
+  </section>
+
+  <!-- 11 传输 -->
+  <section class="section" aria-labelledby="tr-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Transport</span><h2 id="tr-h">传输方式</h2><p>TCP、WebSocket、gRPC、XHTTP 决定数据如何在网络上承载。</p></div></div>
+      <DocGrid paths={P(['/protocols/tcp-udp/', '/protocols/websocket/', '/protocols/grpc/', '/protocols/xhttp/'])} cols={2} />
+    </div>
+  </section>
+
+  <!-- 12 对比 -->
+  <section class="section" aria-labelledby="cmp-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Compare</span><h2 id="cmp-h">技术对比</h2></div></div>
+      <DocGrid section="compare" />
+    </div>
+  </section>
+
+  <!-- 13 下载中心 -->
+  <section class="section" id="download" aria-labelledby="dl-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Download</span><h2 id="dl-h">V2Ray客户端下载</h2><p>下载按钮只指向 GitHub Releases 或 App Store，本站不托管安装包。</p></div><a class="btn btn-sm" href="/download/">下载中心 →</a></div>
+      <div class="grid grid-3">
+        {['windows', 'android', 'ios', 'macos', 'linux', 'openwrt'].map((os) => (
+          <a class="card link-card os-card" href={OS_PAGE[os]}><div class="kicker">{OS_LABEL[os]}</div><p class="small mb0">{clientCatalog.filter((c) => c.os.includes(os) && c.kind !== 'core').map((c) => c.name).join('、')}</p></a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 14 客户端版本 -->
+  <section class="section" id="clients" aria-labelledby="ver-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Releases</span><h2 id="ver-h">V2Ray客户端最新版本</h2><p>核查日期 {fmtDate(RELEASES_FETCHED_AT)}，数据来自官方接口。</p></div><a class="btn btn-sm" href="/tools/client-versions/">版本查询 →</a></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">客户端</th><th scope="col">系统</th><th scope="col">版本</th><th scope="col">发布日期</th></tr></thead>
+          <tbody>{apps.map((c) => { const r = releaseById(c.id); return <tr><td class="nowrap"><a href={c.page}>{c.name}</a></td><td class="small">{c.os.map((o) => OS_LABEL[o]).join('、')}</td><td class="mono small">{r?.version ?? '—'}</td><td class="mono small">{fmtDate(r?.publishedAt) || '—'}</td></tr>; })}</tbody>
+        </table>
+      </div>
+      <p class="small" style="margin-top:10px"><a href="/clients/v2rayn/">v2rayN</a> · <a href="/clients/v2rayng/">v2rayNG</a> · <a href="/clients/shadowrocket/">Shadowrocket</a> · <a href="/clients/">客户端中心</a></p>
+    </div>
+  </section>
+
+  <!-- 15 订阅 -->
+  <section class="section" id="subscriptions" aria-labelledby="sub-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Subscription</span><h2 id="sub-h">V2Ray订阅</h2><p>官方客户端与第三方订阅的区别，决定能否使用 v2rayN 等工具。</p></div><a class="btn btn-sm" href="/subscription/">订阅知识 →</a></div>
+      <div class="grid grid-2">
+        <div class="card"><h3>官方客户端</h3><ul class="small mb0"><li>订阅在品牌 App 内自动加载，通常不显示原始链接；</li><li>不能导入 v2rayN 等第三方工具。</li></ul></div>
+        <div class="card"><h3>第三方订阅</h3><ul class="small mb0"><li>得到订阅链接或配置文件，导入兼容客户端；</li><li>格式可能是分享链接、Clash YAML 或 sing-box JSON，需与客户端匹配；</li><li>订阅链接等同账户凭据，切勿分享。</li></ul></div>
+      </div>
+      <p class="small" style="margin-top:10px"><a href="/subscription/formats/">订阅格式说明</a> · <a href="/tools/format-checker/">订阅格式检测</a> · <a href="/security/subscription/">订阅链接安全</a></p>
+    </div>
+  </section>
+
+  <!-- 16 教程 -->
+  <section class="section" aria-labelledby="guide-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Guides</span><h2 id="guide-h">V2Ray教程</h2></div><a class="btn btn-sm" href="/guides/">全部教程 →</a></div>
+      <DocGrid paths={P(['/guides/choose-airport/', '/guides/purchase/', '/guides/import/', '/guides/tun/'])} cols={2} />
+    </div>
+  </section>
+
+  <!-- 17 故障排查 -->
+  <section class="section" aria-labelledby="ts-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Troubleshooting</span><h2 id="ts-h">V2Ray故障排查</h2></div><a class="btn btn-sm" href="/troubleshooting/">排查总览 →</a></div>
+      <DocGrid paths={P(['/troubleshooting/connection/', '/troubleshooting/subscription/', '/troubleshooting/timeout/', '/troubleshooting/tls/', '/troubleshooting/dns/', '/troubleshooting/core/'])} />
+    </div>
+  </section>
+
+  <!-- 18 安全 -->
+  <section class="section" aria-labelledby="secu-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Security</span><h2 id="secu-h">安全与隐私</h2></div></div>
+      <DocGrid paths={P(['/security/', '/security/nodes/', '/security/subscription/'])} />
+    </div>
+  </section>
+
+  <!-- 19 月付 -->
+  <section class="section" id="pricing" aria-labelledby="price-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Pricing</span><h2 id="price-h">V2Ray机场价格</h2><p>历史公开档案标价（核实 {SITE.checkedDate}），未叠加优惠码；年付需一次付清。</p></div><a class="btn btn-sm" href="/pricing/">价格中心 →</a></div>
+      <div class="bento">
+        <div class="card b-6">
+          <h3>月付套餐</h3>
+          <div class="table-wrap"><table><thead><tr><th scope="col">机场 · 套餐</th><th scope="col">流量</th><th scope="col" class="num">月付</th></tr></thead>
+            <tbody>{cheapestMonthly.map((x) => <tr><td><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a> · {x.plan.name}</td><td class="nowrap">{x.plan.traffic.raw}</td><td class="num">{yuan(x.plan.prices.monthly!.value)}</td></tr>)}</tbody></table></div>
+          <p class="xs muted mb0" style="margin-top:6px">已排除历史限时档（大佬云¥15、唯兔云¥14.9）。<a href="/pricing/monthly/">全部月付 →</a></p>
+        </div>
+        <!-- 20 年付 -->
+        <div class="card b-6">
+          <h3>年付套餐</h3>
+          <div class="table-wrap"><table><thead><tr><th scope="col">机场 · 套餐</th><th scope="col">流量</th><th scope="col" class="num">年付</th><th scope="col" class="num">折月</th></tr></thead>
+            <tbody>{cheapestYearly.map((x) => <tr><td><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a> · {x.plan.name}</td><td class="nowrap">{x.plan.traffic.raw}</td><td class="num">{yuan(x.plan.prices.yearly!.value)}</td><td class="num">{yuan(Math.round(x.plan.prices.yearly!.value / 12 * 100) / 100)}</td></tr>)}</tbody></table></div>
+          <p class="xs muted mb0" style="margin-top:6px">折月仅供比较，不可按月购买。<a href="/pricing/annual/">全部年付 →</a></p>
+        </div>
+        <div class="card b-6">
+          <h3>大流量套餐（≥1TB/月）</h3>
+          <div class="table-wrap"><table><thead><tr><th scope="col">机场 · 套餐</th><th scope="col">流量</th><th scope="col" class="num">月付</th><th scope="col" class="num">元/GB</th></tr></thead>
+            <tbody>{bigTraffic.map((x) => <tr><td><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a> · {x.plan.name}</td><td class="nowrap">{x.plan.traffic.raw}</td><td class="num">{yuan(x.plan.prices.monthly!.value)}</td><td class="num">{perGb(x.plan.prices.monthly!.value, x.plan.traffic.gb)}</td></tr>)}</tbody></table></div>
+          <p class="xs muted mb0" style="margin-top:6px"><a href="/pricing/value/">性价比对比 →</a> · <a href="/airports/budget/">便宜机场 →</a></p>
+        </div>
+        <!-- 21 优惠码 -->
+        <div class="card b-6">
+          <h3>机场优惠码</h3>
+          <ul class="compat-list">
+            {brands.slice(0, 8).map((b) => <li><span>{b.name} <code>{b.coupon.code}</code></span><button class="btn btn-sm" type="button" data-copy={b.coupon.code} aria-label={`复制${b.name}优惠码`}>复制</button></li>)}
+          </ul>
+          <p class="xs muted mb0" style="margin-top:8px">{discounts.map((d) => `${brands.filter((b) => b.coupon.discount === d).length} 家 ${Math.round(d * 10)} 折`).join('、')}（站长确认），实付以结算页为准。<a href="/deals/">全部 20 个优惠码 →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 22 工具 -->
+  <section class="section" id="tools" aria-labelledby="tools-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Tools</span><h2 id="tools-h">V2Ray工具</h2><p>全部在浏览器本地运行，不上传订阅或节点信息。</p></div><a class="btn btn-sm" href="/tools/">全部工具 →</a></div>
+      <div class="grid grid-4">
+        {[['/tools/client-matcher/', '客户端匹配'], ['/tools/protocol-identifier/', '协议识别'], ['/tools/format-checker/', '订阅格式检测'], ['/tools/traffic-calculator/', '流量计算器'], ['/tools/pricing-calculator/', '套餐计算器'], ['/tools/permission-lookup/', '订阅权限查询'], ['/tools/client-versions/', '客户端版本查询'], ['/tools/protocol-checker/', '协议兼容性检查']].map(([h, t]) => <a class="card link-card tool-card" href={h}><strong>{t}</strong></a>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- 23 文章与 FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap grid home-faq">
+      <div>
+        <h2 id="faq-h">V2Ray机场常见问题</h2>
+        <FaqList items={homeFaq} open={1} />
+        <p class="small" style="margin-top:12px"><a href="/faq/">查看全部 {general.length} 条问答 →</a></p>
+        <h3 style="margin-top:28px">专题文章</h3>
+        <ul class="small">{articles.map((a) => <li><a href={`/articles/${a.slug}/`}>{a.frontmatter.h1}</a> <span class="muted xs">{GROUPS[a.frontmatter.group]}</span></li>)}</ul>
+      </div>
+      <!-- 24 更新与声明 -->
+      <aside class="card" aria-labelledby="upd-h">
+        <h3 id="upd-h">资料更新日志</h3>
+        {updates.slice(0, 1).map((u) => <><p class="mono small mb0">{u.date}</p><p class="small"><strong>{u.title}</strong></p><ul class="small">{u.items.slice(0, 3).map((i) => <li>{i}</li>)}</ul></>)}
+        <a class="small" href="/updates/">完整更新日志 →</a>
+        <hr />
+        <h3>作者与声明</h3>
+        <p class="small mb0">作者：{SITE.author}。本站为独立博客，非 V2Ray/V2Fly/Xray 官方网站；含推广链接，详见 <a href="/disclosure/">推广关系声明</a> 与 <a href="/methodology/">核查方法</a>。</p>
+        <div style="margin-top:12px"><RegisterButton brand={brands[0]} size="sm" label="灵动云注册入口（推广）" /></div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .home-faq { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px; }
+  @media (max-width: 900px) { .home-faq { grid-template-columns: minmax(0, 1fr); } }
+</style>

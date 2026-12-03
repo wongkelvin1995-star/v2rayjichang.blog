@@ -1,0 +1,223 @@
+{
+  "checkedAt": "2026-12-02T09:50:34.626Z",
+  "results": [
+    {
+      "slug": "lingdongyun",
+      "name": "灵动云",
+      "url": "https://varnexa.lingdongaff.com/#/?code=cRtb57aR",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://varnexa.lingdongaff.com/",
+      "title": "灵动云 线路检测",
+      "ok": true,
+      "ms": 288
+    },
+    {
+      "slug": "twilight",
+      "name": "暮光加速",
+      "url": "https://varnexa.twilightaff.com/#/?code=luS59IhK",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://varnexa.twilightaff.com/",
+      "title": "暮光加速 线路检测",
+      "ok": true,
+      "ms": 69
+    },
+    {
+      "slug": "breezenet",
+      "name": "微风网络",
+      "url": "https://edp01.breezenetaff.com/#/?code=F0crqQRA",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://edp01.breezenetaff.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 75
+    },
+    {
+      "slug": "flycat",
+      "name": "飞猫云",
+      "url": "https://flycat1.flycatvipaff.cc/#/?code=SK6P7LMM",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://sk99.fei9sjf.xyz/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 299
+    },
+    {
+      "slug": "dalaoyun",
+      "name": "大佬云",
+      "url": "https://a01vipaff.dalaoyunaff.com/#/?code=RNCroNb4",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://a01vipaff.dalaoyunaff.com/",
+      "title": "大佬云线路检测",
+      "ok": true,
+      "ms": 308
+    },
+    {
+      "slug": "flyv",
+      "name": "FLYV",
+      "url": "https://varnexa.flyvaff.com/#/?code=1SNK0si6",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://varnexa.flyvaff.com/",
+      "title": "FlyV 线路检测",
+      "ok": true,
+      "ms": 353
+    },
+    {
+      "slug": "wavenet",
+      "name": "浪网",
+      "url": "https://varnexa.wavenetaff.com/#/?code=83nv1H9D",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://varnexa.wavenetaff.com/",
+      "title": "浪网WaveNet 线路检测",
+      "ok": true,
+      "ms": 286
+    },
+    {
+      "slug": "invisible",
+      "name": "隐形人",
+      "url": "https://varnexa.invisibleaff.com/#/?code=sFTDwta2",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://varnexa.invisibleaff.com/",
+      "title": "隐形人Invisible 线路检测",
+      "ok": true,
+      "ms": 383
+    },
+    {
+      "slug": "laddercloud",
+      "name": "梯子云",
+      "url": "https://tizi2.lingdongaff.com/#/?code=NSTRhs22",
+      "configuredStatus": "paused",
+      "httpStatus": 200,
+      "finalUrl": "https://tizi2.lingdongaff.com/",
+      "title": "灵动云 线路检测",
+      "ok": true,
+      "ms": 414
+    },
+    {
+      "slug": "worryfree",
+      "name": "无忧连接",
+      "url": "https://wep01.worryfreeaff.com/#/?code=DZHPwBkv",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://wep01.worryfreeaff.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 170
+    },
+    {
+      "slug": "firefly",
+      "name": "Firefly",
+      "url": "https://vip02.fireflyaff.com/#/?code=qISCW40b",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://vip02.fireflyaff.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 75
+    },
+    {
+      "slug": "globalcloud",
+      "name": "全球云",
+      "url": "https://n3oplhjnm.quanqiugttt1.club/#/?code=0S8ZW2TQ",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://n3oplhjnm.quanqiugttt1.club/",
+      "title": "loading...",
+      "ok": true,
+      "ms": 549
+    },
+    {
+      "slug": "civet",
+      "name": "灵猫网络",
+      "url": "https://vip02.civetaff.com/#/?code=hYsychWj",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://vip02.civetaff.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 2302
+    },
+    {
+      "slug": "flashleap",
+      "name": "闪跃",
+      "url": "https://vip02.flashleapaff.com/#/?code=3davlewm",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://vip02.flashleapaff.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 255
+    },
+    {
+      "slug": "kuajie",
+      "name": "跨界云",
+      "url": "https://vip02.kuajieaff.com/#/?code=JwJ3erLP",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://vip02.kuajieaff.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 2563
+    },
+    {
+      "slug": "sogo",
+      "name": "Sogo云",
+      "url": "https://jbvfh.sogotztz2.sbs/#/?code=N5RI4FQU",
+      "configuredStatus": "active",
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 617
+    },
+    {
+      "slug": "v2yun",
+      "name": "唯兔云",
+      "url": "https://fast.v2yunvipaff.com/#/?code=oRLBciX6",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://fast.v2yunvipaff.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 1508
+    },
+    {
+      "slug": "u1s1",
+      "name": "U1S1",
+      "url": "https://pkdj7.vipaff.cc/#/?code=BTu09GMB",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://pkdj7.vipaff.cc/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 1797
+    },
+    {
+      "slug": "lightspeed",
+      "name": "光速云",
+      "url": "https://mdlky.gsyaff.com/#/?code=F7n0RNQb",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://mdlky.gsyaff.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 187
+    },
+    {
+      "slug": "stardream",
+      "name": "星岛梦",
+      "url": "https://vip05.xdmaffvip.com/#/?code=8OfXD5OF",
+      "configuredStatus": "active",
+      "httpStatus": 200,
+      "finalUrl": "https://vip05.xdmaffvip.com/",
+      "title": "线路检测",
+      "ok": true,
+      "ms": 200
+    }
+  ]
+}

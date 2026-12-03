@@ -1,0 +1,189 @@
+// 端到端测试：用内置静态服务器托管 dist，再用 Playwright Chromium 检查 8 个宽度下的横向溢出、
+// 控制台错误与核心交互（搜索、矩阵筛选、对比、收藏、复制、计算器、主题、移动菜单）。
+// 截图输出到 reports/screenshots/，结果写入 reports/e2e.json。需先运行 npm run build。
+import { chromium } from 'playwright';
+import { createServer } from 'node:http';
+import { readFileSync, existsSync, statSync, mkdirSync, writeFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const dist = path.join(root, 'dist');
+const shots = path.join(root, 'reports/screenshots');
+mkdirSync(shots, { recursive: true });
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.xml': 'application/xml', '.txt': 'text/plain' };
+
+const server = createServer((req, res) => {
+  const url = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  let file = path.join(dist, url);
+  if (!file.startsWith(dist)) { res.writeHead(403).end(); return; }
+  if (existsSync(file) && statSync(file).isDirectory()) file = path.join(file, 'index.html');
+  if (!existsSync(file)) { res.writeHead(404, { 'Content-Type': TYPES['.html'] }).end(readFileSync(path.join(dist, '404.html'))); return; }
+  res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] ?? 'application/octet-stream' }).end(readFileSync(file));
+});
+await new Promise((r) => server.listen(0, '127.0.0.1', r));
+const BASE = `http://127.0.0.1:${server.address().port}`;
+
+const WIDTHS = [320, 375, 390, 768, 1024, 1280, 1440, 1920];
+const PAGES = ['/', '/brands/', '/brands/lingdongyun/', '/brands/stardream/', '/ranking/', '/compatibility/', '/pricing/', '/coupons/', '/compare/',
+  '/tools/budget/', '/tools/traffic/', '/tools/client-match/', '/tools/protocol-check/', '/protocols/vmess/', '/clients/v2rayn/',
+  '/articles/v2ray-jichang-2027-checklist/', '/faq/', '/account/', '/no-such-page-e2e/'];
+const results = { at: new Date().toISOString(), overflow: [], consoleErrors: [], checks: [] };
+const check = (name, ok, detail = '') => { results.checks.push({ name, ok, detail }); console.log(`${ok ? '✔' : '✘'} ${name}${detail ? ' — ' + detail : ''}`); };
+
+const browser = await chromium.launch();
+
+// 1) 响应式：8 个宽度 × 关键页面，检查横向溢出；首页与品牌页截图
+for (const w of WIDTHS) {
+  const ctx = await browser.newContext({ viewport: { width: w, height: 900 } });
+  const page = await ctx.newPage();
+  page.on('console', (m) => { if (m.type() === 'error') results.consoleErrors.push(`${w}px ${page.url()} ${m.text()}`); });
+  page.on('pageerror', (e) => results.consoleErrors.push(`${w}px ${page.url()} ${e.message}`));
+  for (const p of PAGES) {
+    await page.goto(BASE + p, { waitUntil: 'load' });
+    const o = await page.evaluate(() => {
+      const docW = document.documentElement.clientWidth;
+      const sw = document.documentElement.scrollWidth;
+      // 找出越界元素（表格容器内允许横向滚动，因此跳过 .table-wrap 内部）
+      const bad = [];
+      for (const el of document.querySelectorAll('body *')) {
+        if (el.closest('.table-wrap, dialog, pre')) continue;
+        const r = el.getBoundingClientRect();
+        if (r.width && r.right > docW + 1) bad.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]}`);
+        if (bad.length > 4) break;
+      }
+      return { sw, docW, bad };
+    });
+    if (o.sw > o.docW + 1) results.overflow.push({ width: w, page: p, scrollWidth: o.sw, viewport: o.docW, elements: o.bad });
+  }
+  for (const [p, name] of [['/', 'home'], ['/brands/lingdongyun/', 'brand-lingdongyun']]) {
+    await page.goto(BASE + p, { waitUntil: 'load' });
+    await page.screenshot({ path: path.join(shots, `${name}-${w}.png`), fullPage: false });
+  }
+  await ctx.close();
+}
+check(`8 个宽度 × ${PAGES.length} 页无横向溢出`, results.overflow.length === 0, results.overflow.slice(0, 3).map((o) => `${o.width}px ${o.page} ${o.scrollWidth}>${o.viewport} ${o.elements.join(',')}`).join(' | '));
+
+// 1b) 暗色模式截图（默认主题；浅色仅在系统偏好浅色或手动切换时启用）
+for (const w of [390, 1440]) {
+  const dctx = await browser.newContext({ viewport: { width: w, height: 900 }, colorScheme: 'dark' });
+  const dp = await dctx.newPage();
+  for (const [p, name] of [['/', 'home'], ['/compatibility/', 'compat']]) {
+    await dp.goto(BASE + p, { waitUntil: 'load' });
+    await dp.screenshot({ path: path.join(shots, `dark-${name}-${w}.png`) });
+  }
+  const theme = await dp.evaluate(() => document.documentElement.dataset.theme ?? 'dark');
+  check(`暗色偏好下默认暗色主题（${w}px）`, theme === 'dark', theme);
+  await dctx.close();
+}
+
+// 2) 交互
+const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'] });
+const page = await ctx.newPage();
+page.on('pageerror', (e) => results.consoleErrors.push(`交互 ${page.url()} ${e.message}`));
+page.on('console', (m) => { if (m.type() === 'error') results.consoleErrors.push(`交互 ${page.url()} ${m.text()}`); });
+
+// 品牌卡片顺序
+await page.goto(BASE + '/brands/');
+const firstBrand = await page.locator('main a[href="/brands/lingdongyun/"]').count();
+check('品牌大全包含灵动云链接', firstBrand > 0);
+
+// 搜索
+await page.goto(BASE + '/');
+await page.click('#search-open');
+await page.fill('#search-input', '灵动云');
+await page.waitForSelector('#search-results a[href="/brands/lingdongyun/"]', { timeout: 5000 }).then(() => check('全站搜索命中灵动云', true), () => check('全站搜索命中灵动云', false));
+await page.fill('#search-input', 'vmess');
+await page.waitForSelector('#search-results a[href^="/protocols/vmess"]', { timeout: 5000 }).then(() => check('全站搜索命中 VMess', true), () => check('全站搜索命中 VMess', false));
+await page.keyboard.press('Escape');
+
+// 主题
+const before = await page.evaluate(() => document.documentElement.dataset.theme ?? 'dark');
+await page.click('#theme-toggle');
+const after = await page.evaluate(() => document.documentElement.dataset.theme);
+await page.reload();
+const persisted = await page.evaluate(() => document.documentElement.dataset.theme);
+check('主题切换并持久化', before !== after && persisted === after, `${before}→${after}，刷新后 ${persisted}`);
+await page.click('#theme-toggle');
+
+// 复制优惠码
+await page.goto(BASE + '/coupons/');
+await page.locator('[data-copy="ld888"]').first().click();
+const clip = await page.evaluate(() => navigator.clipboard.readText()).catch(() => '');
+check('复制优惠码 ld888', clip === 'ld888', `剪贴板：${clip}`);
+
+// 收藏 + 对比
+await page.goto(BASE + '/brands/lingdongyun/');
+await page.locator('main [data-fav]').first().click();
+const favCount = await page.textContent('#fav-count');
+check('收藏写入并更新计数', favCount === '1', `计数 ${favCount}`);
+await page.locator('main [data-compare="lingdongyun"]').first().click();
+await page.goto(BASE + '/brands/twilight/');
+await page.locator('main [data-compare="twilight"]').first().click();
+const trayShown = await page.locator('#compare-tray.show').count();
+const cmpList = await page.evaluate(() => JSON.parse(localStorage.getItem('v2j-compare') ?? '[]'));
+check('对比栏加入 2 家并显示', trayShown === 1 && cmpList.length === 2, JSON.stringify(cmpList));
+await page.goto(BASE + '/compare/?b=lingdongyun,twilight');
+await page.waitForTimeout(300);
+const cmpText = await page.textContent('#cmp-table');
+check('对比页渲染两家', !!cmpText && cmpText.includes('灵动云') && cmpText.includes('暮光加速'));
+
+// 兼容矩阵筛选
+await page.goto(BASE + '/compatibility/');
+const m = page.locator('[data-matrix]').filter({ has: page.locator('[data-matrix-status]') }).first();
+const total = await m.locator('tbody tr').count();
+await m.locator('[data-matrix-status]').selectOption('official_client_only');
+const visible = await m.locator('tbody tr:not([hidden])').count();
+check('兼容矩阵按状态筛选', total === 20 && visible > 0 && visible < 20, `${visible}/${total}`);
+await m.locator('[data-matrix-status]').selectOption('confirmed_supported');
+const none = await m.locator('[data-matrix-count]').textContent();
+check('无匹配时显示说明', /没有符合/.test(none ?? ''), none ?? '');
+
+// 预算计算器
+await page.goto(BASE + '/tools/budget/');
+await page.fill('#b-budget', '25');
+await page.fill('#b-gb', '100');
+await page.locator('#b-budget').dispatchEvent('input');
+await page.waitForTimeout(200);
+const rows = await page.locator('#b-rows tr').count();
+const summary = (await page.textContent('#b-summary')) ?? '';
+check('预算计算器产出结果', rows > 0 && summary.trim().length > 0, `${rows} 行`);
+
+// 流量估算
+await page.goto(BASE + '/tools/traffic/');
+await page.waitForTimeout(200);
+const tTotal = (await page.textContent('#t-total')) ?? '';
+check('流量估算显示结果', /\d/.test(tTotal), tTotal.trim().slice(0, 40));
+
+// 协议检查
+await page.goto(BASE + '/tools/protocol-check/');
+await page.waitForTimeout(200);
+const pcRows = await page.locator('#pc-rows tr').count();
+check('协议检查表渲染 20 家', pcRows === 20, `${pcRows} 行`);
+
+// 暂停的推广按钮
+await page.goto(BASE + '/brands/sogo/');
+const sogoLinks = await page.locator('main a[rel*="sponsored"]').count();
+check('Sogo 云推广按钮已暂停', sogoLinks === 0);
+
+// 移动菜单
+const mctx = await browser.newContext({ viewport: { width: 375, height: 800 } });
+const mp = await mctx.newPage();
+await mp.goto(BASE + '/');
+const navHiddenBefore = !(await mp.locator('#main-nav').isVisible());
+await mp.click('#menu-toggle');
+const navVisible = await mp.locator('#main-nav').isVisible();
+const expanded = await mp.getAttribute('#menu-toggle', 'aria-expanded');
+check('移动菜单展开', navHiddenBefore && navVisible && expanded === 'true');
+await mp.screenshot({ path: path.join(shots, 'menu-open-375.png') });
+await mctx.close();
+
+await browser.close();
+server.close();
+// 故意访问的不存在页面会返回 HTTP 404（正确行为），浏览器为此记录的资源错误不计入
+results.consoleErrors = results.consoleErrors.filter((e) => !(e.includes('/no-such-page-e2e/') && e.includes('status of 404')));
+check('无页面脚本错误/控制台错误', results.consoleErrors.length === 0, results.consoleErrors.slice(0, 3).join(' | '));
+writeFileSync(path.join(root, 'reports/e2e.json'), JSON.stringify(results, null, 2));
+const failed = results.checks.filter((c) => !c.ok).length;
+console.log(`E2E：${results.checks.length - failed}/${results.checks.length} 通过`);
+if (failed) process.exitCode = 1;

@@ -1,0 +1,8 @@
+---
+// 已发布的订阅导入权限徽章（只接受 published 记录的取值）。绿色/青色 = 可导入（含条件）；灰蓝 = 官方客户端为主。
+import { PERMISSION_LABEL, PERMISSION_TONE } from '../utils/v2ray';
+interface Props { permission: string; title?: string }
+const { permission, title } = Astro.props;
+const tone = PERMISSION_TONE[permission] ?? 'muted-no';
+---
+<span class={`badge ${tone}`} title={title}>{PERMISSION_LABEL[permission] ?? permission}</span>

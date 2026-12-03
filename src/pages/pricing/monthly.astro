@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SortableTable from '../../components/SortableTable.astro';
+import { yuan } from '../../utils/site';
+import { monthlyPlans, perGb, isLimited } from '../../utils/plans';
+---
+<BaseLayout title="V2Ray机场月付价格：20家月付套餐与流量排序比较" description="V2Ray机场月付套餐比较：汇总20家机场全部月付周期套餐的月付价格、每月流量与每GB成本，可按价格、流量排序，并标注历史限时价。" crumbs={[{ name: '套餐价格', href: '/pricing/' }, { name: '月付套餐', href: '/pricing/monthly/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场月付套餐比较</h1>
+      <p class="muted" style="max-width:880px">共 {monthlyPlans.length} 个月付周期套餐。月付适合首次试用或用量不稳定的用户：先用一个月确认客户端、订阅与线路是否适合，再考虑长周期。价格为历史公开档案标价，未叠加优惠码；“起”为起价。点击表头可排序。</p>
+      <SortableTable id="monthly-table">
+        <table>
+          <caption>元/GB = 月付 ÷ 月流量（1TB 按 1024GB 计）。定制档通常需与客服约定。</caption>
+          <thead><tr><th data-sort="num">#</th><th data-sort="text">品牌</th><th data-sort="text">套餐</th><th data-sort="num">月流量(GB)</th><th data-sort="num">月付</th><th data-sort="num">元/GB</th></tr></thead>
+          <tbody>
+            {monthlyPlans.map((x) => (
+              <tr>
+                <td class="num" data-v={x.brand.order}>{String(x.brand.order).padStart(2, '0')}</td>
+                <td class="nowrap"><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a></td>
+                <td>{x.plan.name}{isLimited(x) && <span class="flag-hist"> · 历史限时</span>}</td>
+                <td class="num" data-v={x.plan.traffic.gb ?? 0}>{x.plan.traffic.raw}</td>
+                <td class="num" data-v={x.plan.prices.monthly!.value}>{yuan(x.plan.prices.monthly!.value, x.plan.prices.monthly!.from)}</td>
+                <td class="num" data-v={perGb(x.plan.prices.monthly!.value, x.plan.traffic.gb) ?? 999}>{perGb(x.plan.prices.monthly!.value, x.plan.traffic.gb) ?? '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </SortableTable>
+      <p class="muted small" style="margin-top:14px">套餐的第三方订阅规则见各品牌资料页（例如灵动云仅破晓、凌霄可经客服领取第三方订阅配置）。另见 <a href="/pricing/annual/">年付套餐</a>、<a href="/tools/pricing-calculator/">套餐计算器</a>。</p>
+    </div>
+  </section>
+</BaseLayout>

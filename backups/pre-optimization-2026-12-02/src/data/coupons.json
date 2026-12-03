@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "lingdongyun",
+    "name": "灵动云",
+    "code": "ld888",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "历史记录：穿云、闲云、惊云、飞云、私人定制不适用；当前适用范围未复核，以结算页为准。"
+  },
+  {
+    "slug": "twilight",
+    "name": "暮光加速",
+    "code": "mm88",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "breezenet",
+    "name": "微风网络",
+    "code": "weifeng90",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "历史记录：清风、信风、长风不适用；当前适用范围未复核，以结算页为准。"
+  },
+  {
+    "slug": "flycat",
+    "name": "飞猫云",
+    "code": "flycat888",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "code": "dly88",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "flyv",
+    "name": "FLYV",
+    "code": "fly20",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "wavenet",
+    "name": "浪网",
+    "code": "lw888",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "invisible",
+    "name": "隐形人",
+    "code": "yxr888",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "laddercloud",
+    "name": "梯子云",
+    "code": "tzy888",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "worryfree",
+    "name": "无忧连接",
+    "code": "woyou666",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "firefly",
+    "name": "Firefly",
+    "code": "firefly",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "globalcloud",
+    "name": "全球云",
+    "code": "qq88",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "civet",
+    "name": "灵猫网络",
+    "code": "lingmao",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "flashleap",
+    "name": "闪跃",
+    "code": "shanyue",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "kuajie",
+    "name": "跨界云",
+    "code": "kuajie",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "sogo",
+    "name": "Sogo云",
+    "code": "SOGO10000",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+  },
+  {
+    "slug": "v2yun",
+    "name": "唯兔云",
+    "code": "rabbit",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "适用套餐及有效性以实际结算为准。"
+  },
+  {
+    "slug": "u1s1",
+    "name": "U1S1",
+    "code": "U1S1",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "适用套餐及有效性以实际结算为准。"
+  },
+  {
+    "slug": "lightspeed",
+    "name": "光速云",
+    "code": "AMM",
+    "discount": 0.8,
+    "discountStatus": "user_confirmed",
+    "scope": "历史资料称部分年付及特价包不参与；以结算为准。"
+  },
+  {
+    "slug": "stardream",
+    "name": "星岛梦",
+    "code": "nmw888",
+    "discount": null,
+    "discountStatus": "unconfirmed",
+    "scope": "用户指定优惠码；折扣比例未确认（公开资料称新人9折，未验券），不套用8折。周期优惠与优惠码不能默认叠加。"
+  }
+]

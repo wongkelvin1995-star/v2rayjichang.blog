@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Matrix from '../../components/ProtocolCompatibilityMatrix.astro';
+import { clients } from '../../utils/content';
+import { abs } from '../../utils/site';
+const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'V2Ray客户端兼容性中心', itemListElement: clients.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.frontmatter.h1, url: abs(`/clients/${p.slug}/`) })) }];
+---
+<BaseLayout title="V2Ray客户端中心：v2rayN、v2rayNG与各平台兼容性" description="V2Ray客户端兼容性中心：介绍v2rayN、v2rayNG、Clash、Shadowrocket及Windows、macOS、Android、iOS、Linux平台的客户端选择、官方项目来源、安全下载注意事项与机场兼容资料。" crumbs={[{ name: '客户端中心', href: '/clients/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">V2Ray Client Compatibility Ecosystem ONE</span>
+      <h1>V2Ray客户端兼容性中心</h1>
+      <p class="lead muted" style="max-width:860px">客户端只是“界面与订阅解析器”，真正决定能否连接的是服务商提供的订阅格式与协议。本中心按客户端与平台分别整理官方项目来源、协议支持（以官方说明为准）与使用条件。软件请只从官方 GitHub 仓库或官方应用商店获取，本站不托管任何安装包，也不提供免费节点、测试账号或订阅转换服务。</p>
+      <div class="grid grid-3" style="margin-top:24px">
+        {clients.map((p) => (
+          <a class="card link-card" href={`/clients/${p.slug}/`}>
+            <div class="kicker">{p.frontmatter.navLabel}</div>
+            <h2 style="font-size:20px">{p.frontmatter.h1}</h2>
+            <p class="muted small">{p.frontmatter.description}</p>
+          </a>
+        ))}
+      </div>
+      <h2 style="margin-top:36px">20家机场客户端资料矩阵</h2>
+      <Matrix columns={['officialClient', 'thirdPartySub', 'v2rayN', 'v2rayNG', 'clash', 'shadowrocket']} id="m-clients" />
+    </div>
+  </section>
+</BaseLayout>

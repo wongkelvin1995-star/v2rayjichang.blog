@@ -1,0 +1,29 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { SITE } from '../utils/site';
+const schema = { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url };
+---
+<PageLayout title="关于本站与作者：V2RAY机场推荐的定位和编辑原则" description="关于V2RAY机场推荐：独立的V2Ray网络协议知识与机场选购博客，介绍作者凯文、网站定位、内容编辑标准、资料来源与技术文档参考，并声明本站不是V2Ray或V2Fly官方网站。" h1="关于本站" path="/about/" name="关于本站">
+  <h2>网站定位</h2>
+  <p>{SITE.name}（{SITE.englishName}，v2rayjichang.blog）是一个独立的中文博客，围绕三件事展开：V2Ray相关网络协议知识、客户端与订阅兼容性、20家机场品牌的公开资料整理。网站帮助读者在购买前弄清楚协议、订阅格式、客户端、流量与价格之间的关系。</p>
+  <p><strong>本站不是 V2Ray、V2Fly、Project X（Xray）或任何客户端项目的官方网站</strong>，与这些开源项目没有隶属或合作关系；也不是任何机场品牌的官方网站。</p>
+  <h2>作者</h2>
+  <p>作者署名：{SITE.author}。负责资料整理、文章撰写与编辑审核。本站不声称任何网络工程资质或技术团队背景，也不展示虚构的个人测试经历；内容以公开资料、官方文档与站长确认的信息为依据。</p>
+  <h2>内容编辑标准</h2>
+  <ul>
+    <li>品牌事实只来自统一资料库，每个字段可追溯来源与核实日期；</li>
+    <li>协议与客户端知识参考官方文档与官方仓库，版本信息注明核查日期；</li>
+    <li>没有实测的内容不称为测试报告；</li>
+    <li>不公开订阅链接、UUID、Token、账号密码、测试IP等敏感信息；</li>
+    <li>不复制其他网站的文章、推荐文案或FAQ。</li>
+  </ul>
+  <h2>技术文档参考</h2>
+  <ul>
+    <li><a href="https://www.v2fly.org/" rel="noopener" target="_blank">V2Fly 官方文档</a> · <a href="https://guide.v2fly.org/" rel="noopener" target="_blank">V2Fly 白话文指南</a></li>
+    <li><a href="https://github.com/v2fly/v2ray-core" rel="noopener" target="_blank">v2fly/v2ray-core</a> · <a href="https://github.com/XTLS/Xray-core" rel="noopener" target="_blank">XTLS/Xray-core</a></li>
+    <li><a href="https://github.com/2dust/v2rayN" rel="noopener" target="_blank">2dust/v2rayN</a> · <a href="https://github.com/2dust/v2rayNG" rel="noopener" target="_blank">2dust/v2rayNG</a></li>
+  </ul>
+  <h2>相关页面</h2>
+  <p><a href="/methodology/">推荐标准</a> · <a href="/disclosure/">推广关系声明</a> · <a href="/updates/">更新日志</a> · <a href="/contact/">联系与纠错</a> · <a href="/privacy/">隐私政策</a></p>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</PageLayout>

@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+import { RATE } from '../../scripts/calc';
+const fields = [
+  ['video4k', '4K 视频（小时/天）', 0, RATE.video4k],
+  ['video1080', '1080p 视频（小时/天）', 1, RATE.video1080],
+  ['video720', '720p 视频（小时/天）', 0, RATE.video720],
+  ['call', '视频通话（小时/天）', 0, RATE.call],
+  ['browse', '网页与社交（小时/天）', 2, RATE.browse],
+  ['music', '音乐流媒体（小时/天）', 1, RATE.music],
+  ['game', '网络游戏（小时/天）', 0, RATE.game],
+] as const;
+---
+<BaseLayout title="V2Ray流量计算器：按使用时长估算每月机场流量" description="V2Ray机场流量需求计算器：输入每天看视频、通话、浏览与游戏时长及每月下载量，估算每月需要的流量，并推荐合适的流量档位与符合条件的套餐数量。估算值可自行修改。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '流量计算器', href: '/tools/traffic/' }]}>
+  <ToolData />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场流量需求计算器</h1>
+      <p class="muted" style="max-width:860px">每小时流量为常见码率的粗略估计（括号内，可修改），不是测量值，不同平台、清晰度和编码差异很大。结果已加上冗余比例，用于选择流量档位。</p>
+      <form class="card" id="t-form" style="margin:16px 0" onsubmit="return false">
+        <div class="form-grid">
+          {fields.map(([k, label, def, rate]) => (
+            <div>
+              <label class="field">{label}<input type="number" min="0" max="24" step="0.5" value={def} data-t-hours={k} inputmode="decimal" /></label>
+              <label class="field xs" style="margin-top:4px">估算 GB/小时<input type="number" min="0" step="0.01" value={rate} data-t-rate={k} inputmode="decimal" /></label>
+            </div>
+          ))}
+          <label class="field">每月额外下载（GB）<input type="number" id="t-dl" min="0" step="5" value="10" inputmode="numeric" /></label>
+          <label class="field">每月使用天数<input type="number" id="t-days" min="1" max="31" value="30" inputmode="numeric" /></label>
+          <label class="field">冗余比例（%）<input type="number" id="t-buffer" min="0" max="100" value="20" inputmode="numeric" /></label>
+        </div>
+      </form>
+      <div class="result-box" aria-live="polite">
+        <div class="muted small">预计每月流量</div>
+        <div class="big" id="t-total">—</div>
+        <p id="t-tier" class="mb0"></p>
+        <p id="t-plans" class="muted small mb0"></p>
+      </div>
+      <p class="muted small" style="margin-top:14px">下一步：用 <a href="/tools/budget/">预算计算器</a> 按该流量筛选套餐；一次性总量包请按“总量 ÷ 每月用量”估算可用月数。</p>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData } from '../../scripts/tooldata';
+  import { monthlyTraffic, suggestTier, RATE } from '../../scripts/calc';
+  const { brands } = loadData();
+  const num = (el: Element | null) => Number((el as HTMLInputElement | null)?.value) || 0;
+  function run() {
+    const rate = { ...RATE } as Record<keyof typeof RATE, number>;
+    const hours = {} as Record<keyof typeof RATE, number>;
+    (Object.keys(RATE) as (keyof typeof RATE)[]).forEach((k) => {
+      rate[k] = num(document.querySelector(`[data-t-rate="${k}"]`));
+      hours[k] = num(document.querySelector(`[data-t-hours="${k}"]`));
+    });
+    const gb = monthlyTraffic({ ...hours, downloadsGb: num(document.getElementById('t-dl')), days: num(document.getElementById('t-days')) || 30, buffer: num(document.getElementById('t-buffer')) / 100 }, rate);
+    document.getElementById('t-total')!.textContent = `${gb} GB/月`;
+    document.getElementById('t-tier')!.textContent = `建议档位：${suggestTier(gb)}`;
+    const n = brands.reduce((s, b) => s + b.plans.filter((p) => p.kind === 'monthly' && (p.gb ?? 0) >= gb).length, 0);
+    const cheapest = brands.flatMap((b) => b.plans.filter((p) => p.kind === 'monthly' && (p.gb ?? 0) >= gb && p.m != null && !p.from && !/限时/.test(p.name)).map((p) => ({ b, p }))).sort((a, c) => a.p.m! - c.p.m!)[0];
+    document.getElementById('t-plans')!.innerHTML = `资料库中有 ${n} 个周期套餐的月流量 ≥ ${gb}GB。` + (cheapest ? ` 其中月付标价最低：<a href="/brands/${cheapest.b.slug}/#pricing">${cheapest.b.name} ${cheapest.p.name}</a>（¥${cheapest.p.m}，${cheapest.p.traffic}）。` : '');
+  }
+  document.getElementById('t-form')!.addEventListener('input', run);
+  run();
+</script>

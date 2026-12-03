@@ -1,0 +1,129 @@
+---
+// 兼容性查询中心：机场 → 套餐 → 系统 → 协议 → 客户端。
+// 只有已发布的品牌记录与客户端官方文档证据参与判断；没有记录的组合不会被判为兼容。
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FaqList from '../../components/FaqList.astro';
+import { brands, pricing } from '../../utils/site';
+import { permissionsFor, protocolsFor, PERMISSION_TONE, clientCatalog, supportItem, ITEM_LABEL, PERMISSION_LABEL, OS_LABEL, OS_PAGE, PROTOCOL_KEYS, releaseById, publishedPermissions } from '../../utils/v2ray';
+
+const data = {
+  brands: brands.map((b) => ({
+    slug: b.slug, name: b.displayName,
+    plans: (pricing[b.slug] ?? []).map((p) => p.name),
+    protos: protocolsFor(b.slug), protoRaw: b.network.protocolsRaw ?? '', checked: b.checkedDate,
+    perms: permissionsFor(b.slug).map((p) => ({ scope: p.package_scope, perm: p.import_permission, label: PERMISSION_LABEL[p.import_permission ?? ''], conditions: p.conditions, summary: p.summary, date: p.verified_at, src: p.source_label ?? '品牌规则' })),
+  })),
+  clients: clientCatalog.filter((c) => c.kind !== 'core').map((c) => ({
+    id: c.id, name: c.name, os: c.os, page: c.page, download: c.download, version: releaseById(c.id)?.version ?? '',
+    support: Object.fromEntries(PROTOCOL_KEYS.map((k) => [k, supportItem(c.id, k)?.supported === true ? supportItem(c.id, k)!.source : ''])),
+  })),
+  tone: PERMISSION_TONE, os: OS_LABEL, osPage: OS_PAGE, protos: PROTOCOL_KEYS.map((k) => [k, ITEM_LABEL[k]]),
+};
+const json = JSON.stringify(data).replace(/</g, '\\u003c');
+const faq = [
+  { q: '为什么大多数机场查不出“兼容”结论？', a: '协议、订阅和客户端要分开判断。站长提供的 2026-12-03 品牌资料写明了 19 家机场的节点协议和订阅政策，其中多数家写明不提供订阅、不支持或不推荐第三方客户端，只用官方客户端连接。机场用 VLESS 或 Shadowsocks，并不代表可以导入 v2rayN；只有品牌允许第三方导入、提供该协议、客户端文档支持三项同时成立，才会给出结论。' },
+  { q: '哪些机场的资料写明支持第三方客户端？', a: '按站长提供的品牌资料（2026-12-03）：梯子云提供通用订阅，资料列出 Clash、Clash Verge、Shadowrocket、sing-box；飞猫云资料写支持导入 Clash、小火箭，但不推荐使用订阅链接；灵动云破晓、凌霄套餐可联系客服领取第三方订阅配置（站长书面确认，2026-12-01）。资料没有列出 v2rayN 时，本站不据此认定可导入。' },
+  { q: '客户端支持某个协议，是否代表能连上某家机场？', a: '不代表。客户端支持只是文档层面的条件之一，还需要机场允许第三方客户端导入、提供该协议的节点，以及订阅格式与客户端匹配。本工具会把三项分别列出。' },
+  { q: '灵动云哪些套餐可以使用 v2rayN、v2rayNG 等第三方客户端？', a: '根据站长书面确认的品牌规则（2026-12-01），灵动云破晓、凌霄套餐可联系客服领取第三方订阅配置，其他套餐使用灵动云官方客户端。领取到的配置在哪些客户端可用，取决于配置格式。' },
+  { q: '查询中心会上传我的订阅或节点信息吗？', a: '不会。查询中心只需要选择机场、套餐、系统、协议与客户端，不需要也不接收订阅链接、UUID 或密码，全部计算在浏览器本地完成。' },
+  { q: '如何判断一条分享链接使用的协议？', a: '可以使用本站的协议识别工具，它在浏览器本地解析 vmess://、vless://、trojan://、ss:// 等链接，只显示协议、传输层与安全层，不上传任何内容。' },
+];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<BaseLayout title="V2Ray兼容性查询：机场套餐、系统、协议与客户端逐级核对" description="V2Ray兼容性查询中心：按机场、套餐、操作系统、代理协议与客户端逐级核对订阅权限与客户端支持。只采用已核查的品牌规则与客户端官方文档，不按品牌名推断，不上传任何订阅信息。" crumbs={[{ name: '兼容性查询', href: '/compatibility/' }]} schema={schema}>
+  <script type="application/json" id="cc-data" set:html={json} />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Compatibility Lookup</span>
+      <h1>V2Ray兼容性查询中心</h1>
+      <p class="lead muted" style="max-width:900px">兼容需要三个条件同时成立：<strong>机场允许该套餐导入第三方客户端</strong>、<strong>机场提供所选协议</strong>、<strong>客户端支持该协议与配置格式</strong>。本工具把三项分开显示，只有全部有可核查来源时才给出“兼容”结论。</p>
+
+      <form class="card" id="cc-form" style="margin:18px 0" onsubmit="return false">
+        <div class="form-grid">
+          <label class="field">① 机场<select id="cc-brand">{brands.map((b) => <option value={b.slug}>{b.displayName}</option>)}</select></label>
+          <label class="field">② 套餐<select id="cc-plan"></select></label>
+          <label class="field">③ 操作系统<select id="cc-os">{Object.entries(OS_LABEL).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+          <label class="field">④ 代理协议<select id="cc-proto">{PROTOCOL_KEYS.map((k) => <option value={k}>{ITEM_LABEL[k]}</option>)}</select></label>
+          <label class="field">⑤ 客户端<select id="cc-client"></select></label>
+        </div>
+      </form>
+      <div id="cc-out" aria-live="polite"></div>
+
+      <div class="grid grid-3" style="margin-top:28px">
+        <a class="card link-card" href="/compatibility/matrix/"><h2 class="h3">兼容矩阵</h2><p class="muted small mb0">协议层、传输层、安全层与格式层的客户端支持总表，已核查机场权限 {publishedPermissions.length} 条。</p></a>
+        <a class="card link-card" href="/compatibility/clash/"><h2 class="h3">V2Ray 与 Clash 兼容</h2><p class="muted small mb0">Clash YAML 与 V2Ray 分享链接的差异，以及转换注意事项。</p></a>
+        <a class="card link-card" href="/compatibility/sing-box/"><h2 class="h3">sing-box 兼容</h2><p class="muted small mb0">sing-box JSON 配置与 V2Ray 协议字段对照。</p></a>
+        <a class="card link-card" href="/compatibility/mihomo/"><h2 class="h3">mihomo 兼容</h2><p class="muted small mb0">mihomo（Clash Meta 内核）支持的协议与传输。</p></a>
+        <a class="card link-card" href="/tools/protocol-identifier/"><h2 class="h3">协议识别工具</h2><p class="muted small mb0">本地解析分享链接，识别协议、传输与安全层。</p></a>
+        <a class="card link-card" href="/tools/permission-lookup/"><h2 class="h3">第三方订阅权限查询</h2><p class="muted small mb0">查看各机场已核查的套餐订阅规则。</p></a>
+      </div>
+
+      <h2 style="margin-top:36px">兼容性查询常见问题</h2>
+      <FaqList items={faq} />
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  type Perm = { scope: string[]; perm: string; label: string; conditions: string[]; summary: string; date: string; src: string };
+  type D = { tone: Record<string, string>; brands: { slug: string; name: string; plans: string[]; protos: string[]; protoRaw: string; checked: string; perms: Perm[] }[]; clients: { id: string; name: string; os: string[]; page: string; download: string; version: string; support: Record<string, string> }[]; os: Record<string, string>; osPage: Record<string, string>; protos: [string, string][] };
+  const d: D = JSON.parse(document.getElementById('cc-data')!.textContent!);
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  const brandSel = $<HTMLSelectElement>('cc-brand'), planSel = $<HTMLSelectElement>('cc-plan'), osSel = $<HTMLSelectElement>('cc-os'), protoSel = $<HTMLSelectElement>('cc-proto'), clientSel = $<HTMLSelectElement>('cc-client');
+  const protoName = (k: string) => d.protos.find((p) => p[0] === k)?.[1] ?? k;
+  const tone = d.tone;
+  function fillPlans() {
+    const b = d.brands.find((x) => x.slug === brandSel.value)!;
+    planSel.innerHTML = b.plans.map((p) => `<option>${esc(p)}</option>`).join('');
+  }
+  function fillClients() {
+    const list = d.clients.filter((c) => c.os.includes(osSel.value));
+    const keep = clientSel.value;
+    clientSel.innerHTML = list.map((c) => `<option value="${c.id}">${esc(c.name)}</option>`).join('');
+    if (list.some((c) => c.id === keep)) clientSel.value = keep;
+  }
+  function step(n: number, title: string, body: string, state: 'ok' | 'stop' | 'open') {
+    const mark = state === 'ok' ? '<span class="badge ok">有来源</span>' : state === 'stop' ? '<span class="badge official">不适用</span>' : '<span class="badge muted-no">本站无发布记录</span>';
+    return `<div class="card cc-step"><div class="row" style="justify-content:space-between"><strong>${n}. ${title}</strong>${mark}</div><p class="small mb0" style="margin-top:8px">${body}</p></div>`;
+  }
+  function run() {
+    const b = d.brands.find((x) => x.slug === brandSel.value)!;
+    const plan = planSel.value, os = osSel.value, proto = protoSel.value;
+    const c = d.clients.find((x) => x.id === clientSel.value);
+    const perm = b.perms.find((p) => p.scope.includes(plan));
+    const out: string[] = [];
+    let s1: 'ok' | 'stop' | 'open' = 'open', body1 = `本站没有发布${esc(b.name)}「${esc(plan)}」的第三方订阅权限记录，请以${esc(b.name)}账户中心与客服说明为准。品牌资料见 <a href="/brands/${b.slug}/">${esc(b.name)}资料页</a>。`;
+    if (perm) {
+      const official = perm.perm === 'official_client_only' || perm.perm === 'discouraged';
+      s1 = official ? 'stop' : 'ok';
+      body1 = `<span class="badge ${tone[perm.perm] ?? 'cond'}">${esc(perm.label)}</span> ${esc(perm.summary || perm.conditions.join('；'))}${official ? '该套餐请使用品牌官方客户端，第三方客户端组合不适用。' : ''}（${esc(perm.src)}，${esc(perm.date)}）`;
+    }
+    out.push(step(1, '套餐是否允许第三方客户端', body1, s1));
+    const hasProto = b.protos.includes(proto);
+    out.push(step(2, `机场是否提供 ${esc(protoName(proto))}`, hasProto
+      ? `${esc(b.name)}品牌资料记载节点协议：${esc(b.protoRaw)}（站长提供的品牌资料，${esc(b.checked)}）。`
+      : b.protos.length
+        ? `${esc(b.name)}品牌资料记载的协议是 ${esc(b.protoRaw)}，没有 ${esc(protoName(proto))}。`
+        : `本站没有发布${esc(b.name)}提供 ${esc(protoName(proto))} 的记录。${perm && perm.perm === 'conditional' ? '协议由客服提供的配置决定，领取后可用 <a href="/tools/protocol-identifier/">协议识别工具</a> 在本地查看。' : ''}`,
+      hasProto ? 'ok' : b.protos.length ? 'stop' : 'open'));
+    if (c) {
+      const src = c.support[proto];
+      out.push(step(3, `${esc(c.name)} 是否支持 ${esc(protoName(proto))}`, src
+        ? `${esc(c.name)} 官方文档声明支持 ${esc(protoName(proto))}（文档层面，非连接测试）。来源：<a href="${esc(src)}" target="_blank" rel="nofollow noopener">${esc(src)}</a>。当前版本 <span class="mono">${esc(c.version || '—')}</span>，<a href="${c.download}">下载与安装说明</a>。`
+        : `本站没有收录 ${esc(c.name)} 官方文档对 ${esc(protoName(proto))} 的支持说明，因此不计为支持。`, src ? 'ok' : 'open'));
+    } else {
+      out.push(step(3, '客户端', `${esc(d.os[os])} 下暂无收录的客户端，见 <a href="${d.osPage[os]}">${esc(d.os[os])} 下载中心</a>。`, 'open'));
+    }
+    const clientOk = Boolean(c && c.support[proto]);
+    const verdict = s1 === 'stop'
+      ? `<p class="notice small"><strong>结论：</strong>${esc(b.name)}这个套餐按品牌资料应使用官方客户端${hasProto ? `（节点协议 ${esc(protoName(proto))} 由官方客户端处理）` : ''}，不适用第三方客户端组合。</p>`
+      : s1 === 'ok' && hasProto && clientOk
+        ? `<p class="notice info small"><strong>结论：</strong>三项都有来源：品牌允许第三方导入、节点使用 ${esc(protoName(proto))}、${esc(c!.name)} 文档声明支持该协议。仍需确认品牌订阅格式能被 ${esc(c!.name)} 识别；这是文档层面的判断，不是连接测试结果。</p>`
+        : `<p class="notice info small"><strong>结论：</strong>三个条件没有全部取得可核查来源，本工具不给出“兼容”结论。${s1 === 'ok' ? '该套餐允许第三方导入，取得订阅后对照配置格式选择客户端即可。' : ''}</p>`;
+    $('cc-out').innerHTML = `<div class="grid grid-3">${out.join('')}</div>${verdict}`;
+  }
+  brandSel.addEventListener('change', () => { fillPlans(); run(); });
+  osSel.addEventListener('change', () => { fillClients(); run(); });
+  [planSel, protoSel, clientSel].forEach((el) => el.addEventListener('change', run));
+  fillPlans(); fillClients(); run();
+</script>

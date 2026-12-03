@@ -1,0 +1,49 @@
+---
+import StatusBadge from './StatusBadge.astro';
+import RegisterButton from './RegisterButton.astro';
+import { yuan, couponLabel, type Brand } from '../utils/site';
+interface Props { brand: Brand; headingLevel?: 'h2' | 'h3' }
+const { brand: b, headingLevel = 'h3' } = Astro.props;
+const H = headingLevel;
+const official = b.compat.officialClient;
+---
+<article class={`bcard ${b.order === 1 ? 'flag' : ''}`} data-brand={b.slug} data-v2ray={b.compat.v2ray.status} data-sub={b.compat.thirdPartySub.status}>
+  <div class="bcard-top">
+    <div class="monogram" aria-hidden="true">{b.name.slice(0, 1)}</div>
+    <div style="min-width:0">
+      <div class="rank">编辑推荐 #{String(b.order).padStart(2, '0')}{b.order === 1 && ' · 旗舰'}</div>
+      <H><a href={`/brands/${b.slug}/`} style="color:inherit">{b.displayName}</a></H>
+      <div class="en">{b.englishName}{b.englishNameSource === 'pinyin' ? '（拼音）' : ''}</div>
+    </div>
+  </div>
+  <p class="tagline">{b.tagline}</p>
+  <div class="stack">
+    <div class="price-row">
+      <div class="price-box">
+        <div class="lbl">最低记录月付</div>
+        <div class="val">{yuan(b.minMonthly.price)}</div>
+        <div class="sub">{b.minMonthly.traffic ?? '—'}{b.historicalPriceFlags.some((f) => f.includes('限时')) && <span class="flag-hist"> · 限时</span>}</div>
+      </div>
+      <div class="price-box">
+        <div class="lbl">最低记录年付</div>
+        <div class="val">{yuan(b.minYearly.price)}</div>
+        <div class="sub">{b.minYearly.traffic ?? '—'} · 折{yuan(b.minYearly.perMonth)}/月</div>
+      </div>
+    </div>
+    <ul class="compat-list" aria-label={`${b.name}兼容性摘要`}>
+      <li><span>V2Ray兼容性</span><StatusBadge status={b.compat.v2ray.status} note={b.compat.v2ray.note} /></li>
+      <li><span>第三方订阅</span><StatusBadge status={b.compat.thirdPartySub.status} note={b.compat.thirdPartySub.note} /></li>
+      <li><span>官方客户端</span><StatusBadge status={official.status} note={official.note} /></li>
+    </ul>
+  </div>
+  <div class="coupon-row">
+    <span>优惠码 <code>{b.coupon.code}</code> <span class="muted xs">{couponLabel(b)}</span></span>
+    <button class="btn btn-sm" type="button" data-copy={b.coupon.code} aria-label={`复制${b.name}优惠码 ${b.coupon.code}`}>复制</button>
+  </div>
+  <p class="muted xs mb0">年付需一次付清；价格为历史档案标价，以结算页为准。</p>
+  <div class="bcard-actions">
+    <a class="btn btn-sm" href={`/brands/${b.slug}/`}>查看详情</a>
+    <button class="btn btn-sm" type="button" data-compare={b.slug} aria-pressed="false">加入对比</button>
+    <div class="full"><RegisterButton brand={b} size="sm" /></div>
+  </div>
+</article>

@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StatusBadge from '../components/StatusBadge.astro';
+import RegisterButton from '../components/RegisterButton.astro';
+import { brands, yuan, abs } from '../utils/site';
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: 'V2Ray机场编辑推荐榜',
+  description: '按编辑展示顺序排列的20家机场，不是测速排名。',
+  itemListElement: brands.map((b) => ({ '@type': 'ListItem', position: b.order, name: b.displayName, url: abs(`/brands/${b.slug}/`) })),
+}];
+---
+<BaseLayout title="V2Ray机场排行榜：20家编辑推荐顺序与选购理由" description="V2Ray机场编辑推荐榜：20家机场按编辑顺序排列，灵动云为第一旗舰推荐。逐家列出推荐理由、兼容性状态、最低价格与限制，并说明此顺序不是测速或兼容性排名。" crumbs={[{ name: '编辑推荐榜', href: '/ranking/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场编辑推荐榜</h1>
+      <div class="notice info" style="max-width:900px">
+        <strong>这不是测速排名。</strong>排序为用户指定的编辑展示顺序，灵动云固定为第一旗舰推荐；它综合了资料完整度、套餐覆盖与商业合作关系（本站与列出品牌存在推广关系，见 <a href="/disclosure/">推广关系声明</a>）。V2Ray兼容性需单独查看状态列，目前20家中没有品牌达到“资料明确支持”。评选说明见 <a href="/methodology/">推荐标准</a>。
+      </div>
+      <ol class="stack" style="list-style:none;padding:0;margin-top:24px">
+        {brands.map((b) => (
+          <li class="card" style="display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px">
+            <div class="mono" style="font-size:28px;font-weight:700;color:var(--teal)">{String(b.order).padStart(2, '0')}</div>
+            <div>
+              <h2 style="font-size:22px;margin-bottom:4px"><a href={`/brands/${b.slug}/`} style="color:inherit">{b.displayName}</a>{b.order === 1 && <span class="tag" style="margin-left:8px">第一旗舰推荐</span>}</h2>
+              <p class="muted small" style="margin-bottom:8px">{b.tagline}</p>
+              <div class="row small" style="margin-bottom:8px">
+                <span>月付 <strong class="mono">{yuan(b.minMonthly.price)}</strong>（{b.minMonthly.traffic}）</span>
+                <span>年付 <strong class="mono">{yuan(b.minYearly.price)}</strong>（折{yuan(b.minYearly.perMonth)}/月，一次付清）</span>
+                <span>V2Ray <StatusBadge status={b.compat.v2ray.status} /></span>
+                <span>第三方订阅 <StatusBadge status={b.compat.thirdPartySub.status} /></span>
+              </div>
+              <p class="small mb0"><strong>推荐理由：</strong>{b.strengths.join('；')}。<strong>注意：</strong>{b.limitations[0]}。</p>
+              <div class="row" style="margin-top:10px">
+                <a class="btn btn-sm" href={`/brands/${b.slug}/`}>完整资料</a>
+                <div style="min-width:200px"><RegisterButton brand={b} size="sm" /></div>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+---
+<BaseLayout title="V2Ray客户端需求匹配：按设备与客户端筛选机场资料" description="V2Ray机场客户端需求匹配工具：选择设备类型（Windows、macOS、Android、iOS、Linux）与客户端偏好（v2rayN、v2rayNG、Clash、Shadowrocket或官方客户端），匹配有相应资料记录的品牌。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '客户端匹配', href: '/tools/client-match/' }]}>
+  <ToolData />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>客户端与需求匹配工具</h1>
+      <p class="muted" style="max-width:860px">匹配依据是品牌资料中的客户端与订阅记录。结果按资料强度分组：<strong>条件支持</strong>（有资料，但需特定套餐或账户开放）、<strong>官方客户端</strong>（只能用品牌客户端）、<strong>待确认</strong>（资料不足）。没有任何结果代表“资料不足”，不代表一定不能用。</p>
+      <form class="card" id="cm-form" style="margin:16px 0" onsubmit="return false">
+        <fieldset style="border:0;padding:0;margin:0 0 12px">
+          <legend class="muted small" style="margin-bottom:6px">我的设备（可多选）</legend>
+          <div class="chip-group">
+            {[['windows', 'Windows'], ['macos', 'macOS'], ['android', 'Android'], ['ios', 'iOS'], ['linux', 'Linux']].map(([v, l], i) => <label class="check"><input type="checkbox" name="dev" value={v} checked={i === 0 || i === 2} /> {l}</label>)}
+          </div>
+        </fieldset>
+        <div class="form-grid">
+          <label class="field">客户端偏好
+            <select id="cm-pref">
+              <option value="third">想用第三方客户端（v2rayN / v2rayNG / Clash / Shadowrocket）</option>
+              <option value="official">官方客户端即可</option>
+              <option value="any">都可以</option>
+            </select>
+          </label>
+        </div>
+      </form>
+      <div id="cm-advice" class="notice info small" aria-live="polite"></div>
+      <div id="cm-out" class="grid grid-3" style="margin-top:16px" aria-live="polite"></div>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, esc, badge } from '../../scripts/tooldata';
+  const { brands, labels } = loadData();
+  const CLIENT_FOR: Record<string, { key: string; name: string; href: string }[]> = {
+    windows: [{ key: 'v2rayN', name: 'v2rayN', href: '/clients/v2rayn/' }, { key: 'clash', name: 'Clash 系客户端', href: '/clients/clash/' }],
+    macos: [{ key: 'clash', name: 'Clash 系客户端', href: '/clients/clash/' }, { key: 'v2rayN', name: 'v2rayN（macOS 版）', href: '/clients/v2rayn/' }],
+    android: [{ key: 'v2rayNG', name: 'v2rayNG', href: '/clients/v2rayng/' }, { key: 'clash', name: 'Clash 系客户端', href: '/clients/clash/' }],
+    ios: [{ key: 'shadowrocket', name: 'Shadowrocket', href: '/clients/shadowrocket/' }],
+    linux: [{ key: 'v2rayN', name: 'v2rayN（Linux 版）', href: '/clients/linux/' }],
+  };
+  const RANK: Record<string, number> = { confirmed_supported: 0, conditional_supported: 1, official_client_only: 2, legacy_only: 3, discouraged: 4, unconfirmed: 5, confirmed_unsupported: 6 };
+  function run() {
+    const devs = [...document.querySelectorAll<HTMLInputElement>('input[name=dev]:checked')].map((i) => i.value);
+    const pref = (document.getElementById('cm-pref') as HTMLSelectElement).value;
+    const keys = [...new Set(devs.flatMap((d) => CLIENT_FOR[d].map((c) => c.key)))];
+    document.getElementById('cm-advice')!.innerHTML = devs.length
+      ? '常见第三方客户端参考：' + devs.map((d) => `${d}：${CLIENT_FOR[d].map((c) => `<a href="${c.href}">${c.name}</a>`).join(' / ')}`).join('；') + '。客户端仅从官方仓库或官方应用商店获取。' + (devs.includes('linux') ? ' 注意：20家资料中均没有 Linux 客户端记录。' : '')
+      : '请至少选择一种设备。';
+    const scored = brands.map((b) => {
+      let s: string;
+      if (pref === 'official') s = b.compat.officialClient.s;
+      else {
+        const statuses = keys.map((k) => b.compat[k].s);
+        if (pref === 'any') statuses.push(b.compat.officialClient.s);
+        s = statuses.sort((a, c) => RANK[a] - RANK[c])[0] ?? 'unconfirmed';
+      }
+      return { b, s };
+    }).sort((x, y) => RANK[x.s] - RANK[y.s] || x.b.order - y.b.order);
+    document.getElementById('cm-out')!.innerHTML = scored.map(({ b, s }) => `
+      <div class="card">
+        <div class="row" style="justify-content:space-between"><strong><a href="/brands/${b.slug}/#clients">${esc(b.displayName)}</a></strong>${badge(labels, s)}</div>
+        <ul class="compat-list" style="margin-top:8px">${(pref === 'official' ? ['officialClient'] : keys).map((k) => `<li><span>${k === 'officialClient' ? '官方客户端' : k}</span>${badge(labels, b.compat[k].s)}</li>`).join('')}</ul>
+        <p class="muted xs mb0" style="margin-top:8px">${esc(devs.map((d) => b.clients[d] ? `${d}：${b.clients[d]}` : '').filter(Boolean).join('；') || '资料未列出所选设备的客户端')}</p>
+      </div>`).join('');
+  }
+  document.getElementById('cm-form')!.addEventListener('change', run);
+  run();
+</script>

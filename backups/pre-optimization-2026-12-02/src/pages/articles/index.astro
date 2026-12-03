@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { articles, GROUPS } from '../../utils/content';
+import { SITE, abs } from '../../utils/site';
+const groups = Object.entries(GROUPS).map(([k, v]) => ({ key: k, name: v, items: articles.filter((a) => a.frontmatter.group === k) }));
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'Blog', name: `${SITE.name} 原创文章`, url: abs('/articles/'), inLanguage: 'zh-CN',
+  blogPost: articles.map((a) => ({ '@type': 'BlogPosting', headline: a.frontmatter.h1, url: abs(`/articles/${a.slug}/`), datePublished: a.frontmatter.published, dateModified: a.frontmatter.updated })),
+}];
+---
+<BaseLayout title="V2Ray技术文章：协议、客户端与机场选购原创专题" description="V2Ray原创技术文章：40篇专题覆盖V2Ray核心知识、20家机场客户端与订阅政策、v2rayN与v2rayNG、Clash与Shadowrocket兼容性、套餐成本与网络质量判断。" crumbs={[{ name: '技术文章', href: '/articles/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray原创技术文章</h1>
+      <p class="muted" style="max-width:820px">共 {articles.length} 篇，按四个专题分组。文章基于公开资料与官方文档撰写，没有实测的内容不会标注为测试报告。<a href="/rss.xml">RSS 订阅</a></p>
+      {groups.map((g) => (
+        <section style="margin-top:32px" aria-labelledby={`g-${g.key}`}>
+          <h2 id={`g-${g.key}`}>{g.key}组 · {g.name}（{g.items.length}篇）</h2>
+          <div class="grid grid-3">
+            {g.items.map((a) => (
+              <a class="card link-card" href={`/articles/${a.slug}/`}>
+                <div class="kicker">#{String(a.frontmatter.num).padStart(2, '0')} · {a.frontmatter.updated}</div>
+                <h3 style="font-size:18px">{a.frontmatter.h1}</h3>
+                <p class="muted small mb0">{a.frontmatter.description}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "owner-confirmation-2026-12-01",
+    "type": "owner_written_confirmation",
+    "title": "站长书面确认的品牌规则（V2RAY机场推荐执行指令 V1.0）",
+    "url": null,
+    "date": "2026-12-01",
+    "label": "站长书面确认",
+    "scope": "灵动云第三方订阅领取规则"
+  },
+  {
+    "id": "owner-md-2026-12-03",
+    "type": "owner_provided_brand_data",
+    "title": "推荐机场资料库_19家_2026-12-03.md（站长提供）",
+    "url": null,
+    "date": "2026-12-03",
+    "label": "站长提供的品牌资料",
+    "scope": "19 家品牌的套餐价格、优惠码、推广链接、节点、协议、订阅与第三方客户端政策、测速记录"
+  },
+  {
+    "id": "md-2026-12-01",
+    "type": "historical_md",
+    "title": "20家机场核心资料_推广链接完整版.md",
+    "url": null,
+    "date": "2026-12-01",
+    "scope": "品牌名称、套餐、历史价格、优惠码、推广链接；协议与兼容性记录只作内部参考"
+  },
+  {
+    "id": "release-v2ray-core",
+    "type": "github_release_api",
+    "title": "v2fly/v2ray-core 发布信息",
+    "url": "https://github.com/v2fly/v2ray-core/releases/tag/v5.53.0",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-xray-core",
+    "type": "github_release_api",
+    "title": "XTLS/Xray-core 发布信息",
+    "url": "https://github.com/XTLS/Xray-core/releases/tag/v26.11.9",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-v2rayn",
+    "type": "github_release_api",
+    "title": "2dust/v2rayN 发布信息",
+    "url": "https://github.com/2dust/v2rayN/releases/tag/7.25.6",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-v2rayng",
+    "type": "github_release_api",
+    "title": "2dust/v2rayNG 发布信息",
+    "url": "https://github.com/2dust/v2rayNG/releases/tag/2.3.15",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-v2flyng",
+    "type": "github_release_api",
+    "title": "2dust/v2flyNG 发布信息",
+    "url": "https://github.com/2dust/v2flyNG/releases/tag/1.10.31",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-v2raya",
+    "type": "github_release_api",
+    "title": "v2rayA/v2rayA 发布信息",
+    "url": "https://github.com/v2rayA/v2rayA/releases/tag/v2.5.16",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-mihomo",
+    "type": "github_release_api",
+    "title": "MetaCubeX/mihomo 发布信息",
+    "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-sing-box",
+    "type": "github_release_api",
+    "title": "SagerNet/sing-box 发布信息",
+    "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.7",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-clash-verge-rev",
+    "type": "github_release_api",
+    "title": "clash-verge-rev/clash-verge-rev 发布信息",
+    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.10",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-openclash",
+    "type": "github_release_api",
+    "title": "vernesong/OpenClash 发布信息",
+    "url": "https://github.com/vernesong/OpenClash/releases/tag/v0.48.002",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-shadowrocket",
+    "type": "app_store_api",
+    "title": "Shadowrocket 发布信息",
+    "url": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "release-stash",
+    "type": "app_store_api",
+    "title": "Stash - Rule Based Proxy 发布信息",
+    "url": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+    "date": "2026-12-02",
+    "scope": "版本、发布日期、安装包文件、许可证"
+  },
+  {
+    "id": "client-evidence",
+    "type": "official_docs",
+    "title": "各客户端官方 README / 文档（见 client-evidence.json 中每项的 source）",
+    "url": null,
+    "date": "2026-12-02",
+    "scope": "客户端协议、传输、导入格式支持"
+  }
+]

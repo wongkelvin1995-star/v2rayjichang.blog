@@ -1,0 +1,13 @@
+---
+import { SPONSORED_REL, type Brand } from '../utils/site';
+interface Props { brand: Brand; size?: 'sm' | 'md'; label?: string }
+const { brand: b, size = 'md', label } = Astro.props;
+const cls = `btn btn-primary ${size === 'sm' ? 'btn-sm' : ''}`;
+---
+{b.affiliate.status === 'active' ? (
+  <a class={cls} style="width:100%" href={b.affiliate.url} rel={SPONSORED_REL} target="_blank" data-sponsored={b.slug}>
+    {label ?? `前往${b.name}注册`}<span class="sr-only">（推广链接，新窗口打开）</span>
+  </a>
+) : (
+  <span class={`${cls} disabled`} style="width:100%" aria-disabled="true" title={b.affiliate.note}>注册入口暂停 · 待核实</span>
+)}

@@ -1,0 +1,25 @@
+---
+import DocLayout from '../../layouts/DocLayout.astro';
+import Matrix from '../../components/ProtocolCompatibilityMatrix.astro';
+import { protocols, clients } from '../../utils/content';
+
+export function getStaticPaths() {
+  return protocols.map((p) => ({ params: { slug: p.slug }, props: { slug: p.slug } }));
+}
+const { slug } = Astro.props as { slug: string };
+const doc = protocols.find((p) => p.slug === slug)!;
+const { Content } = doc;
+const nav = protocols.map((p) => ({ href: `/protocols/${p.slug}/`, label: p.frontmatter.navLabel }));
+const extra = { title: '客户端中心', items: clients.slice(0, 6).map((c) => ({ href: `/clients/${c.slug}/`, label: c.frontmatter.navLabel })) };
+const matrixCols = slug === 'vmess' ? ['vmess', 'v2ray', 'v2rayN', 'v2rayNG'] : slug === 'vless' ? ['vless', 'v2ray', 'v2rayN', 'v2rayNG'] : slug === 'vmess-vs-vless' ? ['vmess', 'vless'] : null;
+---
+<DocLayout fm={doc.frontmatter} headings={doc.getHeadings()} section={{ name: '协议百科', href: '/protocols/' }} nav={nav} extraNav={extra}>
+  <Content />
+  {matrixCols && (
+    <section slot="after" aria-labelledby="brand-matrix">
+      <h2 id="brand-matrix">20家机场相关协议资料</h2>
+      <p class="muted small">以下状态来自品牌资料库，仅说明“资料是否确认”，与协议本身优劣无关。</p>
+      <Matrix columns={matrixCols as any} id={`m-${slug}`} />
+    </section>
+  )}
+</DocLayout>

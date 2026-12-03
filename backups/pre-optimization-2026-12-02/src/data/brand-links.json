@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "lingdongyun",
+    "name": "灵动云",
+    "url": "https://varnexa.lingdongaff.com/#/?code=cRtb57aR",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": "https://www.lingdongyun.site/",
+      "status": "unverified",
+      "note": "资料中的官方介绍站参考，归属未验证。"
+    }
+  },
+  {
+    "slug": "twilight",
+    "name": "暮光加速",
+    "url": "https://varnexa.twilightaff.com/#/?code=luS59IhK",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "breezenet",
+    "name": "微风网络",
+    "url": "https://edp01.breezenetaff.com/#/?code=F0crqQRA",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "flycat",
+    "name": "飞猫云",
+    "url": "https://flycat1.flycatvipaff.cc/#/?code=SK6P7LMM",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "url": "https://a01vipaff.dalaoyunaff.com/#/?code=RNCroNb4",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "flyv",
+    "name": "FLYV",
+    "url": "https://varnexa.flyvaff.com/#/?code=1SNK0si6",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "wavenet",
+    "name": "浪网",
+    "url": "https://varnexa.wavenetaff.com/#/?code=83nv1H9D",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "invisible",
+    "name": "隐形人",
+    "url": "https://varnexa.invisibleaff.com/#/?code=sFTDwta2",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "laddercloud",
+    "name": "梯子云",
+    "url": "https://tizi2.lingdongaff.com/#/?code=NSTRhs22",
+    "status": "paused",
+    "note": "该入口域名属于 lingdongaff.com，公开抓取标题为“灵动云线路检测”，目的品牌与梯子云的对应关系未确认，跳转按钮暂停，待用户核实。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "worryfree",
+    "name": "无忧连接",
+    "url": "https://wep01.worryfreeaff.com/#/?code=DZHPwBkv",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "firefly",
+    "name": "Firefly",
+    "url": "https://vip02.fireflyaff.com/#/?code=qISCW40b",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "globalcloud",
+    "name": "全球云",
+    "url": "https://n3oplhjnm.quanqiugttt1.club/#/?code=0S8ZW2TQ",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "civet",
+    "name": "灵猫网络",
+    "url": "https://vip02.civetaff.com/#/?code=hYsychWj",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "flashleap",
+    "name": "闪跃",
+    "url": "https://vip02.flashleapaff.com/#/?code=3davlewm",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "kuajie",
+    "name": "跨界云",
+    "url": "https://vip02.kuajieaff.com/#/?code=JwJ3erLP",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "sogo",
+    "name": "Sogo云",
+    "url": "https://jbvfh.sogotztz2.sbs/#/?code=N5RI4FQU",
+    "status": "paused",
+    "note": "2026-12-02 链接核验：域名可解析，但两次请求TLS握手失败（无法访问），跳转按钮暂停，待复核可达后恢复。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "v2yun",
+    "name": "唯兔云",
+    "url": "https://fast.v2yunvipaff.com/#/?code=oRLBciX6",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "u1s1",
+    "name": "U1S1",
+    "url": "https://pkdj7.vipaff.cc/#/?code=BTu09GMB",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "lightspeed",
+    "name": "光速云",
+    "url": "https://mdlky.gsyaff.com/#/?code=F7n0RNQb",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  },
+  {
+    "slug": "stardream",
+    "name": "星岛梦",
+    "url": "https://vip05.xdmaffvip.com/#/?code=8OfXD5OF",
+    "status": "active",
+    "note": "用户指定推广入口；不等同于官方网站。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    }
+  }
+]

@@ -1,0 +1,49 @@
+---
+// 便宜机场：只按价格档案排序，不涉及兼容性结论。
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FaqList from '../../components/FaqList.astro';
+import { brands, yuan, couponLabel } from '../../utils/site';
+import { monthlyPlans, yearlyPlans, perGb, isLimited } from '../../utils/plans';
+const cheapMonthly = [...monthlyPlans].sort((a, b) => a.plan.prices.monthly!.value - b.plan.prices.monthly!.value).slice(0, 12);
+const cheapYearly = [...yearlyPlans].sort((a, b) => a.plan.prices.yearly!.value - b.plan.prices.yearly!.value).slice(0, 10);
+const under20 = brands.filter((b) => (b.minMonthly.price ?? 999) <= 20);
+const faq = [
+  { q: '最便宜的V2Ray机场多少钱一个月？', a: `按本站历史公开档案，最低记录月付为 ${yuan(cheapMonthly[0]?.plan.prices.monthly?.value)}（${cheapMonthly[0]?.brand.name}${cheapMonthly[0]?.plan.name ? `·${cheapMonthly[0].plan.name}` : ''}）。其中大佬云 ¥15、唯兔云 ¥14.9 属于历史限时价，不保证仍在售，下单以结算页为准。` },
+  { q: '便宜机场适合哪些人？', a: '适合每天只用于网页、文档、即时通讯，月流量在 100GB 以内的用户，或第一次使用、想先用一个月确认客户端与线路是否合适的用户。长时间看高清视频的用户应优先看流量档位与每GB成本。' },
+  { q: '年付折月价能按月购买吗？', a: '不能。年付折月 = 年付总价 ÷ 12，只用于比较；年付需要一次付清，中途通常不退款。第一次购买建议先买月付。' },
+  { q: '优惠码能让便宜套餐再便宜多少？', a: '19家机场的优惠码为站长确认的8折，是否适用于限时套餐、能否与长周期折扣叠加，以结算页为准；星岛梦的优惠码不标注折扣比例。' },
+  { q: '便宜机场是否意味着线路差？', a: '价格与线路质量没有固定对应关系，本站没有自有测速数据，不对任何品牌的线路质量下结论。建议先买短周期，在自己的网络环境下测试，测速方法见本站测速方法页。' },
+];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<BaseLayout title="便宜V2Ray机场：低价月付与年付套餐汇总" description="便宜V2Ray机场汇总：按历史公开档案列出20家机场中最低的月付与年付套餐、每GB成本与优惠码，标注历史限时价与一次付清规则，帮助低预算用户选择。" crumbs={[{ name: '机场资料库', href: '/airports/' }, { name: '便宜机场', href: '/airports/budget/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Budget Airports</span>
+      <h1>便宜V2Ray机场</h1>
+      <div class="notice" style="max-width:900px">价格来自历史公开档案（核实 2026-12-01），不是实时售价，未叠加优惠码；“历史限时”标记的价格不保证在售。本页只按价格排序，不代表线路质量或兼容性排名。</div>
+      <p style="margin-top:16px">最低记录月付在 ¥20 以内的品牌共 {under20.length} 家：{under20.map((b, i) => <>{i > 0 && '、'}<a href={`/brands/${b.slug}/`}>{b.name}</a></>)}。</p>
+
+      <h2>最低月付套餐 Top 12</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">品牌</th><th scope="col">套餐</th><th scope="col">流量</th><th scope="col" class="num">月付</th><th scope="col" class="num">元/GB</th><th scope="col">优惠码</th></tr></thead>
+          <tbody>{cheapMonthly.map((x) => <tr><td class="nowrap"><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a></td><td>{x.plan.name}{(isLimited(x) || x.brand.historicalPriceFlags.some((f) => f.includes('限时'))) && <span class="flag-hist"> · 历史限时</span>}</td><td class="nowrap">{x.plan.traffic.raw}</td><td class="num">{yuan(x.plan.prices.monthly!.value, x.plan.prices.monthly!.from)}</td><td class="num">{perGb(x.plan.prices.monthly!.value, x.plan.traffic.gb) ?? '—'}</td><td class="small"><code>{x.brand.coupon.code}</code> {couponLabel(x.brand)}</td></tr>)}</tbody>
+        </table>
+      </div>
+
+      <h2 style="margin-top:30px">最低年付套餐 Top 10</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>年付需一次付清，折月仅用于比较。</caption>
+          <thead><tr><th scope="col">品牌</th><th scope="col">套餐</th><th scope="col">流量</th><th scope="col" class="num">年付</th><th scope="col" class="num">折月</th></tr></thead>
+          <tbody>{cheapYearly.map((x) => <tr><td class="nowrap"><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a></td><td>{x.plan.name}</td><td class="nowrap">{x.plan.traffic.raw}</td><td class="num">{yuan(x.plan.prices.yearly!.value)}</td><td class="num">{yuan(Math.round((x.plan.prices.yearly!.value / 12) * 100) / 100)}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="small muted">按预算与流量自动筛选请用 <a href="/tools/pricing-calculator/">套餐计算器</a>；流量估算见 <a href="/tools/traffic-calculator/">流量计算器</a>；预算思路见 <a href="/guides/budget/">预算指南</a>。</p>
+
+      <h2 style="margin-top:30px">便宜机场常见问题</h2>
+      <FaqList items={faq} />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,124 @@
+---
+// 知识类页面统一路由：src/content/docs/**/*.md，URL 取自 frontmatter.path。
+// 下载 / 客户端 / 核心 / 兼容页面在正文前后挂载数据模块（数据来自统一数据中心，不在正文硬编码）。
+import DocLayout from '../layouts/DocLayout.astro';
+import ClientCard from '../components/ClientCard.astro';
+import EvidenceTable from '../components/EvidenceTable.astro';
+import SpeedPeriods from '../components/SpeedPeriods.astro';
+import { docs, docsIn, SECTIONS } from '../utils/content';
+import { clientCatalog, releaseById, evidenceFor, OS_LABEL, OS_PAGE, fmtDate, RELEASES_FETCHED_AT } from '../utils/v2ray';
+
+export function getStaticPaths() {
+  return docs.map((d) => ({ params: { path: d.frontmatter.path.replace(/^\/|\/$/g, '') }, props: { file: d.file } }));
+}
+const { file } = Astro.props as { file: string };
+const doc = docs.find((d) => d.file === file)!;
+const fm = doc.frontmatter;
+const { Content } = doc;
+const p = fm.path;
+
+// 数据模块挂载规则
+const CARDS_BEFORE: Record<string, { ids: string[]; os?: string; assets?: boolean }> = {
+  '/download/windows/': { ids: ['v2rayn', 'clash-verge-rev'], os: 'windows' },
+  '/download/android/': { ids: ['v2rayng', 'v2flyng'], os: 'android' },
+  '/download/ios/': { ids: ['shadowrocket', 'stash'] },
+  '/download/macos/': { ids: ['v2rayn', 'clash-verge-rev'], os: 'macos' },
+  '/download/linux/': { ids: ['v2rayn', 'v2raya', 'v2ray-core', 'xray-core'], os: 'linux' },
+  '/download/router/': { ids: ['openclash', 'v2raya'], assets: false },
+  '/clients/v2rayn/download/': { ids: ['v2rayn'] },
+  '/clients/v2rayng/download/': { ids: ['v2rayng'] },
+  '/clients/v2rayn/': { ids: ['v2rayn'], assets: false },
+  '/clients/v2rayng/': { ids: ['v2rayng'], assets: false },
+  '/clients/shadowrocket/': { ids: ['shadowrocket'] },
+};
+const CARDS_AFTER: Record<string, { ids: string[]; assets?: boolean }> = {
+  '/v2ray/': { ids: ['v2ray-core', 'xray-core'], assets: false },
+  '/core/v2ray/': { ids: ['v2ray-core'], assets: false },
+  '/core/xray/': { ids: ['xray-core'], assets: false },
+  '/core/v2fly/': { ids: ['v2ray-core'], assets: false },
+  '/compatibility/clash/': { ids: ['clash-verge-rev', 'mihomo'], assets: false },
+  '/compatibility/mihomo/': { ids: ['mihomo'], assets: false },
+  '/compatibility/sing-box/': { ids: ['sing-box'], assets: false },
+  '/github/': { ids: clientCatalog.filter((c) => c.distribution === 'github').map((c) => c.id), assets: false },
+};
+const EVIDENCE: Record<string, string[]> = {
+  '/protocols/vmess/': ['vmess'], '/protocols/vless/': ['vless'], '/protocols/trojan/': ['trojan'],
+  '/protocols/shadowsocks/': ['shadowsocks', 'shadowsocks-2022'], '/protocols/reality/': ['reality'], '/protocols/xtls-vision/': ['xtls-vision'],
+  '/protocols/tcp-udp/': ['tcp'], '/protocols/websocket/': ['websocket'], '/protocols/grpc/': ['grpc'], '/protocols/xhttp/': ['xhttp', 'httpupgrade'],
+  '/protocols/tls/': ['tls'], '/subscription/formats/': ['base64-subscription', 'clash-yaml', 'sing-box-json'],
+};
+const before = CARDS_BEFORE[p];
+const after = CARDS_AFTER[p];
+const evKeys = EVIDENCE[p] ?? [];
+
+// 结构化数据：下载与客户端页面使用 SoftwareApplication（不含评分）
+const appIds = [...(before?.ids ?? []), ...(after?.ids ?? [])];
+const isSoftwarePage = /^\/(download|clients|core)\//.test(p) || p === '/v2ray/' || p === '/compatibility/mihomo/' || p === '/compatibility/sing-box/';
+const extraSchema = isSoftwarePage ? appIds.map((id) => {
+  const meta = clientCatalog.find((c) => c.id === id)!;
+  const r = releaseById(id);
+  const ev = evidenceFor(id);
+  if (!r) return null;
+  return {
+    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: meta.name, alternateName: meta.originalName,
+    applicationCategory: 'UtilitiesApplication', operatingSystem: (ev?.os ?? meta.os).map((o) => OS_LABEL[o] ?? o).join(', '),
+    softwareVersion: r.version, ...(r.publishedAt ? { datePublished: r.publishedAt.slice(0, 10) } : {}),
+    downloadUrl: r.releaseUrl ?? r.storeUrl, url: r.repoUrl ?? r.storeUrl,
+    ...(r.license ? { license: r.license } : {}),
+    author: { '@type': 'Organization', name: r.developer ?? r.owner },
+  };
+}).filter(Boolean) as Record<string, unknown>[] : [];
+
+// 面包屑与侧栏
+const sec = SECTIONS[fm.section] ?? SECTIONS.misc;
+const selfCrumb = { name: fm.navLabel ?? fm.h1, href: p };
+const crumbs = p.startsWith('/airports/') ? [{ name: '机场资料库', href: '/airports/' }, selfCrumb]
+  : fm.section === 'misc' && p !== '/nodes/' && p !== '/github/' ? [selfCrumb]
+  : sec.href && sec.href !== p ? [{ name: sec.name, href: sec.href }, selfCrumb] : [selfCrumb];
+const nav = docsIn(fm.section).filter((d) => d.frontmatter.path !== sec.href).map((d) => ({ href: d.frontmatter.path, label: d.frontmatter.navLabel }));
+const extraNav = fm.section === 'compare'
+  ? { title: '协议百科', items: docsIn('protocols').slice(0, 8).map((d) => ({ href: d.frontmatter.path, label: d.frontmatter.navLabel })) }
+  : fm.section === 'download' || fm.section === 'clients'
+    ? { title: '相关', items: [{ href: '/download/', label: '下载中心' }, { href: '/clients/', label: '客户端中心' }, { href: '/compatibility/', label: '兼容性查询' }, { href: '/tools/client-versions/', label: '客户端版本查询' }] }
+    : undefined;
+---
+<DocLayout fm={fm} headings={doc.getHeadings()} section={{ name: sec.name, href: sec.href ?? '/' }} nav={nav} extraNav={extraNav} crumbs={crumbs} extraSchema={extraSchema}>
+  {before && (
+    <section slot="before" class="client-cards" aria-label="官方版本信息">
+      {before.ids.map((id) => <ClientCard id={id} os={before.os} showAssets={before.assets !== false} headingLevel={2} />)}
+    </section>
+  )}
+  {p === '/speedtest/' && (
+    <section slot="before" aria-labelledby="periods-h">
+      <h2 id="periods-h">各机场全时段节点延迟（站长提供）</h2>
+      <SpeedPeriods />
+    </section>
+  )}
+  <Content />
+  <Fragment slot="after">
+    {p === '/v2ray/' && (
+      <section aria-labelledby="v2ray-clients-h">
+        <h2 id="v2ray-clients-h">V2Ray 客户端下载与最新版本</h2>
+        <p class="small">版本号与发布日期来自 GitHub Release API / App Store 官方接口，核查日期 {fmtDate(RELEASES_FETCHED_AT)}。本站不托管安装包，下载请到各项目官方发布页。</p>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">V2Ray 常用客户端与最新版本</caption>
+            <thead><tr><th scope="col">客户端</th><th scope="col">系统</th><th scope="col">最新版本</th><th scope="col">发布日期</th></tr></thead>
+            <tbody>
+              {clientCatalog.filter((c) => c.kind !== 'core').map((c) => { const r = releaseById(c.id); return (
+                <tr><td class="nowrap"><a href={c.page}>{c.name}</a></td><td class="small">{c.os.map((o) => <a href={OS_PAGE[o]}>{OS_LABEL[o]}</a>).reduce((acc: unknown[], el, i) => (i ? [...acc, '、', el] : [el]), [])}</td><td class="mono small">{r?.version ?? '—'}</td><td class="mono small">{fmtDate(r?.publishedAt) || '—'}</td></tr>
+              ); })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+    {after && (
+      <section class="client-cards" aria-labelledby="official-info">
+        <h2 id="official-info">官方项目与版本信息</h2>
+        {after.ids.map((id) => <ClientCard id={id} showAssets={after.assets !== false} />)}
+      </section>
+    )}
+    {evKeys.map((k) => <EvidenceTable itemKey={k} />)}
+  </Fragment>
+</DocLayout>

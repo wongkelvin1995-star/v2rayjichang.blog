@@ -1,0 +1,19 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+const email = import.meta.env.PUBLIC_CONTACT_EMAIL as string | undefined;
+---
+<PageLayout title="联系与纠错：提交价格、政策或链接错误" description="联系V2RAY机场推荐并提交资料纠错：说明如何反馈价格、兼容性政策、优惠码或推广链接错误，需要提供的信息，以及提交前遮挡订阅链接与UUID等敏感信息的要求。" h1="联系与纠错" path="/contact/" name="联系与纠错">
+  <p>本站资料来自公开历史档案与站长确认信息，难免滞后。如果你发现价格、第三方订阅政策、协议记录、优惠码或推广入口与实际不符，欢迎反馈。</p>
+  <h2>联系方式</h2>
+  {email ? <p>邮箱：<a href={`mailto:${email}`}>{email}</a></p> : <p class="notice">站点联系邮箱尚未配置（部署时通过环境变量 <code>PUBLIC_CONTACT_EMAIL</code> 设置）。在此之前，可通过发布渠道联系站长。</p>}
+  <h2>纠错时请提供</h2>
+  <ol>
+    <li>品牌名称与页面地址；</li>
+    <li>错误内容与你认为正确的内容；</li>
+    <li>证据来源：结算页、公告或客服答复截图，以及日期；</li>
+    <li>是否允许我们在更新日志中注明“读者反馈”。</li>
+  </ol>
+  <h2>请勿发送敏感信息</h2>
+  <p>不要发送订阅链接、UUID、密码、Token、节点IP或账户邮箱。截图前请遮挡这些内容。本站不会公开任何用户的私人订阅信息。</p>
+  <p>核实后的更正会写入 <a href="/updates/">更新日志</a>。</p>
+</PageLayout>

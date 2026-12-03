@@ -1,0 +1,105 @@
+---
+// 品牌页“V2Ray客户端支持与下载安装”板块。
+// 品牌专属内容（协议、套餐权限、导入条件、核查记录）只来自已发布记录；
+// 协议是“机场节点使用的协议”，订阅/第三方客户端政策单独判断，两者互不推断。
+// 客户端下载与安装说明链接到公共页面，不为每个品牌重复生成教程。
+import PermissionBadge from './PermissionBadge.astro';
+import { type Brand, pricing } from '../utils/site';
+import { permissionsFor, protocolsFor, clientsForOs, releaseById, OS_LABEL, OS_PAGE, PERMISSION_LABEL, ITEM_LABEL, fmtDate, scopeText } from '../utils/v2ray';
+interface Props { brand: Brand }
+const { brand: b } = Astro.props;
+const perms = permissionsFor(b.slug);
+const protocols = protocolsFor(b.slug);
+const plans = (pricing[b.slug] ?? []).map((p) => p.name);
+const permOf = (plan: string) => perms.find((p) => p.package_scope.includes(plan));
+const thirdParty = perms.some((p) => p.import_permission === 'conditional' || p.import_permission === 'allowed');
+const officialOnly = perms.length > 0 && perms.every((p) => p.import_permission === 'official_client_only' || p.import_permission === 'discouraged');
+const cp = b.clientPolicy;
+const OSES = ['windows', 'android', 'macos', 'ios', 'linux'];
+---
+<section class="section" id="clients" aria-labelledby="clients-h">
+  <div class="wrap">
+    <div class="section-head"><div>
+      <span class="eyebrow">Protocol · Clients · Import</span>
+      <h2 id="clients-h">{b.name}协议、客户端与订阅规则</h2>
+      <p>协议、订阅方式和第三方客户端分开判断：机场节点用 VLESS 或 Shadowsocks，不等于可以导入 v2rayN；能否导入要看品牌是否提供订阅。</p>
+    </div></div>
+
+    {perms.length === 0 && (
+      <p class="notice info small">{b.name}{b.legacyNote ? `：${b.legacyNote}` : ''}本站没有发布 {b.name} 的协议与第三方导入规则，因此本板块不列出协议支持项。下方提供各系统常用客户端的官方下载入口。</p>
+    )}
+
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>节点协议（品牌资料）</h3>
+        {protocols.length ? (
+          <>
+            <p style="margin:0 0 8px">{protocols.map((p) => <a class="tag proto" href={`/protocols/${p === 'hysteria2' ? '' : p + '/'}`}>{ITEM_LABEL[p] ?? p}</a>)}{(b.securityLayers ?? []).map((s) => <span class="tag">{ITEM_LABEL[s] ?? s}</span>)}</p>
+            <p class="small mb0">资料原文：{b.network.protocolsRaw}。来源：站长提供的品牌资料（{b.checkedDate}）。这是机场节点使用的协议，{officialOnly ? `${b.name}以官方客户端连接，协议由客户端自动处理，无需手动配置。` : '是否能用第三方客户端，见右侧订阅规则。'}</p>
+          </>
+        ) : <p class="small mb0">本站没有发布 {b.name} 的协议记录。协议知识见 <a href="/protocols/">协议百科</a>。</p>}
+      </div>
+      <div class="card">
+        <h3>订阅与第三方客户端</h3>
+        {perms.length ? (
+          <>
+            <ul class="small mb0">{perms.map((p) => <li><PermissionBadge permission={p.import_permission!} /> {perms.length > 1 ? `${scopeText(p, plans)}：` : ''}{p.summary}</li>)}</ul>
+            {cp && (
+              <dl class="kv" style="margin-top:10px">
+                {cp.usage && <div><dt>使用方式</dt><dd>{cp.usage}</dd></div>}
+                {cp.subscription && <div><dt>订阅链接</dt><dd>{cp.subscription}</dd></div>}
+                {cp.thirdParty && <div><dt>第三方客户端</dt><dd>{cp.thirdParty}</dd></div>}
+              </dl>
+            )}
+            {perms.some((p) => p.listed_clients) && <p class="xs muted mb0" style="margin-top:8px">资料列出的客户端：{perms.map((p) => p.listed_clients).filter(Boolean).join('；')}。资料没有写 v2rayN / v2rayNG 时，本站不据此认定它们可导入。</p>}
+          </>
+        ) : <p class="small mb0">以 {b.name} 账户中心与服务条款为准；导入步骤见 <a href="/guides/import/">订阅导入指南</a>。</p>}
+      </div>
+    </div>
+
+    {perms.length > 1 && (
+      <>
+        <h3 style="margin-top:22px">各套餐第三方订阅权限</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">套餐</th><th scope="col">订阅方式</th><th scope="col">条件</th></tr></thead>
+            <tbody>
+              {plans.map((pl) => { const pm = permOf(pl); return pm ? (
+                <tr><td class="nowrap">{pl}</td><td><PermissionBadge permission={pm.import_permission!} /></td><td class="small">{pm.requires_support ? '联系客服领取' : '—'}</td></tr>
+              ) : null; })}
+            </tbody>
+          </table>
+        </div>
+      </>
+    )}
+
+    <h3 style="margin-top:22px">{thirdParty ? '可导入第三方配置的常用客户端（按系统）' : '各系统常用 V2Ray 客户端官方下载'}</h3>
+    <p class="small muted">{thirdParty
+      ? '以下客户端是否可用，取决于品牌提供的配置格式（分享链接、Clash YAML 或 sing-box JSON 等）；格式对照见订阅格式说明。这不是实际连接测试结果。'
+      : `${b.name}${perms.length ? '使用官方客户端，' : ''}以下 V2Ray 客户端适用于自建节点或允许第三方导入的服务，列出来是为了方便查找官方下载，不代表可导入 ${b.name}。`}</p>
+    <div class="grid grid-3">
+      {OSES.map((os) => (
+        <div class="card">
+          <div class="kicker">{OS_LABEL[os]}</div>
+          <ul class="small mb0">
+            {clientsForOs(os).filter((c) => c.kind !== 'core').slice(0, 3).map((c) => {
+              const r = releaseById(c.id);
+              return <li><a href={c.download}>{c.name}</a>{r?.version && <span class="muted mono xs"> {r.version}</span>}</li>;
+            })}
+          </ul>
+          <p class="xs mb0" style="margin-top:6px"><a href={OS_PAGE[os]}>{OS_LABEL[os]} 下载与安装说明 →</a></p>
+        </div>
+      ))}
+    </div>
+
+    <div class="grid grid-3" style="margin-top:16px">
+      <div class="card"><h3>安装教程</h3><ul class="small mb0"><li><a href="/clients/v2rayn/guide/">v2rayN 使用教程</a></li><li><a href="/clients/v2rayng/guide/">v2rayNG 使用教程</a></li><li><a href="/guides/import/">订阅与节点导入</a></li><li><a href="/guides/tun/">TUN 模式</a></li></ul></div>
+      <div class="card"><h3>配置格式与核心要求</h3><p class="small mb0">{perms.find((p) => p.import_permission === 'conditional') ? '第三方配置格式由客服在领取时说明。' : ''}不同协议需要相应核心支持，例如 REALITY 与 XTLS Vision 需要 Xray 系核心。详见 <a href="/subscription/formats/">订阅链接格式</a> 与 <a href="/compare/v2ray-xray/">V2Ray 与 Xray 区别</a>。</p></div>
+      <div class="card"><h3>规则来源与核查</h3>
+        {perms.length ? (
+          <ul class="small mb0">{perms.map((p) => <li>{perms.length > 1 ? `${scopeText(p, plans)}：` : ''}{PERMISSION_LABEL[p.import_permission ?? ''] ?? p.import_permission} · {p.source_label ?? '品牌规则'} · {fmtDate(p.verified_at)} · 未做实际连接测试</li>)}</ul>
+        ) : <p class="small mb0">暂未发布该品牌的规则记录。全部已发布记录见 <a href="/compatibility/matrix/">兼容矩阵</a>。</p>}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { toolClients, toolMeta } from '../../utils/clientData';
+const self = '/tools/client-versions/';
+const osKeys = Object.keys(toolMeta.osLabels);
+const dash = (v: string | null | undefined) => (v ? v : '—');
+---
+<BaseLayout title="V2Ray客户端版本查询：v2rayN、v2rayNG与核心最新版本" description={`V2Ray客户端版本查询：汇总v2rayN、v2rayNG、Clash Verge Rev、sing-box、Xray Core等客户端与核心的最新正式版本号、发布日期、支持系统、安装包架构、许可证与官方发布页，数据核查日期 ${toolMeta.releasesFetchedAt}。`} crumbs={[{ name: '实用工具', href: '/tools/' }, { name: 'V2Ray客户端版本查询', href: self }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Client Versions</span>
+      <h1>V2Ray客户端版本查询</h1>
+      <p class="muted" style="max-width:860px">版本号与发布日期取自各项目的 GitHub Releases 接口和 App Store 接口，核查日期 <strong>{toolMeta.releasesFetchedAt}</strong>。“架构”由官方发布页中真实存在的安装包文件名解析得出；没有数据的项目显示“—”。本站不托管安装包，请只从官方发布页或官方应用商店下载，步骤见 <a href="/download/">下载中心</a>。</p>
+      <div class="card" style="margin:16px 0">
+        <div class="form-grid">
+          <label class="field">按系统筛选
+            <select id="cv-os"><option value="">全部系统</option>{osKeys.map((k) => <option value={k}>{toolMeta.osLabels[k]}</option>)}</select>
+          </label>
+          <label class="field">类型
+            <select id="cv-kind"><option value="">客户端与核心</option><option value="client">只看客户端</option><option value="core">只看核心</option></select>
+          </label>
+        </div>
+        <p class="muted small mb0" style="margin-top:10px" id="cv-count" aria-live="polite">共 {toolClients.length} 项</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>数据核查日期 {toolMeta.releasesFetchedAt}；版本会持续更新，以官方发布页为准。</caption>
+          <thead><tr><th>名称</th><th>类型</th><th>版本</th><th>发布日期</th><th>系统</th><th>安装包架构</th><th>许可证 / 价格</th><th>官方发布页</th></tr></thead>
+          <tbody>
+            {toolClients.map((c) => (
+              <tr data-os={c.os.join(' ')} data-kind={c.kind === 'core' ? 'core' : 'client'}>
+                <td class="nowrap"><a href={c.page}>{c.name}</a>{c.developer && <div class="xs muted">{c.developer}</div>}</td>
+                <td>{c.kind === 'core' ? '核心' : '客户端'}</td>
+                <td class="mono nowrap">{dash(c.version)}{c.prerelease && <span class="xs muted"> 预发布</span>}</td>
+                <td class="nowrap">{dash(c.publishedAt)}</td>
+                <td class="small">{c.os.map((o) => toolMeta.osLabels[o] ?? o).join('、') || '—'}</td>
+                <td class="small mono">{c.arches.length ? c.arches.join(' / ') : '—'}</td>
+                <td class="small">{[c.license, c.price].filter(Boolean).join(' · ') || '—'}</td>
+                <td class="nowrap">{c.releaseUrl ? <a href={c.releaseUrl} rel="nofollow noopener noreferrer" target="_blank">{c.distribution === 'appstore' ? 'App Store' : 'GitHub Releases'}</a> : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="muted small" style="margin-top:14px">各客户端支持哪些协议与订阅格式，见 <a href="/tools/client-matcher/">V2Ray客户端匹配</a> 与 <a href="/compatibility/matrix/">客户端兼容矩阵</a>；分系统下载说明：<a href="/download/windows/">Windows</a> · <a href="/download/macos/">macOS</a> · <a href="/download/android/">Android</a> · <a href="/download/ios/">iOS</a> · <a href="/download/linux/">Linux</a> · <a href="/download/router/">路由器</a>。</p>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  const os = document.getElementById('cv-os') as HTMLSelectElement;
+  const kind = document.getElementById('cv-kind') as HTMLSelectElement;
+  const rows = [...document.querySelectorAll<HTMLTableRowElement>('tr[data-os]')];
+  function run() {
+    let n = 0;
+    for (const r of rows) {
+      const show = (!os.value || (r.dataset.os ?? '').split(' ').includes(os.value)) && (!kind.value || r.dataset.kind === kind.value);
+      r.hidden = !show;
+      if (show) n++;
+    }
+    document.getElementById('cv-count')!.textContent = n ? `共 ${n} 项` : '没有符合条件的项目';
+  }
+  os.addEventListener('change', run);
+  kind.addEventListener('change', run);
+</script>

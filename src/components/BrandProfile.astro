@@ -1,0 +1,77 @@
+---
+// 品牌资料详情：线路与节点、流量规则、流媒体与 AI、客服售后、购买流程。
+// 全部来自站长提供的品牌资料（2026-12-03）；品牌宣传性质的条目注明“品牌说明”，不写成本站结论。
+import type { Brand } from '../utils/site';
+interface Props { brand: Brand }
+const { brand: b } = Astro.props;
+const m = b.media;
+const sv = b.service;
+const cp = b.clientPolicy;
+const rows: [string, string | null | undefined][] = [
+  ['节点地区', b.network.regions],
+  ['各地区节点数', b.network.nodes],
+  ['线路类型（品牌说明）', b.network.lineType],
+  ['协议（品牌资料）', b.network.protocolsRaw],
+  ['倍率', b.nodeMultiplier],
+  ['设备数', cp?.devices ?? b.network.devicesRaw],
+  ['支持系统', cp?.systems],
+  ['其他设备', cp?.otherDevices],
+];
+---
+{b.dataVersion === 'md-2026-12-03' && (
+  <section class="section" id="profile" aria-labelledby="profile-h">
+    <div class="wrap">
+      <h2 id="profile-h">{b.name}线路、节点与使用规则</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>线路与节点</h3>
+          <dl class="kv">
+            {rows.filter(([, v]) => v).map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+          </dl>
+        </div>
+        <div class="card">
+          <h3>流量规则</h3>
+          {b.trafficRules && b.trafficRules.length ? <ul class="small mb0">{b.trafficRules.map((r) => <li>{r}</li>)}</ul> : <p class="small mb0">资料未写流量规则，以账户中心为准。</p>}
+          {b.priceNotes.length > 0 && <><h3 style="margin-top:14px">长周期折扣</h3><ul class="small mb0">{b.priceNotes.map((n) => <li>{n.replace(/^长周期：/, '')}</li>)}</ul></>}
+        </div>
+      </div>
+
+      {m && (m.streaming.length > 0 || m.ai.length > 0) && (
+        <div class="card" style="margin-top:16px">
+          <h3>流媒体与 AI 工具（品牌说明）</h3>
+          <dl class="kv">
+            {m.ipType && <div><dt>IP 类型</dt><dd>{m.ipType}</dd></div>}
+            {m.streaming.length > 0 && <div><dt>流媒体</dt><dd>{m.streaming.join('、')}</dd></div>}
+            {m.ai.length > 0 && <div><dt>AI 工具</dt><dd>{m.ai.join('、')}</dd></div>}
+            {m.crossBorder && <div><dt>跨境 / 社交</dt><dd>{m.crossBorder}</dd></div>}
+          </dl>
+          {m.checks.length > 0 && <><p class="small" style="margin:10px 0 4px"><strong>解锁与连通检测记录：</strong></p><ul class="small mb0">{m.checks.map((c) => <li>{c.replace(/^站长实测/, '站长提供的检测')}</li>)}</ul></>}
+          <p class="xs muted mb0" style="margin-top:8px">{m.note ?? '速度、稳定性及流媒体、AI 工具的可用性不作持续保证。'}</p>
+        </div>
+      )}
+
+      <div class="grid grid-2" style="margin-top:16px">
+        {sv && (
+          <div class="card">
+            <h3>客服、付款与售后</h3>
+            <dl class="kv">
+              {sv.channels && <div><dt>客服渠道</dt><dd>{sv.channels}</dd></div>}
+              {sv.hours && <div><dt>客服时间</dt><dd>{sv.hours}</dd></div>}
+              {sv.payment && <div><dt>付款方式</dt><dd>{sv.payment}</dd></div>}
+              {sv.refund && <div><dt>退款</dt><dd>{sv.refund}</dd></div>}
+              {sv.trial && <div><dt>试用</dt><dd>{sv.trial}</dd></div>}
+            </dl>
+            {(sv.antiScam || sv.extra.length > 0) && <p class="small mb0" style="margin-top:8px"><strong>防骗提醒：</strong>{[...sv.extra, sv.antiScam].filter(Boolean).join('；')}</p>}
+          </div>
+        )}
+        {b.purchaseSteps && b.purchaseSteps.length > 0 && (
+          <div class="card">
+            <h3>购买流程</h3>
+            <ol class="small mb0">{b.purchaseSteps.map((s) => <li>{s}</li>)}</ol>
+            {cp?.download && <p class="xs muted mb0" style="margin-top:8px">下载渠道：{cp.download}</p>}
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+)}

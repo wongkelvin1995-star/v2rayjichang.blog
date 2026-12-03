@@ -1,0 +1,13 @@
+---
+import BaseLayout from './BaseLayout.astro';
+interface Props { title: string; description: string; h1: string; path: string; name: string; noindex?: boolean }
+const { title, description, h1, path, name, noindex = false } = Astro.props;
+---
+<BaseLayout title={title} description={description} crumbs={[{ name, href: path }]} noindex={noindex}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap prose">
+      <h1>{h1}</h1>
+      <slot />
+    </div>
+  </section>
+</BaseLayout>

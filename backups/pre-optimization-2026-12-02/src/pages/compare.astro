@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ToolData from '../components/ToolData.astro';
+import StatusBadge from '../components/StatusBadge.astro';
+import { brands, yuan, couponLabel } from '../utils/site';
+const defaults = brands.slice(0, 4);
+const ROWS: [string, string][] = [['V2Ray兼容性', 'v2ray'], ['VMess', 'vmess'], ['VLESS', 'vless'], ['第三方订阅', 'thirdPartySub'], ['v2rayN', 'v2rayN'], ['v2rayNG', 'v2rayNG'], ['Clash', 'clash'], ['Shadowrocket', 'shadowrocket'], ['官方客户端', 'officialClient']];
+---
+<BaseLayout title="V2Ray机场对比工具：2至4家品牌兼容性与价格比较" description="V2Ray机场品牌比较工具：任选2至4家机场，并排比较最低月付、年付折月、V2Ray/VMess/VLESS兼容性、第三方订阅、客户端、线路地区、优惠码与限制，数据与品牌资料页统一。" crumbs={[{ name: '品牌比较', href: '/compare/' }]}>
+  <ToolData />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Multi-brand Compare</span>
+      <h1>V2Ray机场多品牌对比工具</h1>
+      <p class="muted" style="max-width:860px">选择 2–4 家机场进行真实数据比较。也可以在任意品牌卡片上点击“加入对比”。对比记录保存在本机浏览器，可在 <a href="/account/">个人中心</a> 查看。默认展示编辑推荐前四家。</p>
+      <div class="card" style="margin:16px 0">
+        <div class="form-grid" id="cmp-selects">
+          {[0, 1, 2, 3].map((i) => (
+            <label class="field">品牌 {i + 1}{i > 1 ? '（可选）' : ''}
+              <select data-cmp-slot={i}>
+                <option value="">— 不选 —</option>
+                {brands.map((b) => <option value={b.slug} selected={defaults[i]?.slug === b.slug}>{String(b.order).padStart(2, '0')} {b.displayName}</option>)}
+              </select>
+            </label>
+          ))}
+        </div>
+        <div class="row" style="margin-top:12px">
+          <button class="btn btn-primary btn-sm" type="button" id="cmp-run">更新对比</button>
+          <button class="btn btn-sm" type="button" id="cmp-share">复制对比链接</button>
+          <span class="muted small" id="cmp-msg" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="table-wrap" id="cmp-table">
+        <table>
+          <caption>数据核实 2026-12-01；价格为历史公开档案标价；兼容性为资料状态，非实测。</caption>
+          <thead><tr><th>项目</th>{defaults.map((b) => <th><a href={`/brands/${b.slug}/`}>{b.displayName}</a></th>)}</tr></thead>
+          <tbody>
+            <tr><th scope="row">编辑序号</th>{defaults.map((b) => <td>#{b.order}</td>)}</tr>
+            <tr><th scope="row">最低记录月付</th>{defaults.map((b) => <td>{b.minMonthly.text}</td>)}</tr>
+            <tr><th scope="row">最低记录年付</th>{defaults.map((b) => <td>{yuan(b.minYearly.price)}（{b.minYearly.traffic}，折{yuan(b.minYearly.perMonth)}/月，一次付清）</td>)}</tr>
+            {ROWS.map(([l, k]) => <tr><th scope="row">{l}</th>{defaults.map((b) => <td><StatusBadge status={(b.compat as any)[k].status} /><div class="muted xs">{(b.compat as any)[k].note}</div></td>)}</tr>)}
+            <tr><th scope="row">线路（品牌说明）</th>{defaults.map((b) => <td class="small">{b.network.lineType}</td>)}</tr>
+            <tr><th scope="row">地区</th>{defaults.map((b) => <td class="small">{b.network.regions}</td>)}</tr>
+            <tr><th scope="row">设备</th>{defaults.map((b) => <td class="small">{b.devices}</td>)}</tr>
+            <tr><th scope="row">优惠码</th>{defaults.map((b) => <td><code>{b.coupon.code}</code> {couponLabel(b)}</td>)}</tr>
+            <tr><th scope="row">主要限制</th>{defaults.map((b) => <td class="small">{b.limitations.join('；')}</td>)}</tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, yuan, esc, badge } from '../scripts/tooldata';
+  import { read, write, KEYS, toast } from '../scripts/store';
+  const { brands, labels } = loadData();
+  const selects = [...document.querySelectorAll<HTMLSelectElement>('[data-cmp-slot]')];
+  const msg = document.getElementById('cmp-msg')!;
+  const ROWS: [string, string][] = [['V2Ray兼容性', 'v2ray'], ['VMess', 'vmess'], ['VLESS', 'vless'], ['第三方订阅', 'thirdPartySub'], ['v2rayN', 'v2rayN'], ['v2rayNG', 'v2rayNG'], ['Clash', 'clash'], ['Shadowrocket', 'shadowrocket'], ['官方客户端', 'officialClient']];
+
+  function initial(): string[] {
+    const q = new URLSearchParams(location.search).get('b');
+    if (q) return q.split(',').filter((s) => brands.some((b) => b.slug === s)).slice(0, 4);
+    const saved = read<string[]>(KEYS.compare, []);
+    return saved.length >= 2 ? saved : [];
+  }
+  function render(slugs: string[]) {
+    const list = slugs.map((s) => brands.find((b) => b.slug === s)!).filter(Boolean);
+    if (list.length < 2) { msg.textContent = '请至少选择 2 家品牌。'; return; }
+    const head = `<tr><th>项目</th>${list.map((b) => `<th><a href="/brands/${b.slug}/">${esc(b.displayName)}</a></th>`).join('')}</tr>`;
+    const row = (label: string, cells: string[]) => `<tr><th scope="row">${label}</th>${cells.map((c) => `<td>${c}</td>`).join('')}</tr>`;
+    const body = [
+      row('编辑序号', list.map((b) => `#${b.order}`)),
+      row('最低记录月付', list.map((b) => esc(b.minMonthlyText) + (b.limited ? ' <span class="flag-hist">历史限时</span>' : ''))),
+      row('最低记录年付', list.map((b) => `${yuan(b.minYearly)}（${esc(b.minYearlyTraffic ?? '—')}，折${yuan(b.minYearlyPerMonth)}/月，一次付清）`)),
+      ...ROWS.map(([l, k]) => row(l, list.map((b) => `${badge(labels, b.compat[k].s)}<div class="muted xs">${esc(b.compat[k].n)}</div>`))),
+      row('线路（品牌说明）', list.map((b) => `<span class="small">${esc(b.lineType ?? '—')}</span>`)),
+      row('地区', list.map((b) => `<span class="small">${esc(b.regions ?? '—')}</span>`)),
+      row('设备', list.map((b) => `<span class="small">${esc(b.devices)}</span>`)),
+      row('优惠码', list.map((b) => `<code>${esc(b.coupon)}</code> ${esc(b.couponLabel)}`)),
+      row('主要限制', list.map((b) => `<span class="small">${esc(b.limitations.join('；'))}</span>`)),
+    ].join('');
+    document.querySelector('#cmp-table table')!.innerHTML = `<caption>数据核实 2026-12-01；价格为历史公开档案标价；兼容性为资料状态，非实测。</caption><thead>${head}</thead><tbody>${body}</tbody>`;
+    msg.textContent = `正在对比 ${list.length} 家`;
+    write(KEYS.compare, slugs);
+    const hist = read<{ slugs: string[]; at: number }[]>(KEYS.compareHistory, []).filter((h) => h.slugs.join() !== slugs.join());
+    hist.unshift({ slugs, at: Date.now() });
+    write(KEYS.compareHistory, hist.slice(0, 20));
+    history.replaceState(null, '', `/compare/?b=${slugs.join(',')}`);
+  }
+  const start = initial();
+  if (start.length >= 2) {
+    selects.forEach((s, i) => (s.value = start[i] ?? ''));
+    render(start);
+  }
+  document.getElementById('cmp-run')!.addEventListener('click', () => {
+    const slugs = [...new Set(selects.map((s) => s.value).filter(Boolean))];
+    render(slugs);
+  });
+  document.getElementById('cmp-share')!.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(location.href); toast('已复制对比链接'); } catch { toast(location.href); }
+  });
+</script>

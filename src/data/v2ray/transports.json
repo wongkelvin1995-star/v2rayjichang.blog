@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tcp",
+    "name": "TCP",
+    "layer": "transport",
+    "doc": "/protocols/tcp-udp/"
+  },
+  {
+    "id": "websocket",
+    "name": "WebSocket",
+    "layer": "transport",
+    "doc": "/protocols/websocket/"
+  },
+  {
+    "id": "grpc",
+    "name": "gRPC",
+    "layer": "transport",
+    "doc": "/protocols/grpc/"
+  },
+  {
+    "id": "httpupgrade",
+    "name": "HTTPUpgrade",
+    "layer": "transport",
+    "doc": "/protocols/xhttp/"
+  },
+  {
+    "id": "xhttp",
+    "name": "XHTTP",
+    "layer": "transport",
+    "doc": "/protocols/xhttp/"
+  },
+  {
+    "id": "tls",
+    "name": "TLS",
+    "layer": "security",
+    "doc": "/protocols/tls/"
+  },
+  {
+    "id": "reality",
+    "name": "REALITY",
+    "layer": "security",
+    "doc": "/protocols/reality/"
+  },
+  {
+    "id": "xtls-vision",
+    "name": "XTLS Vision",
+    "layer": "flow-control",
+    "doc": "/protocols/xtls-vision/"
+  }
+]

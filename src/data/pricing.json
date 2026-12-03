@@ -1,0 +1,3953 @@
+{
+  "lingdongyun": [
+    {
+      "name": "拂风",
+      "traffic": {
+        "raw": "100GB/月",
+        "gb": 100,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 20,
+          "from": false
+        },
+        "quarterly": {
+          "value": 57,
+          "from": false
+        },
+        "semiannual": {
+          "value": 108,
+          "from": false
+        },
+        "yearly": {
+          "value": 204,
+          "from": false
+        },
+        "biennial": {
+          "value": 384,
+          "from": false
+        },
+        "triennial": {
+          "value": 540,
+          "from": false
+        },
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "驭浪",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 50,
+          "from": false
+        },
+        "quarterly": {
+          "value": 142.5,
+          "from": false
+        },
+        "semiannual": {
+          "value": 270,
+          "from": false
+        },
+        "yearly": {
+          "value": 510,
+          "from": false
+        },
+        "biennial": {
+          "value": 960,
+          "from": false
+        },
+        "triennial": {
+          "value": 1350,
+          "from": false
+        },
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "破晓",
+      "traffic": {
+        "raw": "700GB/月",
+        "gb": 700,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 100,
+          "from": false
+        },
+        "quarterly": {
+          "value": 285,
+          "from": false
+        },
+        "semiannual": {
+          "value": 540,
+          "from": false
+        },
+        "yearly": {
+          "value": 1020,
+          "from": false
+        },
+        "biennial": {
+          "value": 1920,
+          "from": false
+        },
+        "triennial": {
+          "value": 2700,
+          "from": false
+        },
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "凌霄",
+      "traffic": {
+        "raw": "1500GB/月",
+        "gb": 1500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 180,
+          "from": false
+        },
+        "quarterly": {
+          "value": 513,
+          "from": false
+        },
+        "semiannual": {
+          "value": 972,
+          "from": false
+        },
+        "yearly": {
+          "value": 1836,
+          "from": false
+        },
+        "biennial": {
+          "value": 3456,
+          "from": false
+        },
+        "triennial": {
+          "value": 4860,
+          "from": false
+        },
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "穿云（IPLC 专线）",
+      "traffic": {
+        "raw": "70GB/月",
+        "gb": 70,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 99,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": "每 30 天刷新"
+    },
+    {
+      "name": "闲云",
+      "traffic": {
+        "raw": "150GB",
+        "gb": 150,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 199,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "惊云",
+      "traffic": {
+        "raw": "400GB",
+        "gb": 400,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 499,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "飞云",
+      "traffic": {
+        "raw": "800GB",
+        "gb": 800,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 899,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "至尊私人定制",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 680,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": "独立带宽、专属公网 IP，约 2–3 个工作日交付"
+    }
+  ],
+  "twilight": [
+    {
+      "name": "基础版",
+      "traffic": {
+        "raw": "120GB/月",
+        "gb": 120,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 20,
+          "from": false
+        },
+        "quarterly": {
+          "value": 57,
+          "from": false
+        },
+        "semiannual": {
+          "value": 108,
+          "from": false
+        },
+        "yearly": {
+          "value": 204,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "标准版",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 40,
+          "from": false
+        },
+        "quarterly": {
+          "value": 114,
+          "from": false
+        },
+        "semiannual": {
+          "value": 216,
+          "from": false
+        },
+        "yearly": {
+          "value": 408,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "旗舰版",
+      "traffic": {
+        "raw": "700GB/月",
+        "gb": 700,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 100,
+          "from": false
+        },
+        "quarterly": {
+          "value": 285,
+          "from": false
+        },
+        "semiannual": {
+          "value": 540,
+          "from": false
+        },
+        "yearly": {
+          "value": 1020,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "至尊版",
+      "traffic": {
+        "raw": "1500GB/月",
+        "gb": 1500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 180,
+          "from": false
+        },
+        "quarterly": {
+          "value": 513,
+          "from": false
+        },
+        "semiannual": {
+          "value": 972,
+          "from": false
+        },
+        "yearly": {
+          "value": 1836,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "年付轻量版",
+      "traffic": {
+        "raw": "70GB/月",
+        "gb": 70,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 109,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": "每 30 天刷新"
+    },
+    {
+      "name": "轻量包",
+      "traffic": {
+        "raw": "150GB",
+        "gb": 150,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 219,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "标准包",
+      "traffic": {
+        "raw": "400GB",
+        "gb": 400,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 529,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "大容量包",
+      "traffic": {
+        "raw": "800GB",
+        "gb": 800,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 959,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "独享私人定制节点",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 680,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": "独立带宽、独立公网 IP，需工单咨询"
+    }
+  ],
+  "breezenet": [
+    {
+      "name": "乘风（Riding）",
+      "traffic": {
+        "raw": "200GB/月",
+        "gb": 200,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": {
+          "value": 67,
+          "from": false
+        },
+        "semiannual": {
+          "value": 127,
+          "from": false
+        },
+        "yearly": {
+          "value": 240,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "破风（Breaking）",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 55,
+          "from": false
+        },
+        "quarterly": {
+          "value": 148,
+          "from": false
+        },
+        "semiannual": {
+          "value": 280,
+          "from": false
+        },
+        "yearly": {
+          "value": 528,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "御风（Mastery）",
+      "traffic": {
+        "raw": "1200GB/月",
+        "gb": 1200,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 125,
+          "from": false
+        },
+        "quarterly": {
+          "value": 337,
+          "from": false
+        },
+        "semiannual": {
+          "value": 637,
+          "from": false
+        },
+        "yearly": {
+          "value": 998,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "清风（Breeze）",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 99,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": "从购买日起每月自动重置"
+    },
+    {
+      "name": "微风·不限时",
+      "traffic": {
+        "raw": "100GB",
+        "gb": 100,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 100,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "信风·不限时",
+      "traffic": {
+        "raw": "270GB",
+        "gb": 270,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 200,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "长风·不限时",
+      "traffic": {
+        "raw": "570GB",
+        "gb": 570,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 370,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    }
+  ],
+  "flycat": [
+    {
+      "name": "星耀版",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": {
+          "value": 67,
+          "from": false
+        },
+        "semiannual": {
+          "value": 127,
+          "from": false
+        },
+        "yearly": {
+          "value": 240,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "星环版",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 45,
+          "from": false
+        },
+        "quarterly": {
+          "value": 121,
+          "from": false
+        },
+        "semiannual": {
+          "value": 229,
+          "from": false
+        },
+        "yearly": {
+          "value": 432,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "银河版",
+      "traffic": {
+        "raw": "600GB/月",
+        "gb": 600,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 85,
+          "from": false
+        },
+        "quarterly": {
+          "value": 229,
+          "from": false
+        },
+        "semiannual": {
+          "value": 433,
+          "from": false
+        },
+        "yearly": {
+          "value": 816,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "宇宙版",
+      "traffic": {
+        "raw": "1000GB/月",
+        "gb": 1000,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 150,
+          "from": false
+        },
+        "quarterly": {
+          "value": 400,
+          "from": false
+        },
+        "semiannual": {
+          "value": 750,
+          "from": false
+        },
+        "yearly": {
+          "value": 1360,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "学生版",
+      "traffic": {
+        "raw": "50GB/月",
+        "gb": 50,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 84,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": "每月自动刷新"
+    },
+    {
+      "name": "不限时套餐",
+      "traffic": {
+        "raw": "1000GB",
+        "gb": 1000,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 680,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": "用完可付费重置，¥612"
+    },
+    {
+      "name": "定制套餐",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 550,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": "独享原生 IP、可选地区、独立带宽，细节以客服报价为准"
+    }
+  ],
+  "dalaoyun": [
+    {
+      "name": "初云·福利版",
+      "traffic": {
+        "raw": "120GB/月",
+        "gb": 120,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 19.99,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "初云·进阶版",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "凌云·基础版",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 43,
+          "from": false
+        },
+        "quarterly": {
+          "value": 123,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 408,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "御云·高级版",
+      "traffic": {
+        "raw": "600GB/月",
+        "gb": 600,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 73,
+          "from": false
+        },
+        "quarterly": {
+          "value": 210,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 696,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "年付活动包",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 96,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "闲云·随心包",
+      "traffic": {
+        "raw": "78GB",
+        "gb": 78,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 99,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "悠云·长享包",
+      "traffic": {
+        "raw": "160GB",
+        "gb": 160,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 199,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    }
+  ],
+  "invisible": [
+    {
+      "name": "白银纪元",
+      "traffic": {
+        "raw": "144GB/月",
+        "gb": 144,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 24,
+          "from": false
+        },
+        "quarterly": {
+          "value": 68.4,
+          "from": false
+        },
+        "semiannual": {
+          "value": 129.6,
+          "from": false
+        },
+        "yearly": {
+          "value": 244.8,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "黄金序列",
+      "traffic": {
+        "raw": "360GB/月",
+        "gb": 360,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 48,
+          "from": false
+        },
+        "quarterly": {
+          "value": 136.8,
+          "from": false
+        },
+        "semiannual": {
+          "value": 259.2,
+          "from": false
+        },
+        "yearly": {
+          "value": 489.6,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "铂金至臻",
+      "traffic": {
+        "raw": "750GB/月",
+        "gb": 750,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 105,
+          "from": false
+        },
+        "quarterly": {
+          "value": 299.25,
+          "from": false
+        },
+        "semiannual": {
+          "value": 567,
+          "from": false
+        },
+        "yearly": {
+          "value": 1071,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "钻石穹顶",
+      "traffic": {
+        "raw": "1600GB/月",
+        "gb": 1600,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 185,
+          "from": false
+        },
+        "quarterly": {
+          "value": 527.25,
+          "from": false
+        },
+        "semiannual": {
+          "value": 999,
+          "from": false
+        },
+        "yearly": {
+          "value": 1887,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "星耀风暴",
+      "traffic": {
+        "raw": "80GB/月",
+        "gb": 80,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 109,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": "每 30 天刷新"
+    },
+    {
+      "name": "小流量包",
+      "traffic": {
+        "raw": "160GB",
+        "gb": 160,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 229,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": "限 1 台设备"
+    },
+    {
+      "name": "标准流量包",
+      "traffic": {
+        "raw": "420GB",
+        "gb": 420,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 549,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": "限 2 台设备"
+    },
+    {
+      "name": "精英流量包",
+      "traffic": {
+        "raw": "1000GB",
+        "gb": 1000,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 1199,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": "限 3 台设备"
+    },
+    {
+      "name": "王者定制版（独享带宽）",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 680,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": null
+    }
+  ],
+  "laddercloud": [
+    {
+      "name": "初阶网络·基础视界",
+      "traffic": {
+        "raw": "125GB/月",
+        "gb": 125,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": {
+          "value": 71.25,
+          "from": false
+        },
+        "semiannual": {
+          "value": 135,
+          "from": false
+        },
+        "yearly": {
+          "value": 255,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "中阶加速·极清多线",
+      "traffic": {
+        "raw": "350GB/月",
+        "gb": 350,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 60,
+          "from": false
+        },
+        "quarterly": {
+          "value": 171,
+          "from": false
+        },
+        "semiannual": {
+          "value": 324,
+          "from": false
+        },
+        "yearly": {
+          "value": 612,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "高阶专线·全球智联",
+      "traffic": {
+        "raw": "750GB/月",
+        "gb": 750,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 110,
+          "from": false
+        },
+        "quarterly": {
+          "value": 313.5,
+          "from": false
+        },
+        "semiannual": {
+          "value": 594,
+          "from": false
+        },
+        "yearly": {
+          "value": 1122,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "顶阶商业·全球骨干",
+      "traffic": {
+        "raw": "1600GB/月",
+        "gb": 1600,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 190,
+          "from": false
+        },
+        "quarterly": {
+          "value": 541.5,
+          "from": false
+        },
+        "semiannual": {
+          "value": 1026,
+          "from": false
+        },
+        "yearly": {
+          "value": 1938,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "天梯随行·年度保活方案",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 89,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "永不限时轻量包",
+      "traffic": {
+        "raw": "120GB",
+        "gb": 120,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 169,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "永不限时标准包",
+      "traffic": {
+        "raw": "350GB",
+        "gb": 350,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 449,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "永不限时精英包",
+      "traffic": {
+        "raw": "700GB",
+        "gb": 700,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 849,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "云端独享·私人定制专线",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 680,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": "独享公网 IP、独立带宽，约 2–3 个工作日交付"
+    }
+  ],
+  "flyv": [
+    {
+      "name": "入门方案",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "进阶方案",
+      "traffic": {
+        "raw": "380GB/月",
+        "gb": 380,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 50,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "高端方案",
+      "traffic": {
+        "raw": "800GB/月",
+        "gb": 800,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 110,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "商业方案",
+      "traffic": {
+        "raw": "1.8TB/月",
+        "gb": 1843.2,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 190,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "年付标准轻量版",
+      "traffic": {
+        "raw": "65GB/月",
+        "gb": 65,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 99,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "单次轻量版 · 小流量包",
+      "traffic": {
+        "raw": "130GB",
+        "gb": 130,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 189,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "单次轻量版 · 标准流量包",
+      "traffic": {
+        "raw": "380GB",
+        "gb": 380,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 479,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "单次轻量版 · 精英流量包",
+      "traffic": {
+        "raw": "600GB",
+        "gb": 600,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 799,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "原生 IP · 独享黄金专线",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 680,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": "适合 TikTok、跨境电商"
+    }
+  ],
+  "wavenet": [
+    {
+      "name": "入门",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 30,
+          "from": false
+        },
+        "quarterly": {
+          "value": 85.5,
+          "from": false
+        },
+        "semiannual": {
+          "value": 162,
+          "from": false
+        },
+        "yearly": {
+          "value": 306,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "进阶",
+      "traffic": {
+        "raw": "400GB/月",
+        "gb": 400,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 70,
+          "from": false
+        },
+        "quarterly": {
+          "value": 199.5,
+          "from": false
+        },
+        "semiannual": {
+          "value": 378,
+          "from": false
+        },
+        "yearly": {
+          "value": 714,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "高端",
+      "traffic": {
+        "raw": "800GB/月",
+        "gb": 800,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 120,
+          "from": false
+        },
+        "quarterly": {
+          "value": 342,
+          "from": false
+        },
+        "semiannual": {
+          "value": 648,
+          "from": false
+        },
+        "yearly": {
+          "value": 1224,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "商业",
+      "traffic": {
+        "raw": "2000GB/月",
+        "gb": 2000,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 200,
+          "from": false
+        },
+        "quarterly": {
+          "value": 570,
+          "from": false
+        },
+        "semiannual": {
+          "value": 1080,
+          "from": false
+        },
+        "yearly": {
+          "value": 2040,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "年付标准（全 IPLC 专线）",
+      "traffic": {
+        "raw": "80GB/月",
+        "gb": 80,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 119,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "小流量包",
+      "traffic": {
+        "raw": "180GB",
+        "gb": 180,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 239,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "标准流量包",
+      "traffic": {
+        "raw": "450GB",
+        "gb": 450,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 569,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "精英流量包",
+      "traffic": {
+        "raw": "900GB",
+        "gb": 900,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 1099,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "定制线路包",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 640,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": "独享专线、独立公网 IP，约 2–3 个工作日交付"
+    }
+  ],
+  "worryfree": [
+    {
+      "name": "舒心链接",
+      "traffic": {
+        "raw": "100GB/月",
+        "gb": 100,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 19,
+          "from": false
+        },
+        "quarterly": {
+          "value": 51,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 182,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "省心链接",
+      "traffic": {
+        "raw": "200GB/月",
+        "gb": 200,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 33,
+          "from": false
+        },
+        "quarterly": {
+          "value": 89,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 316,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "随心链接",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 77,
+          "from": false
+        },
+        "quarterly": {
+          "value": 207,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 739,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "忘忧链接",
+      "traffic": {
+        "raw": "1000GB/月",
+        "gb": 1000,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 117,
+          "from": false
+        },
+        "quarterly": {
+          "value": 315,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 1123,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "MINI 链接",
+      "traffic": {
+        "raw": "40GB/月",
+        "gb": 40,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 79,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "100G 永久不限时",
+      "traffic": {
+        "raw": "100GB",
+        "gb": 100,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 108,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "300G 永久不限时",
+      "traffic": {
+        "raw": "300GB",
+        "gb": 300,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 298,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    }
+  ],
+  "firefly": [
+    {
+      "name": "Lite",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": {
+          "value": 67,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 240,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "Plus",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 45,
+          "from": false
+        },
+        "quarterly": {
+          "value": 121,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 432,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "Blaze",
+      "traffic": {
+        "raw": "600GB/月",
+        "gb": 600,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 85,
+          "from": false
+        },
+        "quarterly": {
+          "value": 229,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 816,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "Nova",
+      "traffic": {
+        "raw": "1000GB/月",
+        "gb": 1000,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 150,
+          "from": false
+        },
+        "quarterly": {
+          "value": 400,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 1360,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "年付版",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 96,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "不限时套餐",
+      "traffic": {
+        "raw": "100GB",
+        "gb": 100,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 100,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    }
+  ],
+  "v2yun": [
+    {
+      "name": "普通版",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 19.9,
+          "from": false
+        },
+        "quarterly": {
+          "value": 53.9,
+          "from": false
+        },
+        "semiannual": {
+          "value": 101.9,
+          "from": false
+        },
+        "yearly": {
+          "value": 191.9,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "进阶版",
+      "traffic": {
+        "raw": "200GB/月",
+        "gb": 200,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 29.9,
+          "from": false
+        },
+        "quarterly": {
+          "value": 80.9,
+          "from": false
+        },
+        "semiannual": {
+          "value": 152.9,
+          "from": false
+        },
+        "yearly": {
+          "value": 286.9,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "专业版",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 59.9,
+          "from": false
+        },
+        "quarterly": {
+          "value": 161.9,
+          "from": false
+        },
+        "semiannual": {
+          "value": 305.9,
+          "from": false
+        },
+        "yearly": {
+          "value": 547.9,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "至尊版",
+      "traffic": {
+        "raw": "1000GB/月",
+        "gb": 1000,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 119.9,
+          "from": false
+        },
+        "quarterly": {
+          "value": 323.9,
+          "from": false
+        },
+        "semiannual": {
+          "value": 611.9,
+          "from": false
+        },
+        "yearly": {
+          "value": 1150.9,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "节假日限时",
+      "traffic": {
+        "raw": "100GB/月",
+        "gb": 100,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 14.9,
+          "from": false
+        },
+        "quarterly": {
+          "value": 40.9,
+          "from": false
+        },
+        "semiannual": {
+          "value": 75.9,
+          "from": false
+        },
+        "yearly": {
+          "value": 149.9,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": "限时开放"
+    },
+    {
+      "name": "年付版限量款（全 IPLC 专线）",
+      "traffic": {
+        "raw": "45GB/月",
+        "gb": 45,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 79.9,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "年付加强专线（IEPL）",
+      "traffic": {
+        "raw": "75GB/月",
+        "gb": 75,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 120,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "永久不限时 100GB",
+      "traffic": {
+        "raw": "100GB",
+        "gb": 100,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 100,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "永久不限时 200GB",
+      "traffic": {
+        "raw": "200GB",
+        "gb": 200,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 160,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "永久不限时 500GB",
+      "traffic": {
+        "raw": "500GB",
+        "gb": 500,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 340,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": "续费重置 9 折"
+    }
+  ],
+  "civet": [
+    {
+      "name": "Small",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": {
+          "value": 65,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 195,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "Big",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 45,
+          "from": false
+        },
+        "quarterly": {
+          "value": 125,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 295,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "年付小包",
+      "traffic": {
+        "raw": "45GB/月",
+        "gb": 45,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 85,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "大流量定制（直播、电商专线）",
+      "traffic": {
+        "raw": "按需定制",
+        "gb": null,
+        "kind": "custom"
+      },
+      "prices": {
+        "monthly": {
+          "value": 999,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": null
+    }
+  ],
+  "globalcloud": [
+    {
+      "name": "入门方案",
+      "traffic": {
+        "raw": "120GB/月",
+        "gb": 120,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 20,
+          "from": false
+        },
+        "quarterly": {
+          "value": 54,
+          "from": false
+        },
+        "semiannual": {
+          "value": 102,
+          "from": false
+        },
+        "yearly": {
+          "value": 192,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "进阶方案",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 40,
+          "from": false
+        },
+        "quarterly": {
+          "value": 108,
+          "from": false
+        },
+        "semiannual": {
+          "value": 204,
+          "from": false
+        },
+        "yearly": {
+          "value": 384,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "高端方案",
+      "traffic": {
+        "raw": "700GB/月",
+        "gb": 700,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 100,
+          "from": false
+        },
+        "quarterly": {
+          "value": 270,
+          "from": false
+        },
+        "semiannual": {
+          "value": 510,
+          "from": false
+        },
+        "yearly": {
+          "value": 960,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "商业方案",
+      "traffic": {
+        "raw": "1500GB/月",
+        "gb": 1500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 180,
+          "from": false
+        },
+        "quarterly": {
+          "value": 486,
+          "from": false
+        },
+        "semiannual": {
+          "value": 918,
+          "from": false
+        },
+        "yearly": {
+          "value": 1728,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "轻量版（全 IPLC 专线）",
+      "traffic": {
+        "raw": "59GB/月",
+        "gb": 59,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 99,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "不限时轻量包",
+      "traffic": {
+        "raw": "100GB",
+        "gb": 100,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 100,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "不限时标准包",
+      "traffic": {
+        "raw": "400GB",
+        "gb": 400,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 360,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "不限时大容量包",
+      "traffic": {
+        "raw": "800GB",
+        "gb": 800,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 700,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "独享私人专线节点",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 680,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": "独立带宽、独立公网 IP，约 2–3 个工作日交付"
+    }
+  ],
+  "kuajie": [
+    {
+      "name": "轻云 Lite",
+      "traffic": {
+        "raw": "120GB/月",
+        "gb": 120,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 20,
+          "from": false
+        },
+        "quarterly": {
+          "value": 54,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 192,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "跃云 Leap",
+      "traffic": {
+        "raw": "330GB/月",
+        "gb": 330,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 40,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 384,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "凌云 Soar",
+      "traffic": {
+        "raw": "830GB/月",
+        "gb": 830,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 90,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 864,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "无界 Infinity",
+      "traffic": {
+        "raw": "1800GB/月",
+        "gb": 1800,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 130,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 1248,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "跨界年付版",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 96,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    }
+  ],
+  "flashleap": [
+    {
+      "name": "闪动 Flicker",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 24,
+          "from": false
+        },
+        "quarterly": {
+          "value": 64,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 230,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "飞跃 Leap",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 44,
+          "from": false
+        },
+        "quarterly": {
+          "value": 118,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 422,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "瞬移 Teleport",
+      "traffic": {
+        "raw": "600GB/月",
+        "gb": 600,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 84,
+          "from": false
+        },
+        "quarterly": {
+          "value": 226,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 806,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "跃迁 Warp",
+      "traffic": {
+        "raw": "1000GB/月",
+        "gb": 1000,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 134,
+          "from": false
+        },
+        "quarterly": {
+          "value": 369,
+          "from": false
+        },
+        "semiannual": null,
+        "yearly": {
+          "value": 1315,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "闪跃年付版",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 96,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    }
+  ],
+  "sogo": [
+    {
+      "name": "基础版",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": {
+          "value": 65,
+          "from": false
+        },
+        "semiannual": {
+          "value": 120,
+          "from": false
+        },
+        "yearly": {
+          "value": 250,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "优选版",
+      "traffic": {
+        "raw": "350GB/月",
+        "gb": 350,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 45,
+          "from": false
+        },
+        "quarterly": {
+          "value": 125,
+          "from": false
+        },
+        "semiannual": {
+          "value": 245,
+          "from": false
+        },
+        "yearly": {
+          "value": 485,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "强化版",
+      "traffic": {
+        "raw": "550GB/月",
+        "gb": 550,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 80,
+          "from": false
+        },
+        "quarterly": {
+          "value": 230,
+          "from": false
+        },
+        "semiannual": {
+          "value": 450,
+          "from": false
+        },
+        "yearly": {
+          "value": 850,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "顶配版",
+      "traffic": {
+        "raw": "1100GB/月",
+        "gb": 1100,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 150,
+          "from": false
+        },
+        "quarterly": {
+          "value": 440,
+          "from": false
+        },
+        "semiannual": {
+          "value": 870,
+          "from": false
+        },
+        "yearly": {
+          "value": 1750,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "小包·年付版",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 98,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "基础餐不限时版",
+      "traffic": {
+        "raw": "120GB",
+        "gb": 120,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 120,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "优选餐不限时版",
+      "traffic": {
+        "raw": "250GB",
+        "gb": 250,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 220,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "强化餐不限时版",
+      "traffic": {
+        "raw": "500GB",
+        "gb": 500,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 450,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "至尊餐不限时版",
+      "traffic": {
+        "raw": "1000GB",
+        "gb": 1000,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 850,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    }
+  ],
+  "stardream": [
+    {
+      "name": "超量150G",
+      "traffic": {
+        "raw": "150GB/月",
+        "gb": 150,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 25,
+          "from": false
+        },
+        "quarterly": {
+          "value": 75,
+          "from": false
+        },
+        "semiannual": {
+          "value": 135,
+          "from": false
+        },
+        "yearly": {
+          "value": 240,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "进阶300G",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 50,
+          "from": false
+        },
+        "quarterly": {
+          "value": 145,
+          "from": false
+        },
+        "semiannual": {
+          "value": 270,
+          "from": false
+        },
+        "yearly": {
+          "value": 480,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "闪光500G",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 70,
+          "from": false
+        },
+        "quarterly": {
+          "value": 195,
+          "from": false
+        },
+        "semiannual": {
+          "value": 385,
+          "from": false
+        },
+        "yearly": {
+          "value": 699,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "旗舰1T版",
+      "traffic": {
+        "raw": "1000GB/月",
+        "gb": 1000,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 130,
+          "from": false
+        },
+        "quarterly": {
+          "value": 370,
+          "from": false
+        },
+        "semiannual": {
+          "value": 699,
+          "from": false
+        },
+        "yearly": {
+          "value": 1249,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "贴心小包（全 IPLC 专线）",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 96,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "永久不限时 100",
+      "traffic": {
+        "raw": "100GB",
+        "gb": 100,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 100,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "永久不限时 300",
+      "traffic": {
+        "raw": "300GB",
+        "gb": 300,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 300,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "永久不限时 1TB",
+      "traffic": {
+        "raw": "1000GB",
+        "gb": 1000,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 600,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": "续费 9 折"
+    },
+    {
+      "name": "定制套餐",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 680,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": null
+    }
+  ],
+  "lightspeed": [
+    {
+      "name": "极速版",
+      "traffic": {
+        "raw": "138GB/月",
+        "gb": 138,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 23,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "流光版",
+      "traffic": {
+        "raw": "220GB/月",
+        "gb": 220,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 34,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "量子版",
+      "traffic": {
+        "raw": "450GB/月",
+        "gb": 450,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 68,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "无界版",
+      "traffic": {
+        "raw": "900GB/月",
+        "gb": 900,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 130,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "轻量版",
+      "traffic": {
+        "raw": "59GB/月",
+        "gb": 59,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 99,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "不限时套餐",
+      "traffic": {
+        "raw": "1000GB",
+        "gb": 1000,
+        "kind": "total"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": {
+          "value": 680,
+          "from": false
+        }
+      },
+      "group": "oneTime",
+      "note": null
+    },
+    {
+      "name": "定制套餐（美国原生家宽 IP，全 IPLC 专线接入）",
+      "traffic": {
+        "raw": "500GB/月",
+        "gb": 500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 680,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": null
+    }
+  ],
+  "u1s1": [
+    {
+      "name": "普通人真够了包",
+      "traffic": {
+        "raw": "120GB/月",
+        "gb": 120,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 20,
+          "from": false
+        },
+        "quarterly": {
+          "value": 54,
+          "from": false
+        },
+        "semiannual": {
+          "value": 102,
+          "from": false
+        },
+        "yearly": {
+          "value": 192,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "你以为用不到包",
+      "traffic": {
+        "raw": "300GB/月",
+        "gb": 300,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 40,
+          "from": false
+        },
+        "quarterly": {
+          "value": 108,
+          "from": false
+        },
+        "semiannual": {
+          "value": 204,
+          "from": false
+        },
+        "yearly": {
+          "value": 384,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "瘾大就拉满包",
+      "traffic": {
+        "raw": "700GB/月",
+        "gb": 700,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 100,
+          "from": false
+        },
+        "quarterly": {
+          "value": 270,
+          "from": false
+        },
+        "semiannual": {
+          "value": 510,
+          "from": false
+        },
+        "yearly": {
+          "value": 960,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "我全都要包",
+      "traffic": {
+        "raw": "1500GB/月",
+        "gb": 1500,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": {
+          "value": 180,
+          "from": false
+        },
+        "quarterly": {
+          "value": 486,
+          "from": false
+        },
+        "semiannual": {
+          "value": 918,
+          "from": false
+        },
+        "yearly": {
+          "value": 1728,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "cycle",
+      "note": null
+    },
+    {
+      "name": "就是好用包",
+      "traffic": {
+        "raw": "60GB/月",
+        "gb": 60,
+        "kind": "monthly"
+      },
+      "prices": {
+        "monthly": null,
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": {
+          "value": 96,
+          "from": false
+        },
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "yearlyLite",
+      "note": null
+    },
+    {
+      "name": "定制包",
+      "traffic": {
+        "raw": "流量按需定制",
+        "gb": null,
+        "kind": "custom"
+      },
+      "prices": {
+        "monthly": {
+          "value": 600,
+          "from": false
+        },
+        "quarterly": null,
+        "semiannual": null,
+        "yearly": null,
+        "biennial": null,
+        "triennial": null,
+        "oneTime": null
+      },
+      "group": "custom",
+      "note": null
+    }
+  ]
+}

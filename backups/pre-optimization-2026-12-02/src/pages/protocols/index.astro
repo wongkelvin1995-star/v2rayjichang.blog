@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TopologyFigure from '../../components/TopologyFigure.astro';
+import { protocols } from '../../utils/content';
+import { abs } from '../../utils/site';
+const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'V2Ray协议百科', itemListElement: protocols.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.frontmatter.h1, url: abs(`/protocols/${p.slug}/`) })) }];
+const layers = [
+  ['代理核心', 'V2Ray（V2Fly）、Xray-core', '负责读取配置、建立连接、路由分流的程序本体。', ['/protocols/v2ray/', '/protocols/v2ray-vs-xray/']],
+  ['通信协议', 'VMess、VLESS、Shadowsocks、Trojan', '规定客户端与服务端如何认证身份、封装数据。', ['/protocols/vmess/', '/protocols/vless/', '/protocols/shadowsocks/', '/protocols/trojan/']],
+  ['传输方式', 'TCP、WebSocket、gRPC 等', '协议数据在网络上以什么方式承载。', ['/protocols/websocket/', '/protocols/tcp-udp/']],
+  ['加密与安全层', 'TLS 等', '为连接提供加密与服务端身份校验。', ['/protocols/tls/']],
+  ['客户端界面', 'v2rayN、v2rayNG 等', '调用核心的图形界面，负责导入订阅、切换节点。', ['/clients/v2rayn/', '/clients/v2rayng/']],
+] as const;
+---
+<BaseLayout title="V2Ray协议百科：VMess、VLESS、Trojan与传输层知识" description="V2Ray协议百科：区分代理核心、通信协议、传输方式、加密机制与客户端界面，系统讲解VMess、VLESS、Shadowsocks、Trojan、WebSocket、TLS及V2Ray与Xray的区别。" crumbs={[{ name: '协议百科', href: '/protocols/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Protocol Encyclopedia</span>
+          <h1>V2Ray协议百科</h1>
+          <p class="lead muted">很多选购误判来自把“核心、协议、传输、加密、客户端”混为一谈。本栏目按五个层次拆开讲，参考 V2Fly、Project X 等开源项目的公开文档撰写，并标注核查日期。本站不是任何开源项目的官方网站。</p>
+        </div>
+        <TopologyFigure />
+      </div>
+      <h2 style="margin-top:32px">五个层次，分别判断</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>层次</th><th>代表</th><th>作用</th><th>相关页面</th></tr></thead>
+          <tbody>{layers.map(([l, ex, d, links]) => <tr><td class="nowrap"><strong>{l}</strong></td><td>{ex}</td><td>{d}</td><td>{links.map((h) => <a href={h} style="margin-right:8px">{h}</a>)}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <h2 style="margin-top:32px">全部协议知识页面</h2>
+      <div class="grid grid-3">
+        {protocols.map((p) => (
+          <a class="card link-card" href={`/protocols/${p.slug}/`}>
+            <div class="kicker">{p.frontmatter.navLabel}</div>
+            <h3>{p.frontmatter.h1}</h3>
+            <p class="muted small">{p.frontmatter.description}</p>
+          </a>
+        ))}
+      </div>
+      <p class="muted small" style="margin-top:20px">想知道某家机场的协议资料？前往 <a href="/compatibility/">兼容性查询</a>、<a href="/compatibility/vmess/">VMess兼容性</a> 或 <a href="/compatibility/vless/">VLESS兼容性</a>。</p>
+    </div>
+  </section>
+</BaseLayout>

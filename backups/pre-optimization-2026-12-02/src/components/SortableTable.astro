@@ -1,0 +1,41 @@
+---
+// 可排序表格：<th data-sort="num|text"> 点击排序，纯前端，无第三方依赖。
+interface Props { id: string }
+const { id } = Astro.props;
+---
+<div class="table-wrap" id={id} data-sortable>
+  <slot />
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-sortable]').forEach((wrap) => {
+    const table = wrap.querySelector('table');
+    if (!table) return;
+    const ths = [...table.querySelectorAll<HTMLTableCellElement>('thead th')];
+    ths.forEach((th, i) => {
+      if (!th.dataset.sort) return;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip';
+      btn.style.cssText = 'padding:2px 8px;min-height:0;font-size:13px';
+      btn.textContent = th.textContent + ' ↕';
+      btn.setAttribute('aria-label', `按${th.textContent}排序`);
+      th.textContent = '';
+      th.appendChild(btn);
+      let asc = true;
+      btn.addEventListener('click', () => {
+        const tbody = table.tBodies[0];
+        const rows = [...tbody.rows];
+        rows.sort((a, b) => {
+          const av = a.cells[i].dataset.v ?? a.cells[i].textContent ?? '';
+          const bv = b.cells[i].dataset.v ?? b.cells[i].textContent ?? '';
+          if (th.dataset.sort === 'num') return (Number(av) - Number(bv)) * (asc ? 1 : -1);
+          return av.localeCompare(bv, 'zh-CN') * (asc ? 1 : -1);
+        });
+        rows.forEach((r) => tbody.appendChild(r));
+        ths.forEach((t) => t.removeAttribute('aria-sort'));
+        th.setAttribute('aria-sort', asc ? 'ascending' : 'descending');
+        asc = !asc;
+      });
+    });
+  });
+</script>

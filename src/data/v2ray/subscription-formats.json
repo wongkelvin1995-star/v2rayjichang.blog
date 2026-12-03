@@ -1,0 +1,32 @@
+[
+  {
+    "id": "share-link",
+    "name": "单节点分享链接",
+    "example": "vless://<uuid>@example.com:443?security=tls&type=ws#name",
+    "doc": "/subscription/formats/"
+  },
+  {
+    "id": "base64-subscription",
+    "name": "Base64 通用订阅",
+    "example": "（多行分享链接整体 Base64 编码）",
+    "doc": "/subscription/formats/"
+  },
+  {
+    "id": "clash-yaml",
+    "name": "Clash / Mihomo YAML",
+    "example": "proxies:\n  - name: example\n    type: vmess",
+    "doc": "/subscription/formats/"
+  },
+  {
+    "id": "sing-box-json",
+    "name": "sing-box JSON",
+    "example": "{ \"outbounds\": [ { \"type\": \"vless\" } ] }",
+    "doc": "/subscription/formats/"
+  },
+  {
+    "id": "qr-code",
+    "name": "二维码",
+    "example": "（分享链接的二维码形式）",
+    "doc": "/guides/import/"
+  }
+]

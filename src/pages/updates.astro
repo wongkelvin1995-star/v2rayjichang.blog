@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import updates from '../data/updates.json';
+import { brands } from '../utils/site';
+---
+<BaseLayout title="资料更新日志：品牌数据、价格与链接核验记录" description="V2RAY机场推荐资料更新日志：记录品牌数据导入、价格核实日期、推广链接核验结果、兼容性状态调整与新增内容，所有日期均为真实变更日期。" crumbs={[{ name: '更新日志', href: '/updates/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap prose">
+      <h1>资料更新日志</h1>
+      <p class="muted">只记录真实发生的数据与内容变更。品牌资料核实日期：{brands[0].checkedDate}；数据版本：{brands[0].dataVersion}。</p>
+      {updates.map((u) => (
+        <section>
+          <h2><time datetime={u.date}>{u.date}</time> · {u.title}</h2>
+          <ul>{u.items.map((i) => <li>{i}</li>)}</ul>
+        </section>
+      ))}
+      <h2>如何提交更正</h2>
+      <p>发现价格、政策或链接与实际不符，请通过 <a href="/contact/">联系与纠错</a> 提交，附上截图与日期（请先遮挡订阅链接、UUID、账号等敏感信息）。</p>
+    </div>
+  </section>
+</BaseLayout>

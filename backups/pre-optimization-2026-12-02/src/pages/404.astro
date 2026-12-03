@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="页面不存在（404）" description="您访问的页面不存在或已移动。可以返回V2RAY机场推荐首页、使用全站搜索，或浏览20家品牌大全、V2Ray协议百科与客户端中心。" noindex>
+  <section class="section">
+    <div class="wrap" style="max-width:720px;text-align:center">
+      <div class="mono" style="font-size:64px;color:var(--teal);font-weight:700">404</div>
+      <h1>页面不存在</h1>
+      <p class="muted">链接可能已失效或输入有误。你可以：</p>
+      <div class="row" style="justify-content:center">
+        <a class="btn btn-primary" href="/">返回首页</a>
+        <button class="btn" type="button" data-open-search>全站搜索</button>
+        <a class="btn" href="/brands/">品牌大全</a>
+        <a class="btn" href="/protocols/">协议百科</a>
+        <a class="btn" href="/clients/">客户端中心</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

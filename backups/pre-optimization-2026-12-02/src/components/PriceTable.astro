@@ -1,0 +1,30 @@
+---
+import { pricing, yuan, CYCLE_LABEL, type Brand } from '../utils/site';
+interface Props { brand: Brand }
+const { brand: b } = Astro.props;
+const plans = pricing[b.slug] ?? [];
+const cycles = (['monthly', 'quarterly', 'semiannual', 'yearly', 'biennial', 'triennial', 'oneTime'] as const).filter((c) => plans.some((p) => p.prices[c]));
+---
+<div class="table-wrap">
+  <table>
+    <caption>单位：人民币元。数据为历史公开档案标价（核实 {b.checkedDate}），未叠加优惠码；“—”表示档案未列该周期价格，不代表免费或停售；“起”表示起价。周期包按月额度列示，按量包为总量。</caption>
+    <thead>
+      <tr>
+        <th scope="col">套餐</th>
+        <th scope="col">流量</th>
+        {cycles.map((c) => <th scope="col" class="num">{CYCLE_LABEL[c]}</th>)}
+        {plans.some((p) => p.prices.yearly) && <th scope="col" class="num">年付折月</th>}
+      </tr>
+    </thead>
+    <tbody>
+      {plans.map((p) => (
+        <tr>
+          <th scope="row" style="position:static;background:none;color:var(--text);font-weight:600;white-space:nowrap">{p.name}</th>
+          <td>{p.traffic.raw}</td>
+          {cycles.map((c) => <td class="num">{yuan(p.prices[c]?.value, p.prices[c]?.from)}</td>)}
+          {plans.some((x) => x.prices.yearly) && <td class="num">{p.prices.yearly ? `${yuan(Math.round((p.prices.yearly.value / 12) * 100) / 100)}` : '—'}</td>}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

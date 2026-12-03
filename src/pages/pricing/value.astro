@@ -1,0 +1,47 @@
+---
+// 性价比对比：只做价格与流量的算术，不掺入兼容性或线路质量判断。
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SortableTable from '../../components/SortableTable.astro';
+import { yuan } from '../../utils/site';
+import { monthlyPlans, yearlyPlans, perGb, isLimited } from '../../utils/plans';
+const rows = monthlyPlans.filter((x) => x.plan.traffic.gb).map((x) => {
+  const m = x.plan.prices.monthly!.value;
+  const y = x.plan.prices.yearly?.value ?? null;
+  const gb = x.plan.traffic.gb!;
+  return { x, m, y, gb, pm: perGb(m, gb)!, py: y ? perGb(y / 12, gb) : null, save: y ? Math.round((1 - y / (m * 12)) * 100) : null };
+});
+const best = [...rows].sort((a, b) => a.pm - b.pm).slice(0, 3);
+---
+<BaseLayout title="V2Ray机场性价比：每GB成本与年付节省比例对比" description="V2Ray机场性价比对比：按历史公开档案计算20家机场月付套餐的每GB成本、年付折月每GB成本与年付相对月付的节省比例，可排序，标注历史限时价。" crumbs={[{ name: '套餐价格', href: '/pricing/' }, { name: '性价比', href: '/pricing/value/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Value</span>
+      <h1>V2Ray机场性价比对比</h1>
+      <p class="muted" style="max-width:880px">性价比只从价格与流量两个可核对的数字计算：元/GB = 价格 ÷ 月流量（1TB 按 1024GB）。线路质量、晚高峰表现与客户端条件不在本页计算范围内；价格为历史公开档案标价，未叠加优惠码。</p>
+      <div class="grid grid-3" style="margin:18px 0">
+        {best.map((r, i) => <div class="card"><div class="kicker">月付每GB最低 #{i + 1}</div><div class="mono stat-num">¥{r.pm}</div><p class="small mb0"><a href={`/brands/${r.x.brand.slug}/#pricing`}>{r.x.brand.name}</a> · {r.x.plan.name} · {r.x.plan.traffic.raw} · {yuan(r.m)}/月</p></div>)}
+      </div>
+      <SortableTable id="value-table">
+        <table>
+          <caption>节省比例 = 1 − 年付 ÷ (月付 × 12)；年付需一次付清。</caption>
+          <thead><tr><th data-sort="text">品牌</th><th data-sort="text">套餐</th><th data-sort="num">月流量(GB)</th><th data-sort="num">月付</th><th data-sort="num">元/GB（月付）</th><th data-sort="num">年付</th><th data-sort="num">元/GB（年付折月）</th><th data-sort="num">年付节省</th></tr></thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr>
+                <td class="nowrap"><a href={`/brands/${r.x.brand.slug}/#pricing`}>{r.x.brand.name}</a></td>
+                <td>{r.x.plan.name}{isLimited(r.x) && <span class="flag-hist"> · 历史限时</span>}</td>
+                <td class="num" data-v={r.gb}>{r.x.plan.traffic.raw}</td>
+                <td class="num" data-v={r.m}>{yuan(r.m, r.x.plan.prices.monthly!.from)}</td>
+                <td class="num" data-v={r.pm}>{r.pm}</td>
+                <td class="num" data-v={r.y ?? 99999}>{yuan(r.y)}</td>
+                <td class="num" data-v={r.py ?? 999}>{r.py ?? '—'}</td>
+                <td class="num" data-v={r.save ?? -999}>{r.save !== null ? `${r.save}%` : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </SortableTable>
+      <p class="small muted" style="margin-top:14px">共 {rows.length} 个月付套餐、{yearlyPlans.length} 个有年付价的套餐。另见 <a href="/pricing/monthly/">月付套餐</a>、<a href="/pricing/annual/">年付套餐</a>、<a href="/pricing/pay-as-you-go/">按量付费</a>、<a href="/tools/pricing-calculator/">套餐计算器</a>。</p>
+    </div>
+  </section>
+</BaseLayout>

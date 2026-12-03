@@ -1,0 +1,1546 @@
+[
+  {
+    "url": "/",
+    "status": "published",
+    "title": "V2Ray机场推荐（2026）：20家机场资料、客户端下载与兼容性查询",
+    "h1": "V2Ray机场推荐（2026）",
+    "keywords": [
+      "V2Ray机场推荐",
+      "V2Ray机场推荐2026",
+      "2026 V2Ray机场推荐"
+    ]
+  },
+  {
+    "url": "/about/",
+    "status": "published",
+    "title": "关于本站与作者：V2RAY机场推荐的定位和编辑原则 | V2RAY机场推荐",
+    "h1": "关于本站",
+    "keywords": []
+  },
+  {
+    "url": "/account/",
+    "status": "noindex",
+    "title": "个人中心：收藏、阅读记录与对比记录（本机保存） | V2RAY机场推荐",
+    "h1": "个人中心",
+    "keywords": []
+  },
+  {
+    "url": "/airports/",
+    "status": "published",
+    "title": "V2Ray机场：20家机场资料库、套餐价格与优惠码 | V2RAY机场推荐",
+    "h1": "V2Ray机场资料库 · 20家",
+    "keywords": [
+      "V2Ray机场"
+    ]
+  },
+  {
+    "url": "/airports/budget/",
+    "status": "published",
+    "title": "便宜V2Ray机场：低价月付与年付套餐汇总 | V2RAY机场推荐",
+    "h1": "便宜V2Ray机场",
+    "keywords": [
+      "便宜V2Ray机场"
+    ]
+  },
+  {
+    "url": "/airports/dedicated/",
+    "status": "published",
+    "title": "V2Ray专线机场是什么：IPLC、IEPL与中转、直连的区别 | V2RAY机场推荐",
+    "h1": "V2Ray专线机场：专线与中转线路的区别和判断方法",
+    "keywords": [
+      "V2Ray专线机场"
+    ]
+  },
+  {
+    "url": "/airports/high-speed/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "高速V2Ray机场"
+    ],
+    "reason": "缺少可核查的品牌协议或测试数据，暂不生成可索引页面"
+  },
+  {
+    "url": "/airports/multi-device/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "多设备V2Ray机场"
+    ],
+    "reason": "缺少可核查的品牌协议或测试数据，暂不生成可索引页面"
+  },
+  {
+    "url": "/airports/reality/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "REALITY机场"
+    ],
+    "reason": "缺少可核查的品牌协议或测试数据，暂不生成可索引页面"
+  },
+  {
+    "url": "/airports/stable/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "稳定V2Ray机场"
+    ],
+    "reason": "缺少可核查的品牌协议或测试数据，暂不生成可索引页面"
+  },
+  {
+    "url": "/airports/student/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "学生V2Ray机场"
+    ],
+    "reason": "缺少可核查的品牌协议或测试数据，暂不生成可索引页面"
+  },
+  {
+    "url": "/airports/trojan/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "Trojan机场"
+    ],
+    "reason": "缺少可核查的品牌协议或测试数据，暂不生成可索引页面"
+  },
+  {
+    "url": "/airports/vless/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "VLESS机场"
+    ],
+    "reason": "缺少可核查的品牌协议或测试数据，暂不生成可索引页面"
+  },
+  {
+    "url": "/airports/vmess/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "VMess机场"
+    ],
+    "reason": "缺少可核查的品牌协议或测试数据，暂不生成可索引页面"
+  },
+  {
+    "url": "/articles/",
+    "status": "published",
+    "title": "V2Ray技术文章：协议、客户端与机场选购原创专题 | V2RAY机场推荐",
+    "h1": "V2Ray原创技术文章",
+    "keywords": []
+  },
+  {
+    "url": "/articles/android-before-buying/",
+    "status": "redirect-301",
+    "to": "/download/android/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/breezenet-client-rules/",
+    "status": "redirect-301",
+    "to": "/brands/breezenet/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/civet-client-pricing/",
+    "status": "redirect-301",
+    "to": "/brands/civet/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/clash-vs-v2ray-clients/",
+    "status": "redirect-301",
+    "to": "/compare/v2ray-clash/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/compare-airport-pricing/",
+    "status": "redirect-301",
+    "to": "/pricing/value/",
+    "reason": "与“V2Ray机场性价比”意图重复"
+  },
+  {
+    "url": "/articles/dalaoyun-client-plans/",
+    "status": "redirect-301",
+    "to": "/brands/dalaoyun/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/firefly-client-overview/",
+    "status": "redirect-301",
+    "to": "/brands/firefly/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/flashleap-third-party-subscription/",
+    "status": "redirect-301",
+    "to": "/brands/flashleap/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/flycat-subscription-pricing/",
+    "status": "redirect-301",
+    "to": "/brands/flycat/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/flyv-devices/",
+    "status": "redirect-301",
+    "to": "/brands/flyv/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/globalcloud-plans-compatibility/",
+    "status": "redirect-301",
+    "to": "/brands/globalcloud/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/invisible-third-party-import/",
+    "status": "redirect-301",
+    "to": "/brands/invisible/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/kuajie-device-compatibility/",
+    "status": "redirect-301",
+    "to": "/brands/kuajie/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/laddercloud-client-subscription/",
+    "status": "redirect-301",
+    "to": "/brands/laddercloud/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/latency-bandwidth-stability/",
+    "status": "redirect-301",
+    "to": "/speedtest/",
+    "reason": "两篇测速文章意图重叠，合并为测速方法页"
+  },
+  {
+    "url": "/articles/latency-not-download-speed/",
+    "status": "redirect-301",
+    "to": "/speedtest/",
+    "reason": "两篇测速文章意图重叠，合并为测速方法页"
+  },
+  {
+    "url": "/articles/lightspeed-client-compatibility/",
+    "status": "redirect-301",
+    "to": "/brands/lightspeed/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/lingdongyun-third-party-subscription/",
+    "status": "redirect-301",
+    "to": "/brands/lingdongyun/",
+    "reason": "品牌专题文章与品牌页争夺同一品牌词，合并到品牌页"
+  },
+  {
+    "url": "/articles/monthly-cost-calculation/",
+    "status": "published",
+    "title": "如何计算机场套餐的实际月均成本：年付折月、按量包与优惠码 | V2RAY机场推荐",
+    "h1": "如何计算机场套餐的实际月均成本",
+    "keywords": []
+  },
+  {
+    "url": "/articles/protocol-client-subscription/",
+    "status": "published",
+    "title": "V2Ray第三方客户端兼容性完整指南：协议、传输、客户端、订阅格式与套餐权限 | V2RAY机场推荐",
+    "h1": "V2Ray第三方客户端兼容性完整指南",
+    "keywords": []
+  },
+  {
+    "url": "/articles/shadowrocket-v2ray-protocols/",
+    "status": "redirect-301",
+    "to": "/clients/shadowrocket/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/sogo-official-client/",
+    "status": "redirect-301",
+    "to": "/brands/sogo/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/stardream-protocol-client/",
+    "status": "redirect-301",
+    "to": "/brands/stardream/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/subscription-link-privacy-risks/",
+    "status": "redirect-301",
+    "to": "/security/subscription/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/twilight-client-compatibility/",
+    "status": "redirect-301",
+    "to": "/brands/twilight/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/u1s1-pricing-devices/",
+    "status": "redirect-301",
+    "to": "/brands/u1s1/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/understand-vmess-vless/",
+    "status": "redirect-301",
+    "to": "/compare/vmess-vless/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/v2ray-airport-hidden-limits/",
+    "status": "published",
+    "title": "V2Ray机场流量倍率介绍：倍率怎么计算、在哪里看、如何控制消耗 | V2RAY机场推荐",
+    "h1": "V2Ray机场流量倍率介绍",
+    "keywords": []
+  },
+  {
+    "url": "/articles/v2ray-airport-vs-regular/",
+    "status": "published",
+    "title": "V2Ray机场与普通机场服务有什么区别 | V2RAY机场推荐",
+    "h1": "V2Ray机场与普通机场服务有什么区别",
+    "keywords": []
+  },
+  {
+    "url": "/articles/v2ray-jichang-2027-checklist/",
+    "status": "redirect-301",
+    "to": "/guides/choose-airport/",
+    "reason": "与“V2Ray机场怎么选”意图重复"
+  },
+  {
+    "url": "/articles/v2ray-vs-xray-needs/",
+    "status": "redirect-301",
+    "to": "/compare/v2ray-xray/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/v2rayn-supported-protocols/",
+    "status": "redirect-301",
+    "to": "/clients/v2rayn/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/v2rayng-android-compatibility/",
+    "status": "redirect-301",
+    "to": "/clients/v2rayng/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/v2yun-subscription-format/",
+    "status": "redirect-301",
+    "to": "/brands/v2yun/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/verify-v2ray-client-support/",
+    "status": "published",
+    "title": "如何判断机场是否真正支持V2Ray客户端 | V2RAY机场推荐",
+    "h1": "如何判断机场是否真正支持V2Ray客户端",
+    "keywords": []
+  },
+  {
+    "url": "/articles/wavenet-traffic-clients/",
+    "status": "redirect-301",
+    "to": "/brands/wavenet/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/articles/what-is-v2ray-beginner/",
+    "status": "redirect-301",
+    "to": "/v2ray/",
+    "reason": "与 V2Ray 基础百科意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/why-official-client-only/",
+    "status": "published",
+    "title": "机场第三方订阅权限与套餐限制：为什么部分机场仅提供官方客户端 | V2RAY机场推荐",
+    "h1": "机场第三方订阅权限与套餐限制",
+    "keywords": []
+  },
+  {
+    "url": "/articles/windows-client-checklist/",
+    "status": "redirect-301",
+    "to": "/download/windows/",
+    "reason": "意图重复，内容已合并"
+  },
+  {
+    "url": "/articles/worryfree-client-rules/",
+    "status": "redirect-301",
+    "to": "/brands/worryfree/",
+    "reason": "品牌词归品牌页"
+  },
+  {
+    "url": "/brands/",
+    "status": "redirect-301",
+    "to": "/airports/",
+    "reason": "机场资料库主关键词“V2Ray机场”指定 /airports/"
+  },
+  {
+    "url": "/brands/breezenet/",
+    "status": "published",
+    "title": "微风网络机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "微风网络机场资料",
+    "keywords": [
+      "微风网络机场",
+      "微风网络优惠码",
+      "微风网络套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/civet/",
+    "status": "published",
+    "title": "灵猫网络机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "灵猫网络机场资料",
+    "keywords": [
+      "灵猫网络机场",
+      "灵猫网络优惠码",
+      "灵猫网络套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/dalaoyun/",
+    "status": "published",
+    "title": "大佬云机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "大佬云机场资料",
+    "keywords": [
+      "大佬云机场",
+      "大佬云优惠码",
+      "大佬云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/firefly/",
+    "status": "published",
+    "title": "Firefly机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "Firefly机场资料",
+    "keywords": [
+      "Firefly机场",
+      "Firefly优惠码",
+      "Firefly套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/flashleap/",
+    "status": "published",
+    "title": "闪跃机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "闪跃 FlashLeap机场资料",
+    "keywords": [
+      "闪跃机场",
+      "闪跃优惠码",
+      "闪跃套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/flycat/",
+    "status": "published",
+    "title": "飞猫云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "h1": "飞猫云机场资料",
+    "keywords": [
+      "飞猫云机场",
+      "飞猫云优惠码",
+      "飞猫云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/flyv/",
+    "status": "published",
+    "title": "FLYV机场怎么样：Shadowsocks协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "h1": "FLYV（飞V）机场资料",
+    "keywords": [
+      "FLYV机场",
+      "FLYV优惠码",
+      "FLYV套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/globalcloud/",
+    "status": "published",
+    "title": "全球云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "全球云机场资料",
+    "keywords": [
+      "全球云机场",
+      "全球云优惠码",
+      "全球云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/invisible/",
+    "status": "published",
+    "title": "隐形人机场怎么样：VLESS协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "h1": "隐形人机场资料",
+    "keywords": [
+      "隐形人机场",
+      "隐形人优惠码",
+      "隐形人套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/kuajie/",
+    "status": "published",
+    "title": "跨界云机场怎么样：VLESS/Trojan等协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "跨界云机场资料",
+    "keywords": [
+      "跨界云机场",
+      "跨界云优惠码",
+      "跨界云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/laddercloud/",
+    "status": "published",
+    "title": "梯子云机场怎么样：VLESS协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "h1": "梯子云机场资料",
+    "keywords": [
+      "梯子云机场",
+      "梯子云优惠码",
+      "梯子云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/lightspeed/",
+    "status": "published",
+    "title": "光速云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "光速云 LightSpeed机场资料",
+    "keywords": [
+      "光速云机场",
+      "光速云优惠码",
+      "光速云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/lingdongyun/",
+    "status": "published",
+    "title": "灵动云机场怎么样：Shadowsocks协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "h1": "灵动云机场资料",
+    "keywords": [
+      "灵动云机场",
+      "灵动云优惠码",
+      "灵动云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/sogo/",
+    "status": "published",
+    "title": "Sogo云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "Sogo云机场资料",
+    "keywords": [
+      "Sogo云机场",
+      "Sogo云优惠码",
+      "Sogo云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/stardream/",
+    "status": "published",
+    "title": "星岛梦机场怎么样：Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "星岛梦 StarDream机场资料",
+    "keywords": [
+      "星岛梦机场",
+      "星岛梦优惠码",
+      "星岛梦套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/twilight/",
+    "status": "published",
+    "title": "暮光加速机场怎么样：VLESS协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "h1": "暮光加速机场资料",
+    "keywords": [
+      "暮光加速机场",
+      "暮光加速优惠码",
+      "暮光加速套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/u1s1/",
+    "status": "published",
+    "title": "U1S1机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "U1S1（有一说一）机场资料",
+    "keywords": [
+      "U1S1机场",
+      "U1S1优惠码",
+      "U1S1套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/v2yun/",
+    "status": "published",
+    "title": "唯兔云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "唯兔云（V2云）机场资料",
+    "keywords": [
+      "唯兔云机场",
+      "唯兔云优惠码",
+      "唯兔云套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/wavenet/",
+    "status": "published",
+    "title": "浪网机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "浪网机场资料",
+    "keywords": [
+      "浪网机场",
+      "浪网优惠码",
+      "浪网套餐价格"
+    ]
+  },
+  {
+    "url": "/brands/worryfree/",
+    "status": "published",
+    "title": "无忧连接机场怎么样：VLESS/Trojan等协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "h1": "无忧连接机场资料",
+    "keywords": [
+      "无忧连接机场",
+      "无忧连接优惠码",
+      "无忧连接套餐价格"
+    ]
+  },
+  {
+    "url": "/clients/",
+    "status": "published",
+    "title": "V2Ray客户端：v2rayN、v2rayNG、Shadowrocket等客户端选择与对比 | V2RAY机场推荐",
+    "h1": "V2Ray客户端中心",
+    "keywords": [
+      "V2Ray客户端"
+    ]
+  },
+  {
+    "url": "/clients/android/",
+    "status": "redirect-301",
+    "to": "/download/android/",
+    "reason": "“V2Ray Android”下载意图"
+  },
+  {
+    "url": "/clients/clash/",
+    "status": "redirect-301",
+    "to": "/compatibility/clash/",
+    "reason": "“V2Ray Clash兼容”意图"
+  },
+  {
+    "url": "/clients/ios/",
+    "status": "redirect-301",
+    "to": "/download/ios/",
+    "reason": "“V2Ray iOS”下载意图"
+  },
+  {
+    "url": "/clients/linux/",
+    "status": "redirect-301",
+    "to": "/download/linux/",
+    "reason": "“V2Ray Linux”下载意图"
+  },
+  {
+    "url": "/clients/macos/",
+    "status": "redirect-301",
+    "to": "/download/macos/",
+    "reason": "“V2Ray macOS”下载意图"
+  },
+  {
+    "url": "/clients/selection/",
+    "status": "redirect-301",
+    "to": "/clients/",
+    "reason": "客户端选择内容并入客户端中心，避免与客户端匹配器重叠"
+  },
+  {
+    "url": "/clients/shadowrocket/",
+    "status": "published",
+    "title": "V2Ray小火箭是什么：Shadowrocket 开发者、价格与协议说明 | V2RAY机场推荐",
+    "h1": "V2Ray小火箭：Shadowrocket 的商店信息与功能边界",
+    "keywords": [
+      "V2Ray小火箭"
+    ]
+  },
+  {
+    "url": "/clients/v2rayn/",
+    "status": "published",
+    "title": "V2RayN 是什么：开发者、支持平台、内核与协议说明 | V2RAY机场推荐",
+    "h1": "V2RayN 客户端是什么：平台、内核与协议全览",
+    "keywords": [
+      "v2rayN"
+    ]
+  },
+  {
+    "url": "/clients/v2rayn/download/",
+    "status": "published",
+    "title": "V2RayN下载：官方 GitHub 渠道与安装包选择指南 | V2RAY机场推荐",
+    "h1": "V2RayN下载：从官方 Releases 选对安装包",
+    "keywords": [
+      "v2rayN下载"
+    ]
+  },
+  {
+    "url": "/clients/v2rayn/guide/",
+    "status": "published",
+    "title": "V2RayN使用教程：添加订阅、选择节点与系统代理设置 | V2RAY机场推荐",
+    "h1": "V2RayN使用教程：从导入订阅到开启代理",
+    "keywords": [
+      "v2rayN使用教程"
+    ]
+  },
+  {
+    "url": "/clients/v2rayng/",
+    "status": "published",
+    "title": "V2RayNG 是什么：Android 客户端的内核、协议与工作模式 | V2RAY机场推荐",
+    "h1": "V2RayNG 客户端是什么：Android 端内核与模式说明",
+    "keywords": [
+      "v2rayNG"
+    ]
+  },
+  {
+    "url": "/clients/v2rayng/download/",
+    "status": "published",
+    "title": "V2RayNG下载：官方 APK 渠道与 CPU 架构选择方法 | V2RAY机场推荐",
+    "h1": "V2RayNG下载：选对 APK 架构并完成校验",
+    "keywords": [
+      "v2rayNG下载"
+    ]
+  },
+  {
+    "url": "/clients/v2rayng/guide/",
+    "status": "published",
+    "title": "V2RayNG使用教程：安卓导入订阅、测速选点与连接设置 | V2RAY机场推荐",
+    "h1": "V2RayNG使用教程：安卓端从订阅到连接",
+    "keywords": [
+      "v2rayNG使用教程"
+    ]
+  },
+  {
+    "url": "/clients/windows/",
+    "status": "redirect-301",
+    "to": "/download/windows/",
+    "reason": "“V2Ray Windows”下载意图"
+  },
+  {
+    "url": "/compare/",
+    "status": "published",
+    "title": "V2Ray机场对比工具：2至4家品牌价格、套餐与订阅权限比较 | V2RAY机场推荐",
+    "h1": "V2Ray机场多品牌对比工具",
+    "keywords": [
+      "V2Ray机场对比"
+    ]
+  },
+  {
+    "url": "/compare/v2ray-clash/",
+    "status": "published",
+    "title": "V2Ray和Clash区别：代理核心、规则引擎与配置格式对比 | V2RAY机场推荐",
+    "h1": "V2Ray和Clash区别：两套代理技术体系对比",
+    "keywords": [
+      "V2Ray和Clash区别"
+    ]
+  },
+  {
+    "url": "/compare/v2ray-xray/",
+    "status": "published",
+    "title": "V2Ray和Xray区别：项目来源、协议功能与配置兼容对比 | V2RAY机场推荐",
+    "h1": "V2Ray和Xray区别：两个代理核心的来源与能力",
+    "keywords": [
+      "V2Ray和Xray区别"
+    ]
+  },
+  {
+    "url": "/compare/vmess-vless/",
+    "status": "published",
+    "title": "VMess和VLESS区别：加密方式、认证机制与核心支持怎么选 | V2RAY机场推荐",
+    "h1": "VMess和VLESS区别：从设计取向到选择方法",
+    "keywords": [
+      "VMess和VLESS区别"
+    ]
+  },
+  {
+    "url": "/compatibility/",
+    "status": "published",
+    "title": "V2Ray兼容性查询：机场套餐、系统、协议与客户端逐级核对 | V2RAY机场推荐",
+    "h1": "V2Ray兼容性查询中心",
+    "keywords": [
+      "V2Ray兼容性"
+    ]
+  },
+  {
+    "url": "/compatibility/clash/",
+    "status": "published",
+    "title": "V2Ray Clash兼容：V2Ray节点在Clash客户端中能否表达 | V2RAY机场推荐",
+    "h1": "V2Ray Clash兼容：V2Ray 节点放进 Clash 客户端",
+    "keywords": [
+      "V2Ray Clash兼容"
+    ]
+  },
+  {
+    "url": "/compatibility/matrix/",
+    "status": "published",
+    "title": "V2Ray兼容矩阵：协议、传输、安全层与客户端支持对照 | V2RAY机场推荐",
+    "h1": "V2Ray兼容矩阵",
+    "keywords": [
+      "V2Ray兼容矩阵"
+    ]
+  },
+  {
+    "url": "/compatibility/mihomo/",
+    "status": "published",
+    "title": "V2Ray Mihomo兼容：VMess与VLESS字段在mihomo中的映射 | V2RAY机场推荐",
+    "h1": "V2Ray Mihomo兼容：字段映射与版本差异",
+    "keywords": [
+      "V2Ray Mihomo兼容"
+    ]
+  },
+  {
+    "url": "/compatibility/sing-box/",
+    "status": "published",
+    "title": "V2Ray sing-box兼容：协议、传输与REALITY字段对照 | V2RAY机场推荐",
+    "h1": "V2Ray sing-box兼容：V2Ray 节点在 sing-box 中的写法与限制",
+    "keywords": [
+      "V2Ray sing-box兼容"
+    ]
+  },
+  {
+    "url": "/compatibility/vless/",
+    "status": "redirect-301",
+    "to": "/compatibility/matrix/",
+    "reason": "品牌协议列表并入兼容矩阵（按协议筛选）"
+  },
+  {
+    "url": "/compatibility/vmess/",
+    "status": "redirect-301",
+    "to": "/compatibility/matrix/",
+    "reason": "品牌协议列表并入兼容矩阵（按协议筛选）"
+  },
+  {
+    "url": "/contact/",
+    "status": "published",
+    "title": "联系与纠错：提交价格、政策或链接错误 | V2RAY机场推荐",
+    "h1": "联系与纠错",
+    "keywords": []
+  },
+  {
+    "url": "/core/v2fly/",
+    "status": "published",
+    "title": "V2Fly是什么：V2Ray 社区组织、官方文档与维护方式 | V2RAY机场推荐",
+    "h1": "V2Fly：V2Ray 的社区组织与维护体系",
+    "keywords": [
+      "V2Fly"
+    ]
+  },
+  {
+    "url": "/core/v2ray/",
+    "status": "published",
+    "title": "V2Ray Core是什么：v2ray-core 版本、平台、配置与运行 | V2RAY机场推荐",
+    "h1": "V2Ray Core：v2ray-core 核心软件详解",
+    "keywords": [
+      "V2Ray Core"
+    ]
+  },
+  {
+    "url": "/core/xray/",
+    "status": "published",
+    "title": "Xray Core是什么：Project X 核心的功能、安装与运行 | V2RAY机场推荐",
+    "h1": "Xray Core：Project X 的代理核心",
+    "keywords": [
+      "Xray Core"
+    ]
+  },
+  {
+    "url": "/coupons/",
+    "status": "redirect-301",
+    "to": "/deals/",
+    "reason": "“V2Ray机场优惠码”指定 /deals/"
+  },
+  {
+    "url": "/deals/",
+    "status": "published",
+    "title": "V2Ray机场优惠码中心：20家优惠码、折扣与适用范围 | V2RAY机场推荐",
+    "h1": "V2Ray机场优惠码中心",
+    "keywords": [
+      "V2Ray机场优惠码"
+    ]
+  },
+  {
+    "url": "/disclosure/",
+    "status": "published",
+    "title": "推广关系声明：商业链接、佣金与编辑独立性说明 | V2RAY机场推荐",
+    "h1": "推广关系声明",
+    "keywords": []
+  },
+  {
+    "url": "/download/",
+    "status": "published",
+    "title": "V2Ray下载：Windows、Android、iOS、macOS、Linux客户端官方下载 | V2RAY机场推荐",
+    "h1": "V2Ray客户端下载中心",
+    "keywords": [
+      "V2Ray下载"
+    ]
+  },
+  {
+    "url": "/download/android/",
+    "status": "published",
+    "title": "V2Ray Android 下载：v2rayNG 与 v2flyNG APK | V2RAY机场推荐",
+    "h1": "V2Ray Android 客户端下载与 APK 选择",
+    "keywords": [
+      "V2Ray Android"
+    ]
+  },
+  {
+    "url": "/download/ios/",
+    "status": "published",
+    "title": "V2Ray iOS 客户端：Shadowrocket 与 Stash 下载说明 | V2RAY机场推荐",
+    "h1": "V2Ray iOS 客户端下载与 iPhone 兼容代理客户端选择",
+    "keywords": [
+      "V2Ray iOS"
+    ]
+  },
+  {
+    "url": "/download/linux/",
+    "status": "published",
+    "title": "V2Ray Linux 下载：v2rayN、v2rayA 与内核安装 | V2RAY机场推荐",
+    "h1": "V2Ray Linux 客户端与内核下载安装说明",
+    "keywords": [
+      "V2Ray Linux"
+    ]
+  },
+  {
+    "url": "/download/macos/",
+    "status": "published",
+    "title": "V2Ray macOS 下载：v2rayN 与 Clash Verge Rev | V2RAY机场推荐",
+    "h1": "V2Ray macOS 客户端下载与安装说明",
+    "keywords": [
+      "V2Ray macOS"
+    ]
+  },
+  {
+    "url": "/download/router/",
+    "status": "published",
+    "title": "V2Ray路由器插件下载：OpenClash 与 v2rayA 的官方安装要求 | V2RAY机场推荐",
+    "h1": "V2Ray路由器方案：OpenClash 与 v2rayA 下载说明",
+    "keywords": [
+      "V2Ray路由器"
+    ]
+  },
+  {
+    "url": "/download/windows/",
+    "status": "published",
+    "title": "V2Ray Windows下载：v2rayN 与 Clash Verge Rev | V2RAY机场推荐",
+    "h1": "V2Ray Windows 客户端下载与安装核对",
+    "keywords": [
+      "V2Ray Windows"
+    ]
+  },
+  {
+    "url": "/faq/",
+    "status": "published",
+    "title": "V2Ray常见问题：60条协议、客户端、订阅与机场FAQ | V2RAY机场推荐",
+    "h1": "V2Ray常见问题",
+    "keywords": []
+  },
+  {
+    "url": "/github/",
+    "status": "published",
+    "title": "V2Ray GitHub项目地图：核心、客户端与规则库官方仓库 | V2RAY机场推荐",
+    "h1": "V2Ray GitHub：开源项目地图与官方仓库识别",
+    "keywords": [
+      "V2Ray GitHub"
+    ]
+  },
+  {
+    "url": "/guides/",
+    "status": "published",
+    "title": "V2Ray教程：机场选择、购买、订阅导入与TUN模式 | V2RAY机场推荐",
+    "h1": "V2Ray教程与使用指南",
+    "keywords": [
+      "V2Ray教程"
+    ]
+  },
+  {
+    "url": "/guides/2027/",
+    "status": "redirect-301",
+    "to": "/guides/choose-airport/",
+    "reason": "年度选购指南与“V2Ray机场怎么选”意图重叠，合并"
+  },
+  {
+    "url": "/guides/beginner/",
+    "status": "published",
+    "title": "V2Ray机场新手指南：订阅、协议、客户端与第一次购买的基本概念 | V2RAY机场推荐",
+    "h1": "V2Ray机场新手指南",
+    "keywords": [
+      "V2Ray机场新手指南"
+    ]
+  },
+  {
+    "url": "/guides/budget/",
+    "status": "published",
+    "title": "V2Ray机场预算指南：便宜年包、学生套餐与大流量档怎么选 | V2RAY机场推荐",
+    "h1": "V2Ray机场预算指南",
+    "keywords": [
+      "V2Ray机场预算"
+    ]
+  },
+  {
+    "url": "/guides/choose-airport/",
+    "status": "published",
+    "title": "V2Ray机场怎么选：2026 年选购与评价标准的七步框架 | V2RAY机场推荐",
+    "h1": "V2Ray机场怎么选：七步选购与评价标准",
+    "keywords": [
+      "V2Ray机场怎么选"
+    ]
+  },
+  {
+    "url": "/guides/import/",
+    "status": "published",
+    "title": "V2Ray机场怎么导入：订阅与节点导入各客户端的通用步骤 | V2RAY机场推荐",
+    "h1": "V2Ray机场怎么导入：从确认权限到更新订阅",
+    "keywords": [
+      "V2Ray机场怎么导入"
+    ]
+  },
+  {
+    "url": "/guides/network/",
+    "status": "published",
+    "title": "V2Ray机场网络质量判断：线路、延迟、测速报告与连接排查 | V2RAY机场推荐",
+    "h1": "V2Ray机场网络质量判断",
+    "keywords": [
+      "V2Ray机场网络质量"
+    ]
+  },
+  {
+    "url": "/guides/purchase/",
+    "status": "published",
+    "title": "V2Ray机场购买流程：注册、选套餐、优惠码与付款安全 | V2RAY机场推荐",
+    "h1": "V2Ray机场购买指南：从注册到导入订阅",
+    "keywords": [
+      "V2Ray机场购买"
+    ]
+  },
+  {
+    "url": "/guides/security/",
+    "status": "redirect-301",
+    "to": "/security/",
+    "reason": "“网络隐私与安全”专题指定 /security/"
+  },
+  {
+    "url": "/guides/tun/",
+    "status": "published",
+    "title": "V2Ray TUN模式详解：虚拟网卡原理、客户端支持与权限 | V2RAY机场推荐",
+    "h1": "V2Ray TUN模式：虚拟网卡原理、客户端与常见坑",
+    "keywords": [
+      "V2Ray TUN模式"
+    ]
+  },
+  {
+    "url": "/methodology/",
+    "status": "published",
+    "title": "核查方法：编辑顺序、三级兼容性核查与价格口径 | V2RAY机场推荐",
+    "h1": "推荐标准与核查方法",
+    "keywords": []
+  },
+  {
+    "url": "/nodes/",
+    "status": "published",
+    "title": "V2Ray节点是什么：节点命名、配置字段与倍率读法详解 | V2RAY机场推荐",
+    "h1": "V2Ray节点详解：从节点名称到每一个配置字段",
+    "keywords": [
+      "V2Ray节点"
+    ]
+  },
+  {
+    "url": "/pricing/",
+    "status": "published",
+    "title": "V2Ray机场价格对比：20家套餐月付、年付与流量 | V2RAY机场推荐",
+    "h1": "V2Ray机场套餐价格中心",
+    "keywords": [
+      "V2Ray机场价格"
+    ]
+  },
+  {
+    "url": "/pricing/annual/",
+    "status": "published",
+    "title": "V2Ray机场年付价格：年付套餐、折月成本与一次付清说明 | V2RAY机场推荐",
+    "h1": "V2Ray机场年付套餐比较",
+    "keywords": [
+      "V2Ray年付机场"
+    ]
+  },
+  {
+    "url": "/pricing/monthly/",
+    "status": "published",
+    "title": "V2Ray机场月付价格：20家月付套餐与流量排序比较 | V2RAY机场推荐",
+    "h1": "V2Ray机场月付套餐比较",
+    "keywords": [
+      "V2Ray月付机场"
+    ]
+  },
+  {
+    "url": "/pricing/pay-as-you-go/",
+    "status": "published",
+    "title": "按量付费V2Ray机场：一次性流量包价格与每GB成本 | V2RAY机场推荐",
+    "h1": "按量付费V2Ray机场",
+    "keywords": [
+      "V2Ray按量付费机场"
+    ]
+  },
+  {
+    "url": "/pricing/value/",
+    "status": "published",
+    "title": "V2Ray机场性价比：每GB成本与年付节省比例对比 | V2RAY机场推荐",
+    "h1": "V2Ray机场性价比对比",
+    "keywords": [
+      "V2Ray机场性价比"
+    ]
+  },
+  {
+    "url": "/pricing/yearly/",
+    "status": "redirect-301",
+    "to": "/pricing/annual/",
+    "reason": "“V2Ray年付机场”指定 /pricing/annual/"
+  },
+  {
+    "url": "/privacy/",
+    "status": "published",
+    "title": "隐私政策：本地存储、Cookie与外部链接说明 | V2RAY机场推荐",
+    "h1": "隐私政策",
+    "keywords": []
+  },
+  {
+    "url": "/protocols/",
+    "status": "published",
+    "title": "V2Ray协议：VMess、VLESS、Trojan、REALITY与传输层百科 | V2RAY机场推荐",
+    "h1": "V2Ray协议百科",
+    "keywords": [
+      "V2Ray协议"
+    ]
+  },
+  {
+    "url": "/protocols/dns/",
+    "status": "published",
+    "title": "V2Ray DNS解析机制：内置DNS、FakeDNS与DNS泄漏原理 | V2RAY机场推荐",
+    "h1": "V2Ray DNS：内置DNS模块、FakeDNS与DNS泄漏",
+    "keywords": [
+      "V2Ray DNS"
+    ]
+  },
+  {
+    "url": "/protocols/geoip/",
+    "status": "published",
+    "title": "GeoIP分流原理：geoip.dat数据来源、规则写法与局限 | V2RAY机场推荐",
+    "h1": "GeoIP分流：按IP归属地决定直连或代理",
+    "keywords": [
+      "GeoIP分流"
+    ]
+  },
+  {
+    "url": "/protocols/geosite/",
+    "status": "published",
+    "title": "GeoSite分流原理：geosite.dat域名列表、分类与属性写法 | V2RAY机场推荐",
+    "h1": "GeoSite分流：按域名类别决定直连或代理",
+    "keywords": [
+      "GeoSite分流"
+    ]
+  },
+  {
+    "url": "/protocols/grpc/",
+    "status": "published",
+    "title": "gRPC传输详解：基于HTTP/2的V2Ray与Xray传输方式 | V2RAY机场推荐",
+    "h1": "gRPC传输：HTTP/2 上的代理通道",
+    "keywords": [
+      "gRPC传输"
+    ]
+  },
+  {
+    "url": "/protocols/reality/",
+    "status": "published",
+    "title": "REALITY技术详解：Xray传输安全层的原理与配置要点 | V2RAY机场推荐",
+    "h1": "REALITY技术：原理、参数与使用限制",
+    "keywords": [
+      "REALITY技术"
+    ]
+  },
+  {
+    "url": "/protocols/shadowsocks/",
+    "status": "published",
+    "title": "Shadowsocks协议详解：AEAD加密、SS2022与V2Ray实现 | V2RAY机场推荐",
+    "h1": "Shadowsocks协议：AEAD原理、2022版本与核心支持",
+    "keywords": [
+      "Shadowsocks协议"
+    ]
+  },
+  {
+    "url": "/protocols/system-proxy/",
+    "status": "published",
+    "title": "系统代理是什么：工作机制、PAC与规则代理、TUN的区别 | V2RAY机场推荐",
+    "h1": "系统代理：工作机制及与规则代理、TUN的区别",
+    "keywords": [
+      "系统代理"
+    ]
+  },
+  {
+    "url": "/protocols/tcp-udp/",
+    "status": "published",
+    "title": "TCP与UDP的区别：传输层基础与V2Ray中的UDP转发 | V2RAY机场推荐",
+    "h1": "TCP与UDP：代理流量的传输层基础",
+    "keywords": [
+      "TCP与UDP"
+    ]
+  },
+  {
+    "url": "/protocols/tls/",
+    "status": "published",
+    "title": "TLS安全机制详解：TLS 1.3握手、证书校验与代理配置 | V2RAY机场推荐",
+    "h1": "TLS安全机制：握手、证书与代理中的配置",
+    "keywords": [
+      "TLS安全机制"
+    ]
+  },
+  {
+    "url": "/protocols/trojan/",
+    "status": "published",
+    "title": "Trojan协议原理：TLS伪装设计、回落机制与配置要点 | V2RAY机场推荐",
+    "h1": "Trojan协议：原理、回落机制与使用要点",
+    "keywords": [
+      "Trojan协议"
+    ]
+  },
+  {
+    "url": "/protocols/v2ray-vs-xray/",
+    "status": "redirect-301",
+    "to": "/compare/v2ray-xray/",
+    "reason": "对比类意图统一到 /compare/"
+  },
+  {
+    "url": "/protocols/v2ray/",
+    "status": "redirect-301",
+    "to": "/v2ray/",
+    "reason": "“V2Ray”基础百科指定 /v2ray/"
+  },
+  {
+    "url": "/protocols/vless/",
+    "status": "published",
+    "title": "VLESS协议详解：原理、安全层要求与V2Fly/Xray现状 | V2RAY机场推荐",
+    "h1": "VLESS协议：原理、使用条件与两大核心中的状态",
+    "keywords": [
+      "VLESS协议"
+    ]
+  },
+  {
+    "url": "/protocols/vmess-vs-vless/",
+    "status": "redirect-301",
+    "to": "/compare/vmess-vless/",
+    "reason": "对比类意图统一到 /compare/"
+  },
+  {
+    "url": "/protocols/vmess/",
+    "status": "published",
+    "title": "VMess协议详解：AEAD认证、alterId变化与配置要点 | V2RAY机场推荐",
+    "h1": "VMess协议：原理、AEAD版本变化与使用要点",
+    "keywords": [
+      "VMess协议"
+    ]
+  },
+  {
+    "url": "/protocols/websocket/",
+    "status": "published",
+    "title": "WebSocket传输详解：RFC 6455握手与V2Ray ws配置要点 | V2RAY机场推荐",
+    "h1": "WebSocket传输：原理、配置与限制",
+    "keywords": [
+      "WebSocket传输"
+    ]
+  },
+  {
+    "url": "/protocols/xhttp/",
+    "status": "published",
+    "title": "XHTTP传输详解：从SplitHTTP演进的Xray传输方式 | V2RAY机场推荐",
+    "h1": "XHTTP传输：Xray 的 HTTP 分离式传输",
+    "keywords": [
+      "XHTTP传输"
+    ]
+  },
+  {
+    "url": "/protocols/xtls-vision/",
+    "status": "published",
+    "title": "XTLS Vision详解：xtls-rprx-vision流控的原理与使用条件 | V2RAY机场推荐",
+    "h1": "XTLS Vision：xtls-rprx-vision 流控原理与使用条件",
+    "keywords": [
+      "XTLS Vision"
+    ]
+  },
+  {
+    "url": "/ranking/",
+    "status": "published",
+    "title": "V2Ray机场排行榜：20家编辑推荐顺序与选购理由 | V2RAY机场推荐",
+    "h1": "V2Ray机场编辑推荐榜",
+    "keywords": [
+      "V2Ray机场排行"
+    ]
+  },
+  {
+    "url": "/reviews/",
+    "status": "planned-unpublished",
+    "keywords": [
+      "V2Ray机场测评"
+    ],
+    "reason": "没有本站实际测试记录，不发布测评页"
+  },
+  {
+    "url": "/security/",
+    "status": "published",
+    "title": "网络隐私与安全：V2Ray 代理使用中的风险边界与防护清单 | V2RAY机场推荐",
+    "h1": "网络隐私与安全：使用 V2Ray 代理前要知道的风险边界",
+    "keywords": [
+      "网络隐私与安全"
+    ]
+  },
+  {
+    "url": "/security/nodes/",
+    "status": "published",
+    "title": "V2Ray节点安全性：节点运营方能看到什么、TLS 保护到哪里 | V2RAY机场推荐",
+    "h1": "V2Ray节点安全性：运营方可见与不可见的信息",
+    "keywords": [
+      "V2Ray节点安全性"
+    ]
+  },
+  {
+    "url": "/security/subscription/",
+    "status": "published",
+    "title": "V2Ray订阅安全：订阅链接泄露途径、转换器风险与重置方法 | V2RAY机场推荐",
+    "h1": "V2Ray订阅安全：把订阅链接当作密码保管",
+    "keywords": [
+      "V2Ray订阅安全"
+    ]
+  },
+  {
+    "url": "/speedtest/",
+    "status": "published",
+    "title": "V2Ray机场测速：6家机场全时段节点延迟与测速方法 | V2RAY机场推荐",
+    "h1": "V2Ray机场测速：如何正确测延迟、速度与稳定性",
+    "keywords": [
+      "V2Ray机场测速"
+    ]
+  },
+  {
+    "url": "/subscription/",
+    "status": "published",
+    "title": "V2Ray订阅是什么：订阅链接、更新机制与套餐权限详解 | V2RAY机场推荐",
+    "h1": "V2Ray订阅：订阅链接与配置分发机制",
+    "keywords": [
+      "V2Ray订阅"
+    ]
+  },
+  {
+    "url": "/subscription/formats/",
+    "status": "published",
+    "title": "V2Ray订阅链接格式详解：分享链接、YAML 与 JSON 逐字段说明 | V2RAY机场推荐",
+    "h1": "V2Ray订阅链接格式：分享链接与配置文件逐字段说明",
+    "keywords": [
+      "V2Ray订阅链接格式"
+    ]
+  },
+  {
+    "url": "/subscriptions/",
+    "status": "redirect-301",
+    "to": "/subscription/",
+    "reason": "“V2Ray订阅”指定 /subscription/"
+  },
+  {
+    "url": "/tools/",
+    "status": "published",
+    "title": "V2Ray工具：客户端匹配、协议识别、订阅格式检测与流量计算 | V2RAY机场推荐",
+    "h1": "V2Ray实用工具",
+    "keywords": []
+  },
+  {
+    "url": "/tools/budget/",
+    "status": "redirect-301",
+    "to": "/tools/pricing-calculator/",
+    "reason": "“V2Ray套餐计算”指定 URL"
+  },
+  {
+    "url": "/tools/client-match/",
+    "status": "redirect-301",
+    "to": "/tools/client-matcher/",
+    "reason": "“V2Ray客户端兼容性查询”指定 URL"
+  },
+  {
+    "url": "/tools/client-matcher/",
+    "status": "published",
+    "title": "V2Ray客户端匹配：按系统、协议与订阅格式筛选客户端 | V2RAY机场推荐",
+    "h1": "V2Ray客户端匹配工具",
+    "keywords": [
+      "V2Ray客户端匹配"
+    ]
+  },
+  {
+    "url": "/tools/client-versions/",
+    "status": "published",
+    "title": "V2Ray客户端版本查询：v2rayN、v2rayNG与核心最新版本 | V2RAY机场推荐",
+    "h1": "V2Ray客户端版本查询",
+    "keywords": []
+  },
+  {
+    "url": "/tools/format-checker/",
+    "status": "published",
+    "title": "V2Ray订阅格式检测：识别Base64、Clash YAML与sing-box JSON | V2RAY机场推荐",
+    "h1": "V2Ray订阅格式检测",
+    "keywords": []
+  },
+  {
+    "url": "/tools/permission-lookup/",
+    "status": "published",
+    "title": "机场第三方订阅权限查询：按品牌查看订阅导入规则 | V2RAY机场推荐",
+    "h1": "第三方订阅权限查询",
+    "keywords": []
+  },
+  {
+    "url": "/tools/pricing-calculator/",
+    "status": "published",
+    "title": "V2Ray套餐计算器：按预算与流量对比机场套餐总成本 | V2RAY机场推荐",
+    "h1": "V2Ray套餐计算与对比",
+    "keywords": [
+      "V2Ray套餐计算"
+    ]
+  },
+  {
+    "url": "/tools/protocol-check/",
+    "status": "redirect-301",
+    "to": "/tools/protocol-checker/",
+    "reason": "“V2Ray节点格式检测”指定 URL"
+  },
+  {
+    "url": "/tools/protocol-checker/",
+    "status": "published",
+    "title": "V2Ray协议兼容性检查：协议、传输与TLS/REALITY客户端对照 | V2RAY机场推荐",
+    "h1": "V2Ray协议兼容性检查",
+    "keywords": [
+      "V2Ray协议检测"
+    ]
+  },
+  {
+    "url": "/tools/protocol-identifier/",
+    "status": "published",
+    "title": "V2Ray分享链接协议识别：本地解析vmess、vless与trojan链接 | V2RAY机场推荐",
+    "h1": "V2Ray分享链接协议识别",
+    "keywords": []
+  },
+  {
+    "url": "/tools/traffic-calculator/",
+    "status": "published",
+    "title": "V2Ray流量计算器：估算每月流量并比较每GB价格 | V2RAY机场推荐",
+    "h1": "V2Ray机场流量计算器",
+    "keywords": [
+      "V2Ray流量计算"
+    ]
+  },
+  {
+    "url": "/tools/traffic/",
+    "status": "redirect-301",
+    "to": "/tools/traffic-calculator/",
+    "reason": "“V2Ray流量计算”指定 URL"
+  },
+  {
+    "url": "/troubleshooting/",
+    "status": "published",
+    "title": "V2Ray故障排查总览：按症状找到对应的排查页面 | V2RAY机场推荐",
+    "h1": "V2Ray故障排查：先判断症状，再逐层定位",
+    "keywords": [
+      "V2Ray故障排查"
+    ]
+  },
+  {
+    "url": "/troubleshooting/connection/",
+    "status": "published",
+    "title": "V2Ray无法连接怎么办：节点连接异常的分步排查 | V2RAY机场推荐",
+    "h1": "V2Ray无法连接：节点连接异常排查步骤",
+    "keywords": [
+      "V2Ray无法连接"
+    ]
+  },
+  {
+    "url": "/troubleshooting/core/",
+    "status": "published",
+    "title": "V2Ray核心启动失败：端口占用、配置错误与核心不匹配排查 | V2RAY机场推荐",
+    "h1": "V2Ray核心启动失败的原因与处理办法",
+    "keywords": [
+      "V2Ray核心启动失败"
+    ]
+  },
+  {
+    "url": "/troubleshooting/dns/",
+    "status": "published",
+    "title": "V2Ray DNS错误：解析失败、解析污染与 IPv6 问题排查 | V2RAY机场推荐",
+    "h1": "V2Ray DNS错误：域名解析问题的排查与修复",
+    "keywords": [
+      "V2Ray DNS错误"
+    ]
+  },
+  {
+    "url": "/troubleshooting/subscription/",
+    "status": "published",
+    "title": "V2Ray订阅更新失败：原因分析与逐项修复方法 | V2RAY机场推荐",
+    "h1": "V2Ray订阅更新失败的排查与修复",
+    "keywords": [
+      "V2Ray订阅更新失败"
+    ]
+  },
+  {
+    "url": "/troubleshooting/system-proxy/",
+    "status": "published",
+    "title": "V2Ray系统代理异常：设置不生效与退出后断网排查 | V2RAY机场推荐",
+    "h1": "V2Ray系统代理异常的排查与恢复",
+    "keywords": [
+      "V2Ray系统代理异常"
+    ]
+  },
+  {
+    "url": "/troubleshooting/timeout/",
+    "status": "published",
+    "title": "V2Ray节点超时：延迟测试失败与访问卡顿的排查 | V2RAY机场推荐",
+    "h1": "V2Ray节点超时：从测试结果到实际访问的排查方法",
+    "keywords": [
+      "V2Ray节点超时"
+    ]
+  },
+  {
+    "url": "/troubleshooting/tls/",
+    "status": "published",
+    "title": "V2Ray TLS错误：证书校验、SNI 与握手失败排查 | V2RAY机场推荐",
+    "h1": "V2Ray TLS错误：握手与证书问题的排查",
+    "keywords": [
+      "V2Ray TLS错误"
+    ]
+  },
+  {
+    "url": "/updates/",
+    "status": "published",
+    "title": "资料更新日志：品牌数据、价格与链接核验记录 | V2RAY机场推荐",
+    "h1": "资料更新日志",
+    "keywords": []
+  },
+  {
+    "url": "/v2ray/",
+    "status": "published",
+    "title": "V2Ray是什么：V2Ray核心、协议、客户端下载与使用入门（2026） | V2RAY机场推荐",
+    "h1": "V2Ray：定义、架构、客户端与使用入门",
+    "keywords": [
+      "V2Ray"
+    ]
+  },
+  {
+    "url": "/v2ray/history/",
+    "status": "published",
+    "title": "V2Ray发展历史：从 Project V 到 V2Fly 与 Xray 的时间线 | V2RAY机场推荐",
+    "h1": "V2Ray 发展历史：可核查的关键时间节点",
+    "keywords": [
+      "V2Ray发展历史"
+    ]
+  },
+  {
+    "url": "/v2ray/project-v/",
+    "status": "published",
+    "title": "Project V是什么：V2Ray 生态的项目组成与分工地图 | V2RAY机场推荐",
+    "h1": "Project V 生态：项目组成与分工",
+    "keywords": [
+      "Project V"
+    ]
+  },
+  {
+    "url": "/v2ray/vpn/",
+    "status": "published",
+    "title": "V2Ray VPN是什么：V2Ray 与传统 VPN 的区别与适用场景 | V2RAY机场推荐",
+    "h1": "V2Ray VPN：V2Ray 与传统 VPN 有什么不同",
+    "keywords": [
+      "V2Ray VPN"
+    ]
+  }
+]

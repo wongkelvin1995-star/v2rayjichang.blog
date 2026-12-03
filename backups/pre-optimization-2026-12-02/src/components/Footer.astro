@@ -1,0 +1,25 @@
+---
+import Logo from './Logo.astro';
+import { FOOTER_NAV, SITE } from '../utils/site';
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand-mark" href="/"><Logo /><span>{SITE.name}</span></a>
+        <p class="muted small" style="margin-top:12px">独立的V2Ray网络协议知识与机场选购博客，整理20家机场品牌的公开历史资料、套餐价格与客户端兼容性记录。本站不是V2Ray、V2Fly或Project X官方网站。</p>
+        <p class="muted xs">作者：{SITE.author} · 资料核查：{SITE.checkedDate}</p>
+      </div>
+      {FOOTER_NAV.map((col) => (
+        <nav aria-label={col.title}>
+          <h2>{col.title}</h2>
+          <ul>{col.links.map(([href, label]) => <li><a href={href}>{label}</a></li>)}</ul>
+        </nav>
+      ))}
+    </div>
+    <div class="footer-legal">
+      <p class="mb0">商业关系披露：本站部分品牌入口为推广链接（rel="sponsored"），通过其注册购买本站可能获得佣金；编辑推荐顺序由用户指定并公开说明，不是测速或兼容性排名。价格为历史公开档案标价，不代表实时售价。请遵守所在地法律法规使用网络服务。详见 <a href="/disclosure/">推广关系声明</a> 与 <a href="/methodology/">推荐标准</a>。</p>
+      <p class="mb0" style="margin-top:8px">© {SITE.year} {SITE.name} · v2rayjichang.blog · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Sitemap</a></p>
+    </div>
+  </div>
+</footer>

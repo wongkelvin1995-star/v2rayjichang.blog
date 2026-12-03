@@ -1,0 +1,38 @@
+---
+// FAQ 中心：60 条通用问答（6 类 × 10）。品牌专属问答只放在各品牌资料页，避免跨页重复。
+import BaseLayout from '../layouts/BaseLayout.astro';
+import general from '../data/faq-general.json';
+import { brands } from '../utils/site';
+const CAT: Record<string, string> = { basic: 'V2Ray基础', protocol: '协议与传输', client: '客户端与下载', compat: '兼容性与订阅', plan: '机场套餐与价格', network: '网络、安全与排障' };
+const cats = Object.keys(CAT).filter((c) => general.some((g) => g.category === c));
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: general.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<BaseLayout title={`V2Ray常见问题：${general.length}条协议、客户端、订阅与机场FAQ`} description={`V2Ray常见问题：${general.length}条通用问答，分为 V2Ray基础、协议与传输、客户端与下载、兼容性与订阅、机场套餐与价格、网络安全与排障六类，每条附适用范围、依据与延伸阅读。`} crumbs={[{ name: '常见问题', href: '/faq/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray常见问题</h1>
+      <p class="muted" style="max-width:860px">共 {general.length} 条通用问答，每条标注适用范围与依据。各机场的专属问题（价格、优惠码、订阅规则）放在对应的 <a href="/airports/">机场资料页</a>。</p>
+      <nav class="chip-group" aria-label="FAQ分类" style="margin:14px 0 24px">
+        {cats.map((c) => <a class="chip" href={`#cat-${c}`}>{CAT[c]}（{general.filter((g) => g.category === c).length}）</a>)}
+      </nav>
+      {cats.map((c) => (
+        <section style="margin-bottom:30px" aria-labelledby={`cat-${c}`}>
+          <h2 id={`cat-${c}`}>{CAT[c]}</h2>
+          <div class="faq-list">
+            {general.filter((g) => g.category === c).map((f, i) => (
+              <details id={f.id} open={i === 0}>
+                <summary>{f.q}</summary>
+                <div class="ans">
+                  {f.a}
+                  <p class="muted xs mb0" style="margin-top:6px">适用范围：{f.scope}　·　依据：{f.basis}{f.link && <>　·　<a href={f.link}>延伸阅读</a></>}</p>
+                </div>
+              </details>
+            ))}
+          </div>
+        </section>
+      ))}
+      <h2 style="margin-top:36px">机场专属问题</h2>
+      <div class="chip-group">{brands.map((b) => <a class="chip" href={`/brands/${b.slug}/#faq`}>{b.name}</a>)}</div>
+    </div>
+  </section>
+</BaseLayout>

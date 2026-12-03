@@ -1,0 +1,31 @@
+---
+// 某个协议 / 传输 / 格式在各客户端官方文档中的支持情况。只列出官方文档明确记载的项（支持或不支持），
+// 没有记载的客户端不出现在表中。这是“文档层面”的兼容，不代表实际连接测试。
+import { evidence, clientCatalog, ITEM_LABEL } from '../utils/v2ray';
+interface Props { itemKey: string; title?: string }
+const { itemKey, title } = Astro.props;
+const rows = evidence.clients
+  .map((c) => ({ c, meta: clientCatalog.find((m) => m.id === c.id), item: c.items.find((i) => i.key === itemKey) }))
+  .filter((r) => r.item && r.meta);
+const label = ITEM_LABEL[itemKey] ?? itemKey;
+---
+{rows.length > 0 && (
+  <section aria-labelledby={`ev-${itemKey}`}>
+    <h2 id={`ev-${itemKey}`}>{title ?? `官方文档中支持 ${label} 的客户端与核心`}</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">客户端 / 核心</th><th scope="col">{label}</th><th scope="col">依据</th></tr></thead>
+        <tbody>
+          {rows.map(({ c, meta, item }) => (
+            <tr>
+              <th scope="row"><a href={meta!.page}>{meta!.name}</a></th>
+              <td>{item!.supported ? <span class="badge ok">支持{item!.minVersion && ` · ${item!.minVersion} 起`}</span> : <span class="badge no">不支持</span>}</td>
+              <td class="small"><a href={item!.source} rel="noopener" target="_blank">官方来源</a>{item!.note && <span class="muted"> · {item!.note}</span>}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted xs">依据：各项目官方 README / 文档（核查 {evidence.checkedAt}）。表格只说明客户端在文档层面的能力，不代表任一机场的节点可用，也不是实际连接测试结果。</p>
+  </section>
+)}

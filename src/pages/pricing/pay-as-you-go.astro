@@ -1,0 +1,36 @@
+---
+// 按量付费：一次性总量包（不限时）与周期套餐的区别。
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FaqList from '../../components/FaqList.astro';
+import { yuan } from '../../utils/site';
+import { oneTimePlans, perGb } from '../../utils/plans';
+const rows = [...oneTimePlans].sort((a, b) => (perGb(a.plan.prices.oneTime!.value, a.plan.traffic.gb) ?? 99) - (perGb(b.plan.prices.oneTime!.value, b.plan.traffic.gb) ?? 99));
+const brandsWith = [...new Set(rows.map((r) => r.brand.name))];
+const faq = [
+  { q: '按量付费机场和月付机场有什么区别？', a: '月付套餐每个周期重置一次流量，用不完通常清零；按量付费（一次性总量包）购买一份总流量，一般不按月重置，用完为止。用量少且不稳定的人更适合按量包，每天固定使用的人更适合周期套餐。' },
+  { q: '一次性流量包会过期吗？', a: '多数档案记录为不限时，但各品牌规则不同，部分品牌对一次性包有设备数或使用期限限制，购买前以品牌说明与结算页为准。' },
+  { q: '按量包的每GB成本怎么算？', a: '每GB成本 = 流量包价格 ÷ 总流量（1TB 按 1024GB）。它不能直接与月付套餐的每GB成本比较，因为月付套餐的流量每月重置，实际能用掉多少取决于使用习惯。' },
+  { q: '哪些人适合买按量包？', a: '适合偶尔出差、只在特定时间需要使用、或者已有主力套餐想要备用线路的用户。每天看视频的用户按量包消耗很快，通常不如周期套餐划算。' },
+  { q: '按量包可以叠加在月付套餐上吗？', a: '是否能叠加、叠加后哪部分流量先被使用，由各品牌后台规则决定，本站没有统一结论，购买前请询问客服。' },
+];
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<BaseLayout title="按量付费V2Ray机场：一次性流量包价格与每GB成本" description={`按量付费V2Ray机场：汇总${brandsWith.length}家机场的一次性流量包价格、总流量与每GB成本，说明按量包与月付套餐的区别、适用人群与购买前注意事项。`} crumbs={[{ name: '套餐价格', href: '/pricing/' }, { name: '按量付费', href: '/pricing/pay-as-you-go/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Pay As You Go</span>
+      <h1>按量付费V2Ray机场</h1>
+      <p class="muted" style="max-width:880px">按量付费在机场里通常以“一次性总量包”出现：一次购买固定流量，不按月重置。下表 {rows.length} 个流量包来自 {brandsWith.length} 家机场的历史公开档案（核实 2026-12-01），按每GB成本从低到高排列。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>一次性包为总量额度，不能与月流量直接比较。</caption>
+          <thead><tr><th scope="col">品牌</th><th scope="col">流量包</th><th scope="col">总流量</th><th scope="col" class="num">价格</th><th scope="col" class="num">元/GB</th></tr></thead>
+          <tbody>{rows.map((x) => <tr><td class="nowrap"><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a></td><td>{x.plan.name}</td><td class="nowrap">{x.plan.traffic.raw}</td><td class="num">{yuan(x.plan.prices.oneTime!.value)}</td><td class="num">{perGb(x.plan.prices.oneTime!.value, x.plan.traffic.gb) ?? '—'}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="small muted">估算自己的月用量请用 <a href="/tools/traffic-calculator/">流量计算器</a>；周期套餐见 <a href="/pricing/monthly/">月付</a> 与 <a href="/pricing/annual/">年付</a>。</p>
+      <h2 style="margin-top:30px">按量付费常见问题</h2>
+      <FaqList items={faq} />
+    </div>
+  </section>
+</BaseLayout>

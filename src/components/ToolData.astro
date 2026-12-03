@@ -1,0 +1,12 @@
+---
+// 工具页共用数据：价格、已发布的套餐权限、客户端版本与官方文档证据。不含任何未发布记录。
+import { toolBrands, toolClients, toolMeta } from '../utils/clientData';
+interface Props { only?: ('brands' | 'clients')[] }
+const { only = ['brands', 'clients'] } = Astro.props;
+const json = JSON.stringify({
+  brands: only.includes('brands') ? toolBrands : [],
+  clients: only.includes('clients') ? toolClients : [],
+  meta: toolMeta,
+}).replace(/</g, '\\u003c');
+---
+<script type="application/json" id="tool-data" set:html={json} />

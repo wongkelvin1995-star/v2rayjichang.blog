@@ -1,0 +1,75 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+---
+<PageLayout title="个人中心：收藏、阅读记录与对比记录（本机保存）" description="V2RAY机场推荐个人中心：管理收藏的品牌与文章、最近阅读记录、品牌对比记录与主题设置，所有数据仅保存在当前浏览器本地，可随时清除，无账号登录。" h1="个人中心" path="/account/" name="个人中心" noindex>
+  <p class="notice info">本站没有账号系统，以下数据只保存在当前浏览器（localStorage），换设备或清理浏览器数据后不会保留，也不会同步到云端。</p>
+  <h2 id="favorites">我的收藏</h2>
+  <ul id="acc-favs"><li class="muted">暂无收藏。可在品牌页或文章页点击“☆ 收藏”。</li></ul>
+  <h2 id="history">最近阅读</h2>
+  <ul id="acc-history"><li class="muted">暂无阅读记录。</li></ul>
+  <h2 id="compares">对比记录</h2>
+  <ul id="acc-compare"><li class="muted">暂无对比记录。</li></ul>
+  <h2 id="settings">主题设置</h2>
+  <div class="chip-group" role="group" aria-label="主题">
+    <button class="chip" type="button" data-theme-set="dark">暗色</button>
+    <button class="chip" type="button" data-theme-set="light">浅色</button>
+    <button class="chip" type="button" data-theme-set="system">跟随系统</button>
+  </div>
+  <h2 id="clear">数据清除</h2>
+  <div class="row">
+    <button class="btn btn-sm" type="button" data-clear="v2j-favs">清除收藏</button>
+    <button class="btn btn-sm" type="button" data-clear="v2j-history">清除阅读记录</button>
+    <button class="btn btn-sm" type="button" data-clear="v2j-compare-history">清除对比记录</button>
+    <button class="btn btn-sm" type="button" data-clear="all">清除全部本站数据</button>
+  </div>
+</PageLayout>
+<script>
+  import { read, write, KEYS, toast, type Fav } from '../scripts/store';
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const safeUrl = (u: string) => (u.startsWith('/') ? u : '/');
+  const fmt = (t: number) => new Date(t).toLocaleString('zh-CN', { hour12: false });
+  function render() {
+    const favs = read<Fav[]>(KEYS.favs, []);
+    const hist = read<{ url: string; title: string; at: number }[]>(KEYS.history, []);
+    const cmp = read<{ slugs: string[]; at: number }[]>(KEYS.compareHistory, []);
+    document.getElementById('acc-favs')!.innerHTML = favs.length
+      ? favs.map((f) => `<li><a href="${safeUrl(f.url)}">${esc(f.title)}</a> <span class="muted xs">${f.type === 'brand' ? '品牌' : '文章'} · ${fmt(f.at)}</span> <button class="btn btn-sm" type="button" data-unfav="${esc(f.id)}">移除</button></li>`).join('')
+      : '<li class="muted">暂无收藏。可在品牌页或文章页点击“☆ 收藏”。</li>';
+    document.getElementById('acc-history')!.innerHTML = hist.length
+      ? hist.map((h) => `<li><a href="${safeUrl(h.url)}">${esc(h.title)}</a> <span class="muted xs">${fmt(h.at)}</span></li>`).join('')
+      : '<li class="muted">暂无阅读记录。</li>';
+    document.getElementById('acc-compare')!.innerHTML = cmp.length
+      ? cmp.map((c) => `<li><a href="/compare/?b=${c.slugs.map(encodeURIComponent).join(',')}">${esc(c.slugs.join(' vs '))}</a> <span class="muted xs">${fmt(c.at)}</span></li>`).join('')
+      : '<li class="muted">暂无对比记录。</li>';
+    const c = document.getElementById('fav-count');
+    if (c) c.textContent = String(favs.length);
+  }
+  document.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement;
+    const un = t.closest<HTMLElement>('[data-unfav]');
+    if (un) { write(KEYS.favs, read<Fav[]>(KEYS.favs, []).filter((f) => f.id !== un.dataset.unfav)); render(); return; }
+    const cl = t.closest<HTMLElement>('[data-clear]');
+    if (cl) {
+      const k = cl.dataset.clear!;
+      if (k === 'all') Object.values(KEYS).forEach((key) => localStorage.removeItem(key));
+      else localStorage.removeItem(k);
+      if (k === 'v2j-compare-history' ) localStorage.removeItem(KEYS.compare);
+      toast('已清除');
+      render();
+      return;
+    }
+    const th = t.closest<HTMLElement>('[data-theme-set]');
+    if (th) {
+      const v = th.dataset.themeSet!;
+      if (v === 'system') {
+        localStorage.removeItem(KEYS.theme);
+        document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      } else {
+        localStorage.setItem(KEYS.theme, v);
+        document.documentElement.dataset.theme = v;
+      }
+      toast('主题已更新');
+    }
+  });
+  render();
+</script>

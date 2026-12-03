@@ -1,0 +1,142 @@
+{
+  "at": "2026-12-03T06:36:40.871Z",
+  "overflow": [],
+  "consoleErrors": [],
+  "checks": [
+    {
+      "name": "8 个宽度 × 33 页无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "默认浅色主题（390px）",
+      "ok": true,
+      "detail": "light"
+    },
+    {
+      "name": "默认浅色主题（1440px）",
+      "ok": true,
+      "detail": "light"
+    },
+    {
+      "name": "机场资料库包含灵动云链接",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "机场资料库第一家为灵动云",
+      "ok": true,
+      "detail": "/brands/lingdongyun/"
+    },
+    {
+      "name": "_redirects 包含旧 URL 301",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "全站搜索命中灵动云",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "全站搜索命中 VMess",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "主题切换并持久化",
+      "ok": true,
+      "detail": "light→dark，刷新后 dark"
+    },
+    {
+      "name": "复制优惠码 ld888",
+      "ok": true,
+      "detail": "剪贴板：ld888"
+    },
+    {
+      "name": "收藏写入并更新计数",
+      "ok": true,
+      "detail": "计数 1"
+    },
+    {
+      "name": "对比栏加入 2 家并显示",
+      "ok": true,
+      "detail": "[\"lingdongyun\",\"twilight\"]"
+    },
+    {
+      "name": "对比页渲染两家",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "兼容查询：灵动云破晓显示条件第三方订阅",
+      "ok": true,
+      "detail": "1. 套餐是否允许第三方客户端有来源指定套餐可申请第三方订阅 破晓、凌霄套餐可联系客服领取第三方订阅配置。（站长书面确认"
+    },
+    {
+      "name": "兼容查询：暮光显示不推荐第三方导入",
+      "ok": true,
+      "detail": "1. 套餐是否允许第三方客户端不适用不推荐第三方导入 品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。"
+    },
+    {
+      "name": "兼容查询：大佬云只转述“可导入 Clash”，不外推",
+      "ok": true,
+      "detail": "1. 套餐是否允许第三方客户端不适用不推荐第三方导入 品牌资料写明不推荐使用订阅链接，建议使用官方客户端；资料另写明第三"
+    },
+    {
+      "name": "兼容矩阵点击显示来源",
+      "ok": true,
+      "detail": "160 格"
+    },
+    {
+      "name": "套餐计算器产出结果",
+      "ok": true,
+      "detail": "40 行"
+    },
+    {
+      "name": "流量计算器显示月/日流量",
+      "ok": true,
+      "detail": "115.3 GB/月"
+    },
+    {
+      "name": "协议识别解析 VLESS 并打码",
+      "ok": true,
+      "detail": "  敏感字段已打码；“—”表示链接中没有该参数。 #协议传输安全层流控端口服务器SNI凭据其他 1VLESSWebSoc"
+    },
+    {
+      "name": "订阅格式检测识别 Clash YAML",
+      "ok": true,
+      "detail": "检测结果Clash YAML 配置节点 1 个：VLESS × 1"
+    },
+    {
+      "name": "协议兼容性检查渲染客户端行",
+      "ok": true,
+      "detail": "12 行"
+    },
+    {
+      "name": "权限查询显示灵动云破晓/凌霄规则",
+      "ok": true,
+      "detail": "\n      \n        破晓、凌霄指定套餐可申请第三方订阅\n        仅限破晓（700GB/月）、凌霄（1"
+    },
+    {
+      "name": "客户端版本表渲染",
+      "ok": true,
+      "detail": "12 行"
+    },
+    {
+      "name": "Sogo 云推广按钮使用新入口",
+      "ok": true,
+      "detail": "https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM"
+    },
+    {
+      "name": "移动菜单展开",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无页面脚本错误/控制台错误",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

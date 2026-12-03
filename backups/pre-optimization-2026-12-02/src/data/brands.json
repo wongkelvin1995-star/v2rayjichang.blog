@@ -1,0 +1,2977 @@
+[
+  {
+    "order": 1,
+    "slug": "lingdongyun",
+    "mdId": "lingdong",
+    "name": "灵动云",
+    "displayName": "灵动云",
+    "englishName": "Lingdongyun",
+    "englishNameSource": "pinyin",
+    "aliases": [
+      "灵动云机场",
+      "灵动"
+    ],
+    "tagline": "官方客户端为主，破晓、凌霄档可申请第三方订阅配置",
+    "positioning": "多档周期与独享定制；官方客户端为主要入口",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": "https://www.lingdongyun.site/",
+      "status": "unverified",
+      "note": "资料中的官方介绍站参考，归属未验证。"
+    },
+    "affiliate": {
+      "url": "https://varnexa.lingdongaff.com/#/?code=cRtb57aR",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 20,
+      "text": "¥20（拂风，100GB/月）",
+      "plan": "拂风",
+      "traffic": "100GB/月"
+    },
+    "minYearly": {
+      "price": 99,
+      "text": "¥99",
+      "perMonth": 8.25,
+      "plan": "穿云",
+      "traffic": "70GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "quarterly",
+      "semiannual",
+      "yearly",
+      "biennial",
+      "triennial",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "闲云",
+      "惊云",
+      "飞云"
+    ],
+    "priceNotes": [
+      "品牌运营资料与公开档案的订阅规则一致，但最新具体领取门槛请以客服说明为准。"
+    ],
+    "network": {
+      "lineType": "IEPL/IPLC；常规 BGP 调度（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "香港、台湾、日本、新加坡、美国（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "SS 套餐说明；后台 VLESS 样本。",
+      "clientsRaw": "Windows/macOS/Android 官方客户端；iOS Nextin 以客服指引为准；第三方订阅仅破晓、凌霄联系客户服务申请，其他档使用官方客户端。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "破晓、凌霄套餐可经客服领取第三方订阅配置，但配置格式与适用的V2Ray客户端需在领取时向客服确认；不能据此推断全部V2Ray客户端可用。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "后台出现过VLESS样本，当前套餐协议未确认。"
+      },
+      "otherProtocols": "Shadowsocks（套餐说明）",
+      "thirdPartySub": {
+        "status": "conditional_supported",
+        "note": "用户已确认：符合条件的破晓、凌霄套餐可联系客服领取第三方订阅配置；其他套餐以官方客户端及当前政策为准。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "需在领取第三方配置时确认格式。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "需在领取第三方配置时确认格式。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "需在领取第三方配置时确认格式。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "需在领取第三方配置时确认格式。"
+      },
+      "officialClient": {
+        "status": "official_client_only",
+        "note": "拂风、驭浪、穿云等非破晓/凌霄套餐以官方客户端为主要入口。"
+      },
+      "planDiff": "破晓（700GB/月）与凌霄（1.5TB/月）可申请第三方订阅配置；拂风、驭浪、年付穿云、一次性包及定制档以官方客户端为准。",
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "官方客户端",
+      "macos": "官方客户端",
+      "android": "官方客户端",
+      "ios": "Nextin（以客服指引为准）",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；定制及一次性包按各自限制，以账户说明为准。",
+    "accountRules": "第三方订阅需由符合条件套餐的账户向客服申请；禁止共享订阅等账户规则以服务条款为准。",
+    "payment": null,
+    "support": "账号中心工单或客服；未承诺响应时效。",
+    "strengths": [
+      "周期覆盖月付至三年付，选择较完整",
+      "高流量档（破晓、凌霄）可申请第三方订阅配置",
+      "提供一次性总量包作备用"
+    ],
+    "limitations": [
+      "第三方订阅仅限破晓、凌霄并需客服申请",
+      "优惠码对穿云、一次性包及定制档历史上不适用",
+      "线路类型为品牌说明，未独立验证"
+    ],
+    "coupon": {
+      "code": "ld888",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "历史记录：穿云、闲云、惊云、飞云、私人定制不适用；当前适用范围未复核，以结算页为准。"
+    },
+    "tests": [
+      "2026-10-23 广州天河 IPCheck.ing（第三方报告）：新加坡节点下载 18.1 Mbps、上传 13.9 Mbps、延迟 26.3 ms。七月批次有跨品牌数据重复疑点，不采用。 来源：https://www.jichangshice.com.cn/test-records/lingdongyun/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：月度 100GB 或以上、低用量年包、按量备用（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/lingdongyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 2,
+    "slug": "twilight",
+    "mdId": "twilight",
+    "name": "暮光加速",
+    "displayName": "暮光加速",
+    "englishName": "Twilight",
+    "englishNameSource": "domain",
+    "aliases": [
+      "暮光",
+      "暮光加速机场"
+    ],
+    "tagline": "月付档位覆盖120GB至1.5TB，订阅规则需在账户中心确认",
+    "positioning": "轻量年付、周期订阅和按量包",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://varnexa.twilightaff.com/#/?code=luS59IhK",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 20,
+      "text": "¥20（基础版，120GB/月）",
+      "plan": "基础版",
+      "traffic": "120GB/月"
+    },
+    "minYearly": {
+      "price": 109,
+      "text": "¥109",
+      "perMonth": 9.08,
+      "plan": "年付轻量版",
+      "traffic": "70GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "不限时轻量包",
+      "不限时标准包",
+      "不限时大容量包"
+    ],
+    "priceNotes": [
+      "在售状态、重置细则、活动与付款金额需以购买页确认。"
+    ],
+    "network": {
+      "lineType": "年包 IPLC；月档 BGP + 专线出口（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美；宣传另含韩、马、越、菲、泰、印、英、德、法、阿根廷（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "常规月档 SS。",
+      "clientsRaw": "公开资料未确认通用订阅规则及各平台专属下载；从账户中心或客服确认。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "公开资料未确认通用订阅规则，无法判断V2Ray客户端兼容性。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VLESS记录。"
+      },
+      "otherProtocols": "Shadowsocks（常规月档资料）",
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "公开资料未确认通用订阅规则，需从账户中心或客服确认。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "第三方测试记录使用Windows品牌客户端；各平台专属下载未确认。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "品牌客户端（第三方测试记录）",
+      "macos": null,
+      "android": null,
+      "ios": null,
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；定制及一次性包按各自限制。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "年付轻量版适合低频用户",
+      "月付档位跨度大（120GB–1.5TB）",
+      "提供三档不限时总量包"
+    ],
+    "limitations": [
+      "月付档未列季付、半年等长周期价格",
+      "通用订阅与各平台客户端未确认",
+      "年包IPLC、月档BGP为品牌说明，未独立验证"
+    ],
+    "coupon": {
+      "code": "mm88",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方截图摘要：2026-11-30 10:00，上海电信、Windows 品牌客户端，60 条、超时 0 条；有效延迟最小/中位/最大 45/69/119 ms。工具版本与探测目标未确认；未取得本地原图。来源：https://www.jcvpn.blog/topic-reviews-guide",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：120–1500GB 月用量、低频备用、定制出口（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/muguang/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 3,
+    "slug": "breezenet",
+    "mdId": "breezenet",
+    "name": "微风网络",
+    "displayName": "微风网络",
+    "englishName": "BreezeNet",
+    "englishNameSource": "domain",
+    "aliases": [
+      "微风",
+      "微风机场"
+    ],
+    "tagline": "公开教程列出v2rayN、Clash Verge Rev等兼容客户端",
+    "positioning": "中高月流量与按量备用",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://edp01.breezenetaff.com/#/?code=F0crqQRA",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 25,
+      "text": "¥25（乘风，200GB/月）",
+      "plan": "乘风",
+      "traffic": "200GB/月"
+    },
+    "minYearly": {
+      "price": 99,
+      "text": "¥99",
+      "perMonth": 8.25,
+      "plan": "清风",
+      "traffic": "60GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "semiannual",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "微风不限时",
+      "信风不限时",
+      "长风不限时"
+    ],
+    "priceNotes": [
+      "另有公开资料记载乘风 ¥27/月、年包 ¥99/99GB 或 ¥137/100GB，价目与容量存在冲突，不能混用。"
+    ],
+    "network": {
+      "lineType": "IPLC（宣传）（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS 历史后台样本。",
+      "clientsRaw": "公开教程列出 Clash Verge Rev、v2rayN、Shadowrocket 等兼容客户端；实际订阅格式与开放状态须确认。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "conditional_supported",
+        "note": "公开教程列出v2rayN等兼容客户端；实际订阅格式与开放状态需在账户中确认。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "历史后台出现VLESS样本，当前未确认。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "conditional_supported",
+        "note": "公开教程涉及第三方客户端导入；开放状态以账户为准。"
+      },
+      "v2rayN": {
+        "status": "conditional_supported",
+        "note": "公开教程列出v2rayN；需取得兼容订阅。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "资料未提及v2rayNG。"
+      },
+      "clash": {
+        "status": "conditional_supported",
+        "note": "公开教程列出Clash Verge Rev；需取得兼容订阅。"
+      },
+      "shadowrocket": {
+        "status": "conditional_supported",
+        "note": "公开教程列出Shadowrocket；需取得兼容订阅。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "第三方测试记录使用Windows品牌客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "品牌客户端（第三方测试记录）；v2rayN（公开教程）",
+      "macos": "Clash Verge Rev（公开教程）",
+      "android": null,
+      "ios": "Shadowrocket（公开教程）",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；一次性包按各自限制。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "最低月付档即含200GB/月",
+      "公开教程覆盖多款第三方客户端",
+      "提供三档不限时总量包"
+    ],
+    "limitations": [
+      "不同来源价格与容量存在冲突（乘风¥27、年包99GB等）",
+      "优惠码历史上不适用清风、信风、长风",
+      "订阅开放状态需逐账户确认"
+    ],
+    "coupon": {
+      "code": "weifeng90",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "历史记录：清风、信风、长风不适用；当前适用范围未复核，以结算页为准。"
+    },
+    "tests": [
+      "第三方截图摘要：2026-11-30 12:00，上海电信、Windows 品牌客户端，52 条、超时 13 条；有效延迟最小/中位/最大 11/28/111 ms。工具版本与探测目标未确认；未取得本地原图。来源：https://www.jcvpn.blog/topic-reviews-guide",
+      "历史第三方截图索引：2026-07-19 18:38，MiaoKo / 珠海联通9Gbps，50 个样本、0 个异常。非实时在线率。来源：https://jichanga.world/brands/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：每月 200GB 起的常规使用或低频流量包（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/weifeng/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 4,
+    "slug": "flycat",
+    "mdId": "flycat",
+    "name": "飞猫云",
+    "displayName": "飞猫云",
+    "englishName": "FlyCat",
+    "englishNameSource": "domain",
+    "aliases": [
+      "飞猫",
+      "飞猫机场"
+    ],
+    "tagline": "学生年包¥84，曾公告暂停第三方订阅，以官方客户端为主",
+    "positioning": "学生年包与阶梯流量",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://flycat1.flycatvipaff.cc/#/?code=SK6P7LMM",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 25,
+      "text": "¥25（星耀版，150GB/月）",
+      "plan": "星耀版",
+      "traffic": "150GB/月"
+    },
+    "minYearly": {
+      "price": 84,
+      "text": "¥84",
+      "perMonth": 7,
+      "plan": "学生版",
+      "traffic": "50GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "semiannual",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "不限时套餐"
+    ],
+    "priceNotes": [
+      "定制 ¥550 起。"
+    ],
+    "network": {
+      "lineType": "IPLC 宣传；历史节点标签 IEPL（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "历史后台：港、新、美、日；更多地区未确认（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS 后台样本；宣传另列 SS/Trojan。",
+      "clientsRaw": "公开公告曾暂停第三方订阅；Windows/macOS/Android/iOS 按官方知识库安装。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "official_client_only",
+        "note": "公开公告曾暂停第三方订阅，以官方客户端为主；恢复与否以最新公告为准。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "后台出现VLESS样本，当前未确认。"
+      },
+      "otherProtocols": "SS、Trojan（宣传）",
+      "thirdPartySub": {
+        "status": "official_client_only",
+        "note": "公开公告曾暂停第三方订阅。"
+      },
+      "v2rayN": {
+        "status": "official_client_only",
+        "note": "第三方订阅曾暂停，暂不按v2rayN兼容处理。"
+      },
+      "v2rayNG": {
+        "status": "official_client_only",
+        "note": "第三方订阅曾暂停。"
+      },
+      "clash": {
+        "status": "official_client_only",
+        "note": "第三方订阅曾暂停。"
+      },
+      "shadowrocket": {
+        "status": "official_client_only",
+        "note": "第三方订阅曾暂停。"
+      },
+      "officialClient": {
+        "status": "official_client_only",
+        "note": "Windows/macOS/Android/iOS按官方知识库安装。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "官方客户端（知识库）",
+      "macos": "官方客户端（知识库）",
+      "android": "官方客户端（知识库）",
+      "ios": "按官方知识库",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；定制档按约定。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "学生年包年付¥84（50GB/月）",
+      "月付档150GB起，半年付价格公开",
+      "四平台均有官方安装说明"
+    ],
+    "limitations": [
+      "第三方订阅曾公告暂停",
+      "历史节点地区仅确认港、新、美、日",
+      "定制档¥550起需与客服约定"
+    ],
+    "coupon": {
+      "code": "flycat888",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方截图摘要：2026-11-30 20:00，上海电信、Windows 品牌客户端，69 条、超时 6 条；有效延迟最小/中位/最大 29/80/345 ms。工具版本与探测目标未确认；未取得本地原图。来源：https://www.jcvpn.blog/topic-reviews-guide",
+      "历史第三方截图索引：2026-08-11 08:52，MAI-TEST-BOT / 珠海联通5Gbps，63 个样本、0 个异常。非实时在线率。来源：https://jichanga.world/brands/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：学生轻量用户、150GB 至 1TB 月用量（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/feimaoyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 5,
+    "slug": "dalaoyun",
+    "mdId": "dalaoyun",
+    "name": "大佬云",
+    "displayName": "大佬云",
+    "englishName": "Dalaoyun",
+    "englishNameSource": "pinyin",
+    "aliases": [
+      "大佬",
+      "大佬云机场"
+    ],
+    "tagline": "全周期价格公开，专属客户端为主，第三方订阅以客服为准",
+    "positioning": "多周期和两档一次性流量包",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://a01vipaff.dalaoyunaff.com/#/?code=RNCroNb4",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 15,
+      "text": "¥15（福云限时版，50GB/月）",
+      "plan": "福云限时版",
+      "traffic": "50GB/月"
+    },
+    "minYearly": {
+      "price": 96,
+      "text": "¥96",
+      "perMonth": 8,
+      "plan": "年付活动包",
+      "traffic": "60GB/月"
+    },
+    "historicalPriceFlags": [
+      "¥15 福云限时版为历史限时价格，不保证在售。"
+    ],
+    "billingCycles": [
+      "monthly",
+      "quarterly",
+      "semiannual",
+      "yearly",
+      "biennial",
+      "triennial",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "闲云随心包",
+      "悠云长享包"
+    ],
+    "priceNotes": [
+      "福云是限时档；季/半年另有 42/81 元记录。财云旧摘要 120GB 与本表 100GB 不同。"
+    ],
+    "network": {
+      "lineType": "IPLC/IEPL，按套餐区分（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS 后台样本。",
+      "clientsRaw": "Windows/macOS/Android 专属客户端；iOS Nextin（历史识别码 dly）；公开报告曾支持第三方订阅，当前以客服为准。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "公开报告曾支持第三方订阅，当前状态以客服为准。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "后台出现VLESS样本，当前未确认。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "公开报告曾支持第三方订阅；当前以客服为准。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无当前资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无当前资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "无当前资料。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无当前资料。"
+      },
+      "officialClient": {
+        "status": "official_client_only",
+        "note": "Windows/macOS/Android专属客户端；iOS使用Nextin。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "专属客户端",
+      "macos": "专属客户端",
+      "android": "专属客户端",
+      "ios": "Nextin（历史识别码 dly）",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；一次性包按各自限制。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "多数月档公开月付至三年付价格",
+      "¥15福云限时档门槛低（历史限时价）",
+      "提供200GB、500GB两档一次性包"
+    ],
+    "limitations": [
+      "¥15为限时档，不保证在售",
+      "财云容量存在100GB/120GB两种记录",
+      "第三方订阅当前状态未确认"
+    ],
+    "coupon": {
+      "code": "dly88",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方资料报告 2026-08-04 采集及 08-22 晚高峰复核，缺逐节点原图；不引用速度数值。 来源：https://civetjichang.blog/jichang/jichang-cesu/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：50–600GB 月用量、年包与备用流量（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/dalaoyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 6,
+    "slug": "flyv",
+    "mdId": "flyv",
+    "name": "FLYV",
+    "displayName": "FLYV（飞V）",
+    "englishName": "FLYV",
+    "englishNameSource": "md",
+    "aliases": [
+      "飞V",
+      "FLYV机场"
+    ],
+    "tagline": "主推官方客户端，周期订阅与大流量商业档并存",
+    "positioning": "周期订阅、大流量与定制",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://varnexa.flyvaff.com/#/?code=1SNK0si6",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 25,
+      "text": "¥25（入门方案，150GB/月）",
+      "plan": "入门方案",
+      "traffic": "150GB/月"
+    },
+    "minYearly": {
+      "price": 99,
+      "text": "¥99",
+      "perMonth": 8.25,
+      "plan": "年付标准轻量版",
+      "traffic": "65GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "quarterly",
+      "semiannual",
+      "yearly",
+      "biennial",
+      "triennial",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "单次小流量包",
+      "单次标准流量包",
+      "单次精英流量包"
+    ],
+    "priceNotes": [
+      "在售状态、重置细则、活动与付款金额需以购买页确认。"
+    ],
+    "network": {
+      "lineType": "IEPL 宣传；独享档按约定（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "未确认统一协议。",
+      "clientsRaw": "品牌资料列 Windows/macOS/Android/iOS 教程，主推官方客户端；通用订阅未确认。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "official_client_only",
+        "note": "品牌资料主推官方客户端，通用订阅未确认。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "未确认统一协议。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "未确认统一协议。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "通用订阅未确认。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "officialClient": {
+        "status": "official_client_only",
+        "note": "品牌资料列Windows/macOS/Android/iOS教程，主推官方客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "官方客户端（品牌教程）",
+      "macos": "官方客户端（品牌教程）",
+      "android": "官方客户端（品牌教程）",
+      "ios": "品牌教程",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；独享档按约定。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "月付档公开季付至三年付价格",
+      "商业方案达1.8TB/月",
+      "四平台均有品牌教程"
+    ],
+    "limitations": [
+      "统一协议未确认",
+      "通用订阅未确认",
+      "FLYV与Firefly为不同品牌，购买时注意区分"
+    ],
+    "coupon": {
+      "code": "fly20",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方截图摘要：2026-11-30 19:00，上海电信、Windows 品牌客户端，60 条、超时 2 条；有效延迟最小/中位/最大 32/70.5/148 ms。工具版本与探测目标未确认；未取得本地原图。来源：https://www.jcvpn.blog/topic-reviews-guide",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：150GB 至 1.8TB 月用量或低频备用（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/flyv/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 7,
+    "slug": "wavenet",
+    "mdId": "wavenet",
+    "name": "浪网",
+    "displayName": "浪网",
+    "englishName": "WaveNet",
+    "englishNameSource": "domain",
+    "aliases": [
+      "浪网机场"
+    ],
+    "tagline": "Android资料提到v2rayNG，月付150GB起至2TB商业档",
+    "positioning": "宽流量档位与按量包",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://varnexa.wavenetaff.com/#/?code=83nv1H9D",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 30,
+      "text": "¥30（入门，150GB/月）",
+      "plan": "入门",
+      "traffic": "150GB/月"
+    },
+    "minYearly": {
+      "price": 119,
+      "text": "¥119",
+      "perMonth": 9.92,
+      "plan": "年付标准",
+      "traffic": "80GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "小流量包",
+      "标准流量包",
+      "精英流量包"
+    ],
+    "priceNotes": [
+      "一次性小包历史限制 1 台，标准包 2 台，精英包未确认。"
+    ],
+    "network": {
+      "lineType": "年包 IPLC；月档 BGP + 专线出口（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美；宣传另含韩、马、越、菲、泰、印、英、德、法、阿根廷（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "SS 宣传。",
+      "clientsRaw": "Windows/macOS 客户端；Android 资料提 v2rayNG、iOS 提 Nextin；通用订阅未确认。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "conditional_supported",
+        "note": "品牌资料提到Android端使用v2rayNG；通用订阅格式未确认，需以账户为准。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VLESS记录。"
+      },
+      "otherProtocols": "Shadowsocks（宣传）",
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "通用订阅未确认。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "conditional_supported",
+        "note": "Android资料提到v2rayNG；导入方式需在账户确认。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "officialClient": {
+        "status": "conditional_supported",
+        "note": "Windows/macOS有客户端；iOS资料提Nextin。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "客户端",
+      "macos": "客户端",
+      "android": "v2rayNG（品牌资料提及）",
+      "ios": "Nextin（资料提及）",
+      "linux": null
+    },
+    "devices": "一次性小包历史限制1台、标准包2台，精英包未确认；周期档多数宣称不限设备。",
+    "accountRules": "一次性包设备数有限制，购买前确认。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "商业档达2TB/月",
+      "Android端资料提到v2rayNG",
+      "一次性包三档可选"
+    ],
+    "limitations": [
+      "最低月付¥30高于多数品牌",
+      "一次性包有1–2台设备限制",
+      "月档仅公开月付价格"
+    ],
+    "coupon": {
+      "code": "lw888",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方截图摘要：2026-11-30 12:00，上海电信、Windows 品牌客户端，60 条、超时 1 条；有效延迟最小/中位/最大 50/169/1028 ms。工具版本与探测目标未确认；未取得本地原图。来源：https://www.jcvpn.blog/topic-reviews-guide",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：150GB 至 2TB 月用量；备用包需核对设备限制（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/langwang/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 8,
+    "slug": "invisible",
+    "mdId": "invisible",
+    "name": "隐形人",
+    "displayName": "隐形人",
+    "englishName": "Invisible",
+    "englishNameSource": "domain",
+    "aliases": [
+      "隐形人机场"
+    ],
+    "tagline": "四平台客户端，月付¥24起，通用订阅尚未确认",
+    "positioning": "多档周期与独享出口",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://varnexa.invisibleaff.com/#/?code=sFTDwta2",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 24,
+      "text": "¥24（白银纪元，144GB/月）",
+      "plan": "白银纪元",
+      "traffic": "144GB/月"
+    },
+    "minYearly": {
+      "price": 109,
+      "text": "¥109",
+      "perMonth": 9.08,
+      "plan": "星耀风暴",
+      "traffic": "80GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "一次性小流量",
+      "一次性标准流量包",
+      "一次性精英流量包"
+    ],
+    "priceNotes": [
+      "前三个常规月档另列季/半年/年周期但金额不详；一次性包设备限制详情为 1/2/3 台，卡片却写不限，需复核。"
+    ],
+    "network": {
+      "lineType": "IEPL 宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美；宣传另含韩、阿根廷等（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "未确认统一协议。",
+      "clientsRaw": "历史后台提供四平台客户端；未确认 Clash/Shadowrocket 通用订阅。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "未确认通用订阅，无法判断V2Ray客户端兼容性。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "未确认统一协议。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "未确认统一协议。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "未确认Clash/Shadowrocket通用订阅。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "未确认。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "未确认。"
+      },
+      "officialClient": {
+        "status": "official_client_only",
+        "note": "历史后台提供四平台客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "客户端（历史后台）",
+      "macos": "客户端（历史后台）",
+      "android": "客户端（历史后台）",
+      "ios": "客户端（历史后台）",
+      "linux": null
+    },
+    "devices": "一次性包设备限制资料为1/2/3台，与卡片“不限”说法冲突，需复核。",
+    "accountRules": "一次性包设备数存在冲突，购买前确认。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "月付¥24起，含144GB/月",
+      "钻石穹顶档1600GB/月",
+      "四平台客户端（历史后台）"
+    ],
+    "limitations": [
+      "常规月档长周期价格不详",
+      "一次性包设备限制存在资料冲突",
+      "统一协议与通用订阅未确认"
+    ],
+    "coupon": {
+      "code": "yxr888",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方截图摘要：2026-11-30 19:00，上海电信、Windows 品牌客户端，60 条、超时 2 条；有效延迟最小/中位/最大 10/35/102 ms。工具版本与探测目标未确认；未取得本地原图。来源：https://www.jcvpn.blog/topic-reviews-guide",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：144–1600GB 月用量或低频备用（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/yinxingren/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 9,
+    "slug": "laddercloud",
+    "mdId": "tiziyun",
+    "name": "梯子云",
+    "displayName": "梯子云",
+    "englishName": "Tiziyun",
+    "englishNameSource": "pinyin",
+    "aliases": [
+      "梯子云机场"
+    ],
+    "tagline": "阶梯线路多档流量；指定入口目的品牌待核实",
+    "positioning": "阶梯线路与多档流量",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://tizi2.lingdongaff.com/#/?code=NSTRhs22",
+      "status": "paused",
+      "note": "该入口域名属于 lingdongaff.com，公开抓取标题为“灵动云线路检测”，目的品牌与梯子云的对应关系未确认，跳转按钮暂停，待用户核实。"
+    },
+    "minMonthly": {
+      "price": 25,
+      "text": "¥25（初阶网络基础视界，125GB/月）",
+      "plan": "初阶网络基础视界",
+      "traffic": "125GB/月"
+    },
+    "minYearly": {
+      "price": 89,
+      "text": "¥89",
+      "perMonth": 7.42,
+      "plan": "天梯随行年度保活",
+      "traffic": "60GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "quarterly",
+      "semiannual",
+      "yearly",
+      "biennial",
+      "triennial",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "永不限时轻量包",
+      "永不限时标准包",
+      "永不限时精英包"
+    ],
+    "priceNotes": [
+      "指定入口 tizi2.lingdongaff.com 的公开抓取标题为灵动云线路检测，目的品牌未确认；保留原链接但发布前必须核实跳转。"
+    ],
+    "network": {
+      "lineType": "基础中转 / BGP / IEPL / 企业专线，按档区分（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、日、新、美等（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "统一协议未确认。",
+      "clientsRaw": "各平台安装及第三方订阅开放状态需向品牌客服核实。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "统一协议与第三方订阅开放状态均未确认。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "统一协议未确认。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "统一协议未确认。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "需向品牌客服核实。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "第三方测试记录使用Windows品牌客户端；各平台安装方式需向客服核实。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "品牌客户端（第三方测试记录）",
+      "macos": null,
+      "android": null,
+      "ios": null,
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；独享定制按约定。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "年度保活档¥89（60GB/月）",
+      "月付档公开季付至三年付价格",
+      "线路按档位区分为中转/BGP/IEPL/专线（品牌说明）"
+    ],
+    "limitations": [
+      "指定推广入口目的品牌未核实，跳转暂停",
+      "协议与订阅政策均未确认",
+      "第三方测试延迟中位数较高（143.5ms，单次记录）"
+    ],
+    "coupon": {
+      "code": "tzy888",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方截图摘要：2026-11-30 下午，上海电信、Windows 品牌客户端，50 条、超时 2 条；有效延迟最小/中位/最大 51/143.5/479 ms。工具版本与探测目标未确认；未取得本地原图。来源：https://www.jcvpn.blog/topic-reviews-guide",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：轻量年包、125GB 至 1600GB 月档与备用包（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/tiziyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 10,
+    "slug": "worryfree",
+    "mdId": "worryfree",
+    "name": "无忧连接",
+    "displayName": "无忧连接",
+    "englishName": "WorryFree",
+    "englishNameSource": "domain",
+    "aliases": [
+      "无忧",
+      "无忧连接机场"
+    ],
+    "tagline": "年付¥79低门槛；第三方客户端资料存在冲突",
+    "positioning": "低门槛年付、多档月付",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://wep01.worryfreeaff.com/#/?code=DZHPwBkv",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 19,
+      "text": "¥19（舒心链接，100GB/月）",
+      "plan": "舒心链接",
+      "traffic": "100GB/月"
+    },
+    "minYearly": {
+      "price": 79,
+      "text": "¥79",
+      "perMonth": 6.58,
+      "plan": "MINI链接",
+      "traffic": "40GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "不限时小包",
+      "不限时大包"
+    ],
+    "priceNotes": [
+      "一次性包另有 108/298 元的历史版本；退款与试用不作承诺。"
+    ],
+    "network": {
+      "lineType": "IPLC/IEPL 宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS 后台样本；其他协议仅宣传。",
+      "clientsRaw": "公开教程有 Clash Verge Rev、v2rayN、Shadowrocket 等；其他来源称未开放订阅，实际以账户为准。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "公开教程列出v2rayN，但另有来源称未开放订阅，资料冲突，以账户为准。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "后台出现VLESS样本，当前未确认。"
+      },
+      "otherProtocols": "其他协议仅宣传",
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "资料冲突：公开教程涉及第三方客户端，另有来源称未开放订阅。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "公开教程列出，但订阅开放状态存在冲突。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "公开教程列出Clash Verge Rev，但订阅开放状态存在冲突。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "公开教程列出，但订阅开放状态存在冲突。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "资料未明确官方客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": "资料未显示新老用户客户端政策差异；如客服告知存在差异，以账户实际权限为准。"
+    },
+    "clients": {
+      "windows": null,
+      "macos": null,
+      "android": null,
+      "ios": null,
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；定制档按约定。",
+    "accountRules": "以服务条款及账户中心说明为准；退款与试用不作承诺。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "MINI年付¥79（40GB/月），年付门槛最低之一",
+      "月付¥19起含100GB",
+      "另有专线档（真无忧链接专线）"
+    ],
+    "limitations": [
+      "第三方订阅资料冲突",
+      "一次性包存在两个历史价格版本",
+      "仅公开月付价格"
+    ],
+    "coupon": {
+      "code": "woyou666",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方索引报告 2026-07-18 21:40 有 MiaoKo/喵速测试；未复读原图。 来源：https://jichangceping.biz/benchmarks/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：40GB 轻量年包、100GB 至 1TB 月用量（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/wuyoulianjie/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 11,
+    "slug": "firefly",
+    "mdId": "firefly",
+    "name": "Firefly",
+    "displayName": "Firefly",
+    "englishName": "Firefly",
+    "englishNameSource": "md",
+    "aliases": [
+      "Firefly机场",
+      "萤火虫"
+    ],
+    "tagline": "轻量年包¥96与150GB起月档，订阅开放资料冲突",
+    "positioning": "轻量年包及 150GB 起月档",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://vip02.fireflyaff.com/#/?code=qISCW40b",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 25,
+      "text": "¥25（Lite，150GB/月）",
+      "plan": "Lite",
+      "traffic": "150GB/月"
+    },
+    "minYearly": {
+      "price": 96,
+      "text": "¥96",
+      "perMonth": 8,
+      "plan": "Firefly年付版",
+      "traffic": "60GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "不限时"
+    ],
+    "priceNotes": [
+      "在售状态、重置细则、活动与付款金额需以购买页确认。"
+    ],
+    "network": {
+      "lineType": "IPLC/IEPL 宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、美、新、马、日（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "未确认统一协议。",
+      "clientsRaw": "四平台专属下载未核实；订阅开放资料冲突，以账户及客服为准。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "订阅开放资料冲突，统一协议未确认。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "未确认统一协议。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "未确认统一协议。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "订阅开放资料冲突，以账户及客服为准。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "四平台专属下载未核实。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": null,
+      "macos": null,
+      "android": null,
+      "ios": null,
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "年付版¥96（60GB/月）",
+      "月付档150GB起至1TB",
+      "宣传地区含马来西亚"
+    ],
+    "limitations": [
+      "Firefly与FLYV为不同品牌",
+      "订阅开放资料冲突",
+      "仅一档100GB不限时包"
+    ],
+    "coupon": {
+      "code": "firefly",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方索引记录 2026-07-18 20:35 珠海联通 9Gbps、32线程历史测试。 来源：https://jichangblog.org/updates/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：轻量年包、影音和高流量候选（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/firefly/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 12,
+    "slug": "globalcloud",
+    "mdId": "quanqiuyun",
+    "name": "全球云",
+    "displayName": "全球云",
+    "englishName": "Quanqiuyun",
+    "englishNameSource": "pinyin",
+    "aliases": [
+      "全球云机场"
+    ],
+    "tagline": "BGP多档月付，公开教程使用兼容VLESS的客户端",
+    "positioning": "多档 BGP 套餐和一次性包",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://n3oplhjnm.quanqiugttt1.club/#/?code=0S8ZW2TQ",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 20,
+      "text": "¥20（BGP入门，120GB/月）",
+      "plan": "BGP入门",
+      "traffic": "120GB/月"
+    },
+    "minYearly": {
+      "price": 99,
+      "text": "¥99",
+      "perMonth": 8.25,
+      "plan": "轻量版",
+      "traffic": "59GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "quarterly",
+      "semiannual",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "不限时轻量包",
+      "不限时标准包",
+      "不限时大容量包"
+    ],
+    "priceNotes": [
+      "59GB 年包为当前选用档案口径，其他版本不同。"
+    ],
+    "network": {
+      "lineType": "BGP + 专线出口；IEPL 说法未独立核实（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "历史后台：港、台、新、美、日（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS 后台样本；SS 宣传。",
+      "clientsRaw": "公开教程有兼容 VLESS 客户端、亦有专属客户端说法；按套餐确认订阅。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "conditional_supported",
+        "note": "公开教程使用兼容VLESS的客户端，亦有专属客户端说法；订阅需按套餐确认。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "conditional_supported",
+        "evidence": "public_tutorial",
+        "note": "历史后台VLESS样本，公开教程面向兼容VLESS的客户端；按套餐确认。"
+      },
+      "otherProtocols": "Shadowsocks（宣传）",
+      "thirdPartySub": {
+        "status": "conditional_supported",
+        "note": "按套餐确认订阅。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "教程未点名具体客户端。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "教程未点名具体客户端。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "officialClient": {
+        "status": "conditional_supported",
+        "note": "另有专属客户端说法，未核实。"
+      },
+      "planDiff": "订阅开放情况按套餐确认。",
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": null,
+      "macos": null,
+      "android": null,
+      "ios": null,
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备；独享档按约定。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "BGP入门月付¥20含120GB",
+      "月档公开季付、半年价格",
+      "三档不限时包"
+    ],
+    "limitations": [
+      "59GB年包为所选档案口径，其他版本不同",
+      "IEPL说法未独立核实",
+      "具体兼容客户端未点名"
+    ],
+    "coupon": {
+      "code": "qq88",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "历史第三方截图索引：2026-08-11 15:50，MAI-TEST-BOT / 珠海联通5Gbps，62 个样本、3 个异常。非实时在线率。来源：https://jichanga.world/brands/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：120GB 至 1.5TB 月用量、低频备用（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/quanqiuyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 13,
+    "slug": "civet",
+    "mdId": "civet",
+    "name": "灵猫网络",
+    "displayName": "灵猫网络",
+    "englishName": "Civet",
+    "englishNameSource": "domain",
+    "aliases": [
+      "灵猫",
+      "灵猫机场"
+    ],
+    "tagline": "四平台统一客户端，历史公告曾暂停通用订阅",
+    "positioning": "小额年包、两档周期与一次性包",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://vip02.civetaff.com/#/?code=hYsychWj",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 25,
+      "text": "¥25（Small，150GB/月）",
+      "plan": "Small",
+      "traffic": "150GB/月"
+    },
+    "minYearly": {
+      "price": 85,
+      "text": "¥85",
+      "perMonth": 7.08,
+      "plan": "年付小包",
+      "traffic": "45GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "quarterly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "不限时Small",
+      "不限时Big"
+    ],
+    "priceNotes": [
+      "年包月重置说明在其他资料有缺口，购买前确认。"
+    ],
+    "network": {
+      "lineType": "IPLC 宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS 历史状态页样本。",
+      "clientsRaw": "Windows/macOS/Android/iOS 统一客户端；历史公告曾暂停通用订阅，需确认最新规则。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "official_client_only",
+        "note": "四平台统一客户端；历史公告曾暂停通用订阅，需确认最新规则。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "历史状态页出现VLESS样本。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "official_client_only",
+        "note": "历史公告曾暂停通用订阅。"
+      },
+      "v2rayN": {
+        "status": "official_client_only",
+        "note": "通用订阅曾暂停。"
+      },
+      "v2rayNG": {
+        "status": "official_client_only",
+        "note": "通用订阅曾暂停。"
+      },
+      "clash": {
+        "status": "official_client_only",
+        "note": "通用订阅曾暂停。"
+      },
+      "shadowrocket": {
+        "status": "official_client_only",
+        "note": "通用订阅曾暂停。"
+      },
+      "officialClient": {
+        "status": "official_client_only",
+        "note": "Windows/macOS/Android/iOS统一客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "统一客户端",
+      "macos": "统一客户端",
+      "android": "统一客户端",
+      "ios": "统一客户端",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备。",
+    "accountRules": "年包月重置说明存在缺口，购买前确认。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "年付小包¥85（45GB/月）",
+      "四平台统一客户端",
+      "Small/Big两档公开季付和年付"
+    ],
+    "limitations": [
+      "通用订阅曾暂停",
+      "年包流量重置说明有缺口",
+      "定制大流量¥999需客服约定"
+    ],
+    "coupon": {
+      "code": "lingmao",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "历史第三方截图索引：2026-08-11 18:45，MAI-TEST-BOT / 珠海联通5Gbps，54 个样本、5 个异常。非实时在线率。来源：https://jichanga.world/brands/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：45GB 轻量年包、150/300GB 周期用量或低频备用（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/lingmaoyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 14,
+    "slug": "flashleap",
+    "mdId": "flashleap",
+    "name": "闪跃",
+    "displayName": "闪跃 FlashLeap",
+    "englishName": "FlashLeap",
+    "englishNameSource": "md",
+    "aliases": [
+      "FlashLeap",
+      "闪跃机场"
+    ],
+    "tagline": "四平台官方客户端，Clash申请说法存在分歧",
+    "positioning": "轻量年付与四档月付",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://vip02.flashleapaff.com/#/?code=3davlewm",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 24,
+      "text": "¥24（闪动Flicker，150GB/月）",
+      "plan": "闪动Flicker",
+      "traffic": "150GB/月"
+    },
+    "minYearly": {
+      "price": 96,
+      "text": "¥96",
+      "perMonth": 8,
+      "plan": "闪跃年付版",
+      "traffic": "60GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "yearly"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [],
+    "priceNotes": [
+      "未查到一次性包可靠价格。"
+    ],
+    "network": {
+      "lineType": "IPLC 宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、美、新、马、日（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "公开资料称通用订阅，具体协议未知。",
+      "clientsRaw": "四平台官方客户端；Clash 有客服申请与仅官方客户端两种说法，以客服为准。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "公开资料称通用订阅，但具体协议未知，且Clash存在“客服申请”和“仅官方客户端”两种说法。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "具体协议未知。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "具体协议未知。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "资料说法不一，以客服为准。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "客服申请与仅官方客户端两种说法。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "officialClient": {
+        "status": "official_client_only",
+        "note": "四平台官方客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "官方客户端",
+      "macos": "官方客户端",
+      "android": "官方客户端",
+      "ios": "官方客户端",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "月付¥24起含150GB",
+      "四平台官方客户端",
+      "年付版¥96（60GB/月）"
+    ],
+    "limitations": [
+      "未查到一次性包可靠价格",
+      "具体协议未知",
+      "Clash可用性说法冲突"
+    ],
+    "coupon": {
+      "code": "shanyue",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方报告 2026-07-18 21:18 MiaoKo 4.7.0 / 珠海联通9Gbps / 32线程，49/50 节点取得有效速度。 来源：https://dengcloud.blog/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：150GB 至 1TB 月用量及轻量年包（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/shanyue/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 15,
+    "slug": "kuajie",
+    "mdId": "kuajie",
+    "name": "跨界云",
+    "displayName": "跨界云",
+    "englishName": "Kuajie",
+    "englishNameSource": "domain",
+    "aliases": [
+      "跨界",
+      "跨界云机场"
+    ],
+    "tagline": "公开教程列出v2rayN、Clash Verge Rev，依账户开放订阅",
+    "positioning": "大流量周期与两档年包",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://vip02.kuajieaff.com/#/?code=JwJ3erLP",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 20,
+      "text": "¥20（轻云Lite，120GB/月）",
+      "plan": "轻云Lite",
+      "traffic": "120GB/月"
+    },
+    "minYearly": {
+      "price": 96,
+      "text": "¥96",
+      "perMonth": 8,
+      "plan": "跨界年付版",
+      "traffic": "60GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "quarterly",
+      "semiannual",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "跨界不限时包"
+    ],
+    "priceNotes": [
+      "轻云季付 43 为历史特惠；另有资料称无不限时包，当前在售状态需核实。"
+    ],
+    "network": {
+      "lineType": "IPLC 宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、新、日、美（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS 后台样本。",
+      "clientsRaw": "公开教程列 Clash Verge Rev、v2rayN、Shadowrocket 等；依账户开放订阅。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "conditional_supported",
+        "note": "公开教程列出v2rayN等客户端；订阅依账户开放。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "后台出现VLESS样本，当前未确认。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "conditional_supported",
+        "note": "依账户开放订阅。"
+      },
+      "v2rayN": {
+        "status": "conditional_supported",
+        "note": "公开教程列出v2rayN；依账户开放订阅。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "资料未提及v2rayNG。"
+      },
+      "clash": {
+        "status": "conditional_supported",
+        "note": "公开教程列出Clash Verge Rev。"
+      },
+      "shadowrocket": {
+        "status": "conditional_supported",
+        "note": "公开教程列出Shadowrocket。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "资料未明确官方客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "v2rayN、Clash Verge Rev（公开教程）",
+      "macos": "Clash Verge Rev（公开教程）",
+      "android": null,
+      "ios": "Shadowrocket（公开教程）",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备。",
+    "accountRules": "订阅依账户开放，以账户中心为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "无界档1.8TB/月",
+      "公开教程覆盖多款第三方客户端",
+      "两档年付（60GB、100GB）"
+    ],
+    "limitations": [
+      "轻云季付43为历史特惠",
+      "不限时包在售状态存在冲突",
+      "订阅需依账户开放"
+    ],
+    "coupon": {
+      "code": "kuajie",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "第三方报告 2026-07-19 16:18 珠海联通 MiaoKo 批量测试，49/50 个节点取得有效速度。 来源：https://dengcloud.blog/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：120GB 至 1.8TB 月用量与轻量年包（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/kuajieyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 16,
+    "slug": "sogo",
+    "mdId": "sogo",
+    "name": "Sogo云",
+    "displayName": "Sogo云",
+    "englishName": "Sogo",
+    "englishNameSource": "md",
+    "aliases": [
+      "Sogo",
+      "Sogo云机场"
+    ],
+    "tagline": "¥15小包月付，VLESS为品牌宣传，订阅权限需确认",
+    "positioning": "小包与多档周期、总量包",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://jbvfh.sogotztz2.sbs/#/?code=N5RI4FQU",
+      "status": "paused",
+      "note": "2026-12-02 链接核验：域名可解析，但两次请求TLS握手失败（无法访问），跳转按钮暂停，待复核可达后恢复。"
+    },
+    "minMonthly": {
+      "price": 15,
+      "text": "¥15（小包月付版，60GB/月）",
+      "plan": "小包月付版",
+      "traffic": "60GB/月"
+    },
+    "minYearly": {
+      "price": 98,
+      "text": "¥98",
+      "perMonth": 8.17,
+      "plan": "小包年付版",
+      "traffic": "30GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "基础餐不限时版",
+      "优选餐不限时版",
+      "强化餐不限时版",
+      "至尊餐不限时版"
+    ],
+    "priceNotes": [
+      "年包另有 60GB，基础另有 150GB，优选另有 350GB 的历史口径；当前不能确定。"
+    ],
+    "network": {
+      "lineType": "IEPL 中转；另有 IPLC 宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、马、美等（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS 宣传。",
+      "clientsRaw": "平台客户端及通用订阅权限需向客服确认。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "VLESS为宣传说法；客户端与通用订阅权限需向客服确认。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "brand_claim",
+        "note": "品牌宣传VLESS，未独立确认。"
+      },
+      "otherProtocols": null,
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "通用订阅权限需向客服确认。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "平台客户端需向客服确认。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": null,
+      "macos": null,
+      "android": null,
+      "ios": null,
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "小包月付¥15（60GB/月）",
+      "四档不限时包覆盖100GB至1000GB",
+      "顶配版1000GB/月"
+    ],
+    "limitations": [
+      "小包年付仅30GB/月",
+      "多档存在历史容量口径冲突",
+      "客户端与订阅权限未确认"
+    ],
+    "coupon": {
+      "code": "SOGO10000",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "具体适用套餐、周期及叠加条件未确认，以结算页为准。"
+    },
+    "tests": [
+      "历史第三方截图索引：2026-08-11 18:57，MAI-TEST-BOT / 珠海联通5Gbps，62 个样本、4 个异常。非实时在线率。来源：https://jichanga.world/brands/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：轻量用户、120GB 至 1TB 月用量、低频备用（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/sogoyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 17,
+    "slug": "v2yun",
+    "mdId": "v2yun",
+    "name": "唯兔云",
+    "displayName": "唯兔云（V2云）",
+    "englishName": "V2Yun",
+    "englishNameSource": "md",
+    "aliases": [
+      "V2云",
+      "唯兔云机场"
+    ],
+    "tagline": "低价年包¥79.9；品牌名中的“V2”不代表V2Ray官方或兼容认证",
+    "positioning": "低价年包、灵活周期和总量包",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://fast.v2yunvipaff.com/#/?code=oRLBciX6",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 14.9,
+      "text": "¥14.9（节假日限时月付，100GB/月）",
+      "plan": "节假日限时月付",
+      "traffic": "100GB/月"
+    },
+    "minYearly": {
+      "price": 79.9,
+      "text": "¥79.9",
+      "perMonth": 6.66,
+      "plan": "年付优惠套餐",
+      "traffic": "45GB/月"
+    },
+    "historicalPriceFlags": [
+      "¥14.9 节假日限时月付为历史限时价格，不保证在售。"
+    ],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "永久不限时100GB",
+      "永久不限时200GB",
+      "永久不限时500GB"
+    ],
+    "priceNotes": [
+      "限时 ¥14.9 档在售未确认；超尊版另有 1TB 旧记录；另见历史季/半年/年价，勿与不同版本混用。"
+    ],
+    "network": {
+      "lineType": "IPLC/IEPL 与备用直连宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、台、日、新、美、马、德等（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "VLESS/SS 资料有不同版本。",
+      "clientsRaw": "公开资料称提供兼容客户端；实际订阅格式与当前政策以后台为准。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "品牌别名“V2云”与V2Ray/V2Fly项目无关；公开资料称提供兼容客户端，但订阅格式与政策以后台为准。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "VLESS/SS资料存在不同版本。"
+      },
+      "otherProtocols": "Shadowsocks（部分资料）",
+      "thirdPartySub": {
+        "status": "unconfirmed",
+        "note": "公开资料称提供兼容客户端；当前政策以后台为准。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "未点名具体客户端。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "未点名具体客户端。"
+      },
+      "clash": {
+        "status": "unconfirmed",
+        "note": "未点名具体客户端。"
+      },
+      "shadowrocket": {
+        "status": "unconfirmed",
+        "note": "未点名具体客户端。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "资料未明确官方客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": null,
+      "macos": null,
+      "android": null,
+      "ios": null,
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "年付优惠套餐¥79.9（45GB/月）",
+      "精通版¥19.9含150GB/月",
+      "三档永久不限时包"
+    ],
+    "limitations": [
+      "¥14.9为节假日限时价，不保证在售",
+      "超尊版另有1TB旧记录",
+      "协议资料存在不同版本"
+    ],
+    "coupon": {
+      "code": "rabbit",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "适用套餐及有效性以实际结算为准。"
+    },
+    "tests": [
+      "历史第三方截图索引：2026-08-11 13:55，MAI-TEST-BOT / 珠海联通5Gbps，53 个样本、0 个异常。非实时在线率。来源：https://jichanga.world/brands/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：低预算、150–500GB 月用量及备用（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/weituyun/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 18,
+    "slug": "u1s1",
+    "mdId": "u1s1",
+    "name": "U1S1",
+    "displayName": "U1S1（有一说一）",
+    "englishName": "U1S1",
+    "englishNameSource": "md",
+    "aliases": [
+      "有一说一",
+      "U1S1机场"
+    ],
+    "tagline": "公开教程列出v2rayN等客户端，需取得兼容订阅",
+    "positioning": "学生年包与多档周期",
+    "history": "资料未提供可核实的成立时间与运营主体信息。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://pkdj7.vipaff.cc/#/?code=BTu09GMB",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 20,
+      "text": "¥20（普通人真够了包，120GB/月）",
+      "plan": "普通人真够了包",
+      "traffic": "120GB/月"
+    },
+    "minYearly": {
+      "price": 96,
+      "text": "¥96",
+      "perMonth": 8,
+      "plan": "就是好用包",
+      "traffic": "60GB/月"
+    },
+    "historicalPriceFlags": [],
+    "billingCycles": [
+      "monthly",
+      "quarterly",
+      "semiannual",
+      "yearly"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [],
+    "priceNotes": [
+      "在售状态、重置细则、活动与付款金额需以购买页确认。"
+    ],
+    "network": {
+      "lineType": "BGP + IEPL 出口宣传（品牌说明/第三方记录，非独立线路验证）。",
+      "regions": "港、美、日、新、台、马、俄（历史/宣传覆盖，不是实时在线清单）。",
+      "nodes": null,
+      "protocolsRaw": "后台 VLESS；套餐 SS 宣传。",
+      "clientsRaw": "公开教程列 Clash Verge Rev、v2rayN、Shadowrocket 等；须取得兼容订阅。",
+      "devicesRaw": "公开套餐多数宣称不限设备或不限速；不视为实际速度、全套餐权益或 SLA 保证。定制/一次性包按各自限制。",
+      "supportRaw": "从账号中心或客服确认退款、试用及服务规则；未承诺响应时效。"
+    },
+    "nodeCount": null,
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "conditional_supported",
+        "note": "公开教程列出v2rayN等客户端，需取得兼容订阅。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "后台出现VLESS样本，当前未确认。"
+      },
+      "otherProtocols": "Shadowsocks（套餐宣传）",
+      "thirdPartySub": {
+        "status": "conditional_supported",
+        "note": "须取得兼容订阅。"
+      },
+      "v2rayN": {
+        "status": "conditional_supported",
+        "note": "公开教程列出v2rayN。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "资料未提及v2rayNG。"
+      },
+      "clash": {
+        "status": "conditional_supported",
+        "note": "公开教程列出Clash Verge Rev。"
+      },
+      "shadowrocket": {
+        "status": "conditional_supported",
+        "note": "公开教程列出Shadowrocket。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "资料未明确官方客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "v2rayN、Clash Verge Rev（公开教程）",
+      "macos": "Clash Verge Rev（公开教程）",
+      "android": null,
+      "ios": "Shadowrocket（公开教程）",
+      "linux": null
+    },
+    "devices": "公开套餐多数宣称不限设备。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "账号中心或客服；未承诺响应时效。",
+    "strengths": [
+      "月付¥20含120GB，公开季付和半年价格",
+      "我全都要包1.5TB/月",
+      "宣传地区含俄罗斯"
+    ],
+    "limitations": [
+      "无一次性包",
+      "定制包需客服约定",
+      "订阅格式需取得后确认"
+    ],
+    "coupon": {
+      "code": "U1S1",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "适用套餐及有效性以实际结算为准。"
+    },
+    "tests": [
+      "历史第三方截图索引：2026-08-11 22:33，MAI-TEST-BOT / 珠海联通5Gbps，62 个样本、4 个异常。非实时在线率。来源：https://jichanga.world/brands/",
+      "自有原始测速截图：本次未导入；下载、上传、延迟未测字段不填 0、不推算。历史记录不能当实时结果或跨品牌同条件排名。"
+    ],
+    "scenarios": [
+      "候选用户：60GB 年包、120GB 至 1.5TB 周期用量（依据套餐规格提出的选购建议，不是实测评价）。",
+      "选购：先核对客户端、流量及周期；预算不确定时优先短周期体验，不承诺流媒体/AI 解锁、低延迟或长期稳定。"
+    ],
+    "sources": [
+      "https://jichangrizhi.blog/airports/u1s1/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 19,
+    "slug": "lightspeed",
+    "mdId": "lightspeed",
+    "name": "光速云",
+    "displayName": "光速云 LightSpeed",
+    "englishName": "LightSpeed",
+    "englishNameSource": "md",
+    "aliases": [
+      "LightSpeed",
+      "光速云机场"
+    ],
+    "tagline": "公开记录支持Clash、Shadowrocket订阅导入；支持Clash不等于支持V2Ray",
+    "positioning": "轻量年付、多档月付及一次性流量包的综合网络代理服务；2020 年运营为品牌资料说法，未独立核实。",
+    "history": "品牌资料称2020年运营，未独立核实。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://mdlky.gsyaff.com/#/?code=F7n0RNQb",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 25,
+      "text": "¥25（极速版，168GB/月；历史另有更低价）",
+      "plan": "极速版",
+      "traffic": "168GB/月"
+    },
+    "minYearly": {
+      "price": 99,
+      "text": "¥99（另有¥90记录）",
+      "perMonth": 8.25,
+      "plan": "轻量版",
+      "traffic": "69GB/月（另有59GB记录）"
+    },
+    "historicalPriceFlags": [
+      "另有 ¥17/月(110GB)、¥23/月(148GB)、¥90/年(59GB) 等历史档案，不与主参考档合并。"
+    ],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "147流量包"
+    ],
+    "priceNotes": [
+      "其他历史档案另列 ¥17/月110GB、¥23/月148GB、¥90/年59GB（折合¥7.50/月）及 ¥680/1TB 一次性包；不同来源的流光/量子/无界流量或价格亦有差异。不可合并为同一时点在售套餐，不直接以最低历史价格作购买承诺。",
+      "长周期折扣与优惠码能否叠加、退款限制：下单前核对；不推算未经确认的折后价。"
+    ],
+    "network": {
+      "lineType": "公开资料宣称 IEPL/IPLC，亦有隧道中转说法，物理线路未验证。",
+      "regions": null,
+      "nodes": "历史档案标注香港20、台湾5、日本10、新加坡10、美国10、马来西亚2，英法德、土耳其、泰国、巴西各至少1；另有69个节点口径，非实时数量，不将分区数据强行加总为69。",
+      "protocolsRaw": "历史样本出现 VLESS、Shadowsocks、AnyTLS；当前订阅权限需确认。",
+      "clientsRaw": "公开记录自研客户端、Clash、Shadowrocket 订阅导入；具体系统、设备限制、支付方式及售后以客服/结算页面为准。部分档案称不支持退款。",
+      "devicesRaw": null,
+      "supportRaw": null
+    },
+    "nodeCount": "历史档案标注香港20、台湾5、日本10、新加坡10、美国10、马来西亚2，英法德、土耳其、泰国、巴西各至少1；另有69个节点口径，非实时数量，不将分区数据强行加总为69。",
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "公开记录为Clash、Shadowrocket导入，未见v2rayN/v2rayNG资料；Clash兼容不能推出V2Ray客户端兼容。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "historical_sample",
+        "note": "历史样本出现VLESS、Shadowsocks、AnyTLS；当前订阅权限需确认。"
+      },
+      "otherProtocols": "Shadowsocks、AnyTLS（历史样本）",
+      "thirdPartySub": {
+        "status": "conditional_supported",
+        "note": "公开记录可订阅导入Clash、Shadowrocket；当前权限需确认。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "conditional_supported",
+        "note": "公开记录支持Clash订阅导入。"
+      },
+      "shadowrocket": {
+        "status": "conditional_supported",
+        "note": "公开记录支持Shadowrocket订阅导入。"
+      },
+      "officialClient": {
+        "status": "conditional_supported",
+        "note": "公开记录有自研客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": "自研客户端（系统范围未确认）",
+      "macos": null,
+      "android": null,
+      "ios": "Shadowrocket（公开记录）",
+      "linux": null
+    },
+    "devices": "具体系统与设备限制以客服/结算页为准。",
+    "accountRules": "部分档案称不支持退款，下单前确认。",
+    "payment": null,
+    "support": "客服；未承诺响应时效。",
+    "strengths": [
+      "极速版¥25含168GB/月",
+      "历史节点覆盖地区较多（含土耳其、巴西）",
+      "公开记录可导入Clash/Shadowrocket"
+    ],
+    "limitations": [
+      "存在多个历史价格版本，不能合并",
+      "部分档案称不支持退款",
+      "V2Ray客户端兼容性无资料"
+    ],
+    "coupon": {
+      "code": "AMM",
+      "discount": 0.8,
+      "discountStatus": "user_confirmed",
+      "scope": "历史资料称部分年付及特价包不参与；以结算为准。"
+    },
+    "tests": [
+      "第三方报告：2026-08-11 14:32，MAI-TEST-BOT / 联通5Gbps，平均下载约481Mbps、RTT约80ms（机场V报告）。原始截图未导入，非本站实测，不能视为当前速度或长期稳定性。"
+    ],
+    "scenarios": [
+      "低用量可比较轻量年包；日常较大用量可比较极速、流光档；低频备用可比较按量包。先短周期验证自身网络表现，不保证特定服务解锁。"
+    ],
+    "sources": [
+      "https://aiwangluounk.my/brands/guangsuyun/",
+      "https://jichangv.world/jichang/guangsuyun/",
+      "https://jichangwenda.org/compare/guangsu-vs-xingdaomeng/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  },
+  {
+    "order": 20,
+    "slug": "stardream",
+    "mdId": "stardream",
+    "name": "星岛梦",
+    "displayName": "星岛梦 StarDream",
+    "englishName": "StarDream",
+    "englishNameSource": "md",
+    "aliases": [
+      "StarDream",
+      "XingDaoMeng",
+      "XDM"
+    ],
+    "tagline": "第三方客服记录VLESS + AnyTLS，通用订阅需向客服获取",
+    "positioning": "以专线为卖点，提供轻量年付、大流量月付及一次性流量包；公开资料称2020年运营，未独立验证。",
+    "history": "公开资料称2020年运营，未独立验证。",
+    "officialSite": {
+      "url": null,
+      "status": "unknown",
+      "note": "独立官方域名未确认。"
+    },
+    "affiliate": {
+      "url": "https://vip05.xdmaffvip.com/#/?code=8OfXD5OF",
+      "status": "active",
+      "note": "用户指定推广入口；不等同于官方网站。"
+    },
+    "minMonthly": {
+      "price": 25,
+      "text": "¥25（超量150G，150GB/月；另有双专线低价记录）",
+      "plan": "超量150G",
+      "traffic": "150GB/月"
+    },
+    "minYearly": {
+      "price": 96,
+      "text": "¥96",
+      "perMonth": 8,
+      "plan": "贴心小包",
+      "traffic": "60GB/月"
+    },
+    "historicalPriceFlags": [
+      "另有双专线 ¥16/月(100GB)、¥32/月(240GB) 记录，未确认是否同时在售。"
+    ],
+    "billingCycles": [
+      "monthly",
+      "yearly",
+      "oneTime"
+    ],
+    "resetRule": "周期套餐按月额度列示；具体重置日与结转规则以账户中心为准（资料未统一说明）。",
+    "oneTimePlans": [
+      "不限时100",
+      "不限时300",
+      "不限时1TB档"
+    ],
+    "priceNotes": [
+      "其他公开资料另列双专线档 ¥16/月100GB、¥32/月240GB，未确认是否与上表同时在售。不限时1TB档实际额度存在冲突；周期优惠与优惠码不能默认叠加。"
+    ],
+    "network": {
+      "lineType": "公开资料宣称企业级 IPLC/IEPL 内网专线，未独立验证；双专线名称不证明独立容灾能力。",
+      "regions": null,
+      "nodes": "历史资料称71个、10地区：香港20，美国、日本、台湾、新加坡各10，马来西亚5，英国、德国各2，土耳其、泰国各1；另有70个订阅样本，非实时数量。",
+      "protocolsRaw": "第三方客服记录 VLESS + AnyTLS，旧资料另列 Trojan/SS；以实际订阅为准。",
+      "clientsRaw": "公开记录支持通用订阅、Clash/Shadowrocket 等，复制入口可能需向客服获取；设备不限为公开宣传，实际限制、支付、试用、退款请核对购买页面。",
+      "devicesRaw": null,
+      "supportRaw": null
+    },
+    "nodeCount": "历史资料称71个、10地区：香港20，美国、日本、台湾、新加坡各10，马来西亚5，英国、德国各2，土耳其、泰国各1；另有70个订阅样本，非实时数量。",
+    "nodeMultiplier": null,
+    "compat": {
+      "v2ray": {
+        "status": "unconfirmed",
+        "note": "公开记录支持通用订阅及Clash/Shadowrocket，但未见v2rayN/v2rayNG资料；AnyTLS需客户端内核支持。"
+      },
+      "vmess": {
+        "status": "unconfirmed",
+        "evidence": "none",
+        "note": "资料未出现VMess记录。"
+      },
+      "vless": {
+        "status": "unconfirmed",
+        "evidence": "third_party_record",
+        "note": "第三方客服记录VLESS + AnyTLS，以实际订阅为准。"
+      },
+      "otherProtocols": "AnyTLS（第三方记录）；Trojan、SS（旧资料）",
+      "thirdPartySub": {
+        "status": "conditional_supported",
+        "note": "公开记录支持通用订阅，复制入口可能需向客服获取。"
+      },
+      "v2rayN": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "v2rayNG": {
+        "status": "unconfirmed",
+        "note": "无资料。"
+      },
+      "clash": {
+        "status": "conditional_supported",
+        "note": "公开记录支持Clash订阅。"
+      },
+      "shadowrocket": {
+        "status": "conditional_supported",
+        "note": "公开记录支持Shadowrocket订阅。"
+      },
+      "officialClient": {
+        "status": "unconfirmed",
+        "note": "资料未明确官方客户端。"
+      },
+      "planDiff": null,
+      "userPolicyDiff": null
+    },
+    "clients": {
+      "windows": null,
+      "macos": null,
+      "android": null,
+      "ios": "Shadowrocket（公开记录）",
+      "linux": null
+    },
+    "devices": "设备不限为公开宣传，实际限制请核对购买页面。",
+    "accountRules": "以服务条款及账户中心说明为准。",
+    "payment": null,
+    "support": "客服；未承诺响应时效。",
+    "strengths": [
+      "贴心小包年付¥96（60GB/月）",
+      "旗舰1T月付¥130",
+      "历史资料节点覆盖10个地区"
+    ],
+    "limitations": [
+      "优惠码折扣比例未确认",
+      "不限时1TB档额度存在冲突",
+      "双专线低价档是否在售未确认"
+    ],
+    "coupon": {
+      "code": "nmw888",
+      "discount": null,
+      "discountStatus": "unconfirmed",
+      "scope": "用户指定优惠码；折扣比例未确认（公开资料称新人9折，未验券），不套用8折。周期优惠与优惠码不能默认叠加。"
+    },
+    "tests": [
+      "第三方报告：2026-08-11 01:48，MAI-TEST-BOT / 联通5Gbps，平均下载约345Mbps、RTT约113ms（机场V报告）。无自有原图，非本站实测，不保证当前网络性能。"
+    ],
+    "scenarios": [
+      "低频用户比较60GB年付档；日常用户比较150GB月付；较高流量需求比较300GB至1TB档；备用需求比较一次性包。先验证实际线路及订阅权限再考虑长期付费。"
+    ],
+    "sources": [
+      "https://jichangv.world/jichang/xingdaomeng/",
+      "https://jichangtan.com/airports/xingdaomeng/",
+      "https://jichangfangyuan.co/liang/xingdaomeng/",
+      "https://jichangy.pro/scenes/budget/",
+      "https://www.jichangtuijian.rest/airport/stardream/"
+    ],
+    "checkedDate": "2026-12-01",
+    "dataVersion": "md-2026-12-01"
+  }
+]

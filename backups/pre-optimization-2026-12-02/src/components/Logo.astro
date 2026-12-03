@@ -1,0 +1,11 @@
+---
+interface Props { size?: number }
+const { size = 32 } = Astro.props;
+---
+<svg class="logo" width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect width="32" height="32" rx="8" fill="#142338" stroke="#263D54" />
+  <path d="M8 10 L16 23 L24 10" fill="none" stroke="#44CCBD" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="8" cy="10" r="2.6" fill="#2563EB" />
+  <circle cx="24" cy="10" r="2.6" fill="#8B7CF6" />
+  <circle cx="16" cy="23" r="2.6" fill="#44CCBD" />
+</svg>

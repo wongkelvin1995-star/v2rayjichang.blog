@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { brands, couponLabel, yuan } from '../utils/site';
+---
+<BaseLayout title="V2Ray机场优惠码中心：20家优惠码、折扣与适用范围" description="V2Ray机场优惠码与折扣中心：汇总20家机场优惠码，19家为用户确认的8折，星岛梦折扣比例未确认；逐一说明适用套餐范围、不适用档位与一键复制。" crumbs={[{ name: '优惠码中心', href: '/coupons/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场优惠码中心</h1>
+      <div class="notice" style="max-width:900px">前 19 家优惠码由用户确认为 <strong>8折</strong>；星岛梦 nmw888 为用户指定码，<strong>折扣比例未确认</strong>（公开资料称新人9折，未验券），本站不套用8折。本站未独立验券，所有优惠适用范围以实际结算页为准；优惠码不保证适用于年付、一次性包或特价档。</div>
+      <div class="table-wrap" style="margin-top:20px">
+        <table>
+          <caption>“示例折后价”只对品牌最低月付档做 ×0.8 演示，且仅在折扣已确认时显示；实际是否适用请在结算页确认。</caption>
+          <thead><tr><th>品牌</th><th>优惠码</th><th>折扣</th><th>适用范围说明</th><th class="num">示例折后价</th><th>复制</th></tr></thead>
+          <tbody>
+            {brands.map((b) => (
+              <tr>
+                <td class="nowrap"><a href={`/brands/${b.slug}/#coupon`}>{b.name}</a></td>
+                <td><code>{b.coupon.code}</code></td>
+                <td class="nowrap">{couponLabel(b)}</td>
+                <td class="small">{b.coupon.scope}</td>
+                <td class="num">{b.coupon.discount && !b.historicalPriceFlags.some((f) => f.includes('限时')) ? `${yuan(Math.round(b.minMonthly.price! * b.coupon.discount * 100) / 100)}（月付标价${yuan(b.minMonthly.price)}）` : '—'}</td>
+                <td><button class="btn btn-sm" type="button" data-copy={b.coupon.code} aria-label={`复制${b.name}优惠码`}>复制</button></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <h2 style="margin-top:32px">使用优惠码的注意事项</h2>
+      <ul>
+        <li>优惠码和推广邀请码不同：邀请码包含在注册链接里，优惠码在结算页手动填写。</li>
+        <li>大佬云 ¥15、唯兔云 ¥14.9 为历史限时价，是否可再叠加优惠码未确认，示例中不计算。</li>
+        <li>长周期折扣与优惠码能否叠加因品牌而异，资料未统一说明。</li>
+        <li>折后价请以结算页最终金额为准；本站不对优惠失效承担责任。</li>
+      </ul>
+      <p class="muted small">预算计算请用 <a href="/tools/pricing-calculator/">套餐计算器</a>（只对已确认8折的品牌应用折扣）。</p>
+    </div>
+  </section>
+</BaseLayout>

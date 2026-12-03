@@ -1,0 +1,95 @@
+---
+// 开发者文档式布局：左侧栏目导航 + 正文 + 右侧目录
+import BaseLayout, { type Crumb } from './BaseLayout.astro';
+import FaqList from '../components/FaqList.astro';
+import type { MarkdownHeading } from 'astro';
+import type { DocFm } from '../utils/content';
+import { SITE, abs } from '../utils/site';
+
+interface NavItem { href: string; label: string }
+interface Props {
+  fm: DocFm;
+  headings: MarkdownHeading[];
+  section: { name: string; href: string };
+  nav: NavItem[];
+  extraNav?: { title: string; items: NavItem[] };
+  schemaType?: 'TechArticle' | 'Article';
+  crumbs?: Crumb[];
+  extraSchema?: Record<string, unknown>[];
+}
+const { fm, headings, section, nav, extraNav, schemaType = 'TechArticle', crumbs: crumbsProp, extraSchema = [] } = Astro.props;
+const path = Astro.url.pathname;
+const crumbs: Crumb[] = crumbsProp ?? [section, { name: fm.navLabel ?? fm.h1, href: path }];
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const schema: Record<string, unknown>[] = [{
+  '@context': 'https://schema.org',
+  '@type': schemaType,
+  headline: fm.h1,
+  description: fm.description,
+  inLanguage: 'zh-CN',
+  datePublished: fm.checkedDate,
+  ...(fm.primaryKeyword ? { keywords: [fm.primaryKeyword, ...(fm.secondaryKeywords ?? [])].join(', ') } : {}),
+  dateModified: fm.updated,
+  author: { '@type': 'Person', name: SITE.author, url: abs('/about/') },
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  mainEntityOfPage: abs(path),
+  isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.url },
+}, ...extraSchema];
+if (fm.faq?.length) {
+  schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fm.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+}
+---
+<BaseLayout title={fm.title} description={fm.description} crumbs={crumbs} schema={schema} ogType="article" published={fm.checkedDate} updated={fm.updated}>
+  <div class="wrap doc">
+    <aside class="doc-side" aria-label={`${section.name}导航`}>
+      <details open>
+        <summary class="muted small" style="cursor:pointer;margin-bottom:8px">{section.name}目录</summary>
+        <h2>{section.name}</h2>
+        <ul>
+          <li><a href={section.href} aria-current={path === section.href ? 'page' : undefined}>总览</a></li>
+          {nav.map((n) => <li><a href={n.href} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>)}
+        </ul>
+        {extraNav && (
+          <>
+            <h2>{extraNav.title}</h2>
+            <ul>{extraNav.items.map((n) => <li><a href={n.href}>{n.label}</a></li>)}</ul>
+          </>
+        )}
+      </details>
+    </aside>
+    <article class="prose" style="min-width:0">
+      <h1>{fm.h1}</h1>
+      <p class="meta-line">
+        <span>作者：<a href="/about/">{SITE.author}</a></span>
+        <span>资料核查：<time datetime={fm.checkedDate}>{fm.checkedDate}</time></span>
+        <span>更新：<time datetime={fm.updated}>{fm.updated}</time></span>
+      </p>
+      <slot name="before" />
+      <slot />
+      <slot name="after" />
+      {fm.references && fm.references.length > 0 && (
+        <section aria-labelledby="refs">
+          <h2 id="refs">参考资料与核查说明</h2>
+          <ul>
+            {fm.references.map((r) => <li><a href={r.url} rel="noopener" target="_blank">{r.title}</a>{r.note && <span class="muted small"> — {r.note}</span>}</li>)}
+          </ul>
+          <p class="muted small">参考资料核查日期：{fm.checkedDate}。开源项目会持续更新，版本、协议支持与下载方式请以对应官方仓库为准。本站与上述项目无官方关系。</p>
+        </section>
+      )}
+      {fm.faq && fm.faq.length > 0 && (
+        <section aria-labelledby="faq">
+          <h2 id="faq">常见问题</h2>
+          <FaqList items={fm.faq} />
+        </section>
+      )}
+    </article>
+    <nav class="doc-toc" aria-label="本页目录">
+      <h2>本页目录</h2>
+      <ul>
+        {toc.map((h) => <li class={`d${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>)}
+        {fm.references?.length ? <li class="d2"><a href="#refs">参考资料</a></li> : null}
+        {fm.faq?.length ? <li class="d2"><a href="#faq">常见问题</a></li> : null}
+      </ul>
+    </nav>
+  </div>
+</BaseLayout>

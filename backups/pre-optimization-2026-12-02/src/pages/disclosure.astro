@@ -1,0 +1,21 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { brands } from '../utils/site';
+---
+<PageLayout title="推广关系声明：商业链接、佣金与编辑独立性说明" description="V2RAY机场推荐的商业推广关系声明：说明本站推广链接的使用方式、rel=sponsored标注、佣金关系、编辑推荐顺序的来源，以及暂停的推广入口与资料来源说明。" h1="推广关系声明" path="/disclosure/" name="推广关系声明">
+  <p>本站与列出的部分或全部机场品牌存在商业推广关系。通过本站“注册入口”按钮访问品牌并完成购买，本站可能获得佣金。这不会增加你的购买价格。</p>
+  <h2>链接标注</h2>
+  <ul>
+    <li>所有推广链接使用 <code>rel="sponsored nofollow noopener noreferrer"</code>，并在新窗口打开；</li>
+    <li>推广入口不等同于品牌官方网站，本站不会把未核验的推广域名称为官网；</li>
+    <li>文章正文不放推广链接，品牌提及统一链接到本站资料页。</li>
+  </ul>
+  <h2>编辑推荐与商业关系</h2>
+  <p>编辑展示顺序（灵动云第一）由站长指定，受商业合作影响，<strong>不是客观测速排名，也不是V2Ray兼容性排名</strong>。兼容性状态独立依据资料判定，商业关系不会让未确认的品牌被标为“支持”。</p>
+  <h2>暂停的推广入口</h2>
+  <ul>
+    {brands.filter((b) => b.affiliate.status === 'paused').map((b) => <li><strong>{b.name}</strong>：{b.affiliate.note}</li>)}
+  </ul>
+  <h2>资料来源说明</h2>
+  <p>品牌价格与网络资料主要来自第三方公开档案站点（如各品牌资料页列出的来源），这些站点可能存在相互转载或与机场推广相关的关系，本站不将其视为独立验证，也不视为官方实时数据。优惠码折扣由站长确认，本站未独立验券。</p>
+</PageLayout>

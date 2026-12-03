@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+import { brands } from '../../utils/site';
+const self = '/tools/permission-lookup/';
+---
+<BaseLayout title="机场第三方订阅权限查询：按品牌查看订阅导入规则" description="机场第三方订阅权限查询工具：选择品牌，查看本站已发布的第三方订阅导入规则，包括适用套餐、条件、是否需要联系客服与核查日期；没有发布记录的品牌以品牌账户中心与客服说明为准。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '第三方订阅权限查询', href: self }]}>
+  <ToolData only={['brands']} />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Subscription Permission Lookup</span>
+      <h1>第三方订阅权限查询</h1>
+      <p class="muted" style="max-width:860px">“第三方订阅权限”指机场是否允许把订阅导入 v2rayN、v2rayNG、Clash 系或 Shadowrocket 等非官方客户端。它和客户端支持哪些协议是两件事：客户端支持某协议，不代表机场向你的套餐开放第三方订阅。本页只显示本站已发布的权限记录。</p>
+      <form class="card" id="pl-form" style="margin:16px 0" onsubmit="return false">
+        <div class="form-grid">
+          <label class="field">选择品牌
+            <select id="pl-brand">{brands.map((b, i) => <option value={b.slug} selected={i === 0}>{String(b.order).padStart(2, '0')} {b.displayName}</option>)}</select>
+          </label>
+        </div>
+      </form>
+      <div id="pl-out" aria-live="polite"></div>
+      <p class="muted small" style="margin-top:16px">协议与客户端的完整资料以 <a href="/compatibility/">兼容性查询中心</a> 公布的核查结果为准。拿到订阅后，可用 <a href="/tools/format-checker/">订阅格式检测</a> 判断格式，再用 <a href="/tools/client-matcher/">客户端匹配</a> 选择客户端。导入步骤见 <a href="/guides/import/">订阅导入指南</a>。</p>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, esc, permBadge } from '../../scripts/tooldata';
+  const { brands, meta } = loadData();
+  const sel = document.getElementById('pl-brand') as HTMLSelectElement;
+  const q = new URLSearchParams(location.search).get('b');
+  if (q && brands.some((b) => b.slug === q)) sel.value = q;
+
+  function run(push = false) {
+    const b = brands.find((x) => x.slug === sel.value);
+    const out = document.getElementById('pl-out')!;
+    if (!b) { out.innerHTML = ''; return; }
+    if (push) history.replaceState(null, '', `?b=${encodeURIComponent(b.slug)}`);
+    const link = `<a href="/brands/${esc(b.slug)}/">${esc(b.displayName)} 品牌资料</a>`;
+    if (!b.perms.length) {
+      out.innerHTML = `<div class="card"><p class="mb0">本站没有发布该品牌的第三方订阅权限记录，请以品牌账户中心与客服说明为准。</p><p class="small mb0" style="margin-top:8px">查看 ${link}。</p></div>`;
+      return;
+    }
+    out.innerHTML = `<div class="grid grid-2">${b.perms.map((p) => `
+      <div class="card">
+        <div class="row" style="justify-content:space-between;gap:8px;flex-wrap:wrap"><strong>${esc(p.scopeLabel ?? p.scope.join('、'))}</strong>${permBadge(meta, p.permission)}</div>
+        <ul class="small" style="margin:10px 0 0;padding-left:1.2em">${p.conditions.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
+        <p class="xs muted mb0" style="margin-top:10px">${p.requiresSupport === true ? '需要联系客服领取' : p.requiresSupport === false ? '无需联系客服' : ''}${p.verifiedAt ? ` · 核查日期 ${esc(p.verifiedAt)}` : ''}</p>
+      </div>`).join('')}</div><p class="small" style="margin-top:12px">${link}</p>`;
+  }
+  sel.addEventListener('change', () => run(true));
+  run();
+</script>

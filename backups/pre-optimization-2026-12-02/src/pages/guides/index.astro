@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { guides } from '../../utils/content';
+---
+<BaseLayout title="V2Ray机场选购指南合集：新手、网络、预算与安全" description="V2Ray机场选购指南合集：新手入门、网络质量判断、预算选择、使用安全与2027年度选购框架，帮助在购买前核对协议、客户端、订阅与价格资料。" crumbs={[{ name: '选购指南', href: '/guides/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场选购指南</h1>
+      <p class="muted" style="max-width:820px">指南栏目回答“怎么判断、怎么核对”的问题，所有品牌事实来自本站资料库。订阅格式相关内容见 <a href="/subscriptions/">订阅知识中心</a>。</p>
+      <div class="grid grid-3" style="margin-top:20px">
+        {guides.map((g) => (
+          <a class="card link-card" href={`/guides/${g.slug}/`}>
+            <div class="kicker">{g.frontmatter.navLabel}</div>
+            <h2 style="font-size:20px">{g.frontmatter.h1}</h2>
+            <p class="muted small mb0">{g.frontmatter.description}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

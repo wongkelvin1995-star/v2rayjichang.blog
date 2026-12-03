@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/V2RayBrandIntelligenceCard.astro';
+import { brands, SITE, abs } from '../../utils/site';
+const schema = [{
+  '@context': 'https://schema.org', '@type': 'ItemList', name: '20家机场品牌资料库',
+  itemListOrder: 'https://schema.org/ItemListOrderAscending', numberOfItems: brands.length,
+  itemListElement: brands.map((b) => ({ '@type': 'ListItem', position: b.order, name: b.displayName, url: abs(`/brands/${b.slug}/`) })),
+}];
+---
+<BaseLayout title="20家V2Ray机场品牌大全：资料库与兼容性状态" description="V2Ray机场品牌大全：收录20家机场的套餐价格、V2Ray兼容性、VMess与VLESS记录、第三方订阅政策和优惠码，按统一编辑顺序排列，每家附独立资料页与来源说明。" crumbs={[{ name: '品牌大全', href: '/brands/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场品牌大全 · 20家资料库</h1>
+      <p class="muted" style="max-width:820px">本页收录严格限定的20家机场品牌，排列顺序与首页、编辑推荐榜一致（灵动云固定第一）。该顺序是编辑展示顺序，不是测速排名，也不是V2Ray兼容性排名；兼容性请用 <a href="/compatibility/">兼容性查询</a> 独立筛选。资料核实日期 {SITE.checkedDate}。</p>
+      <div class="table-wrap" style="margin:20px 0 28px">
+        <table>
+          <caption>品牌目录：编号、名称、独立资料页。</caption>
+          <thead><tr><th>编号</th><th>品牌</th><th>英文/别名</th><th>资料页</th></tr></thead>
+          <tbody>
+            {brands.map((b) => (
+              <tr><td class="num">{String(b.order).padStart(2, '0')}</td><td class="nowrap"><strong>{b.displayName}</strong></td><td>{[b.englishName, ...b.aliases].join(' · ')}</td><td><a href={`/brands/${b.slug}/`}>/brands/{b.slug}/</a></td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <h2>品牌资料卡片</h2>
+      <div class="brand-grid">{brands.map((b) => <Card brand={b} />)}</div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,922 @@
+{
+  "lingdongyun": {
+    "name": "灵动云",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "破晓、凌霄套餐可经客服领取第三方订阅配置，但配置格式与适用的V2Ray客户端需在领取时向客服确认；不能据此推断全部V2Ray客户端可用。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "后台出现过VLESS样本，当前套餐协议未确认。"
+    },
+    "otherProtocols": "Shadowsocks（套餐说明）",
+    "thirdPartySub": {
+      "status": "conditional_supported",
+      "note": "用户已确认：符合条件的破晓、凌霄套餐可联系客服领取第三方订阅配置；其他套餐以官方客户端及当前政策为准。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "需在领取第三方配置时确认格式。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "需在领取第三方配置时确认格式。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "需在领取第三方配置时确认格式。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "需在领取第三方配置时确认格式。"
+    },
+    "officialClient": {
+      "status": "official_client_only",
+      "note": "拂风、驭浪、穿云等非破晓/凌霄套餐以官方客户端为主要入口。"
+    },
+    "planDiff": "破晓（700GB/月）与凌霄（1.5TB/月）可申请第三方订阅配置；拂风、驭浪、年付穿云、一次性包及定制档以官方客户端为准。",
+    "userPolicyDiff": null,
+    "protocolsRaw": "SS 套餐说明；后台 VLESS 样本。",
+    "clientsRaw": "Windows/macOS/Android 官方客户端；iOS Nextin 以客服指引为准；第三方订阅仅破晓、凌霄联系客户服务申请，其他档使用官方客户端。"
+  },
+  "twilight": {
+    "name": "暮光加速",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "公开资料未确认通用订阅规则，无法判断V2Ray客户端兼容性。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VLESS记录。"
+    },
+    "otherProtocols": "Shadowsocks（常规月档资料）",
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "公开资料未确认通用订阅规则，需从账户中心或客服确认。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "第三方测试记录使用Windows品牌客户端；各平台专属下载未确认。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "常规月档 SS。",
+    "clientsRaw": "公开资料未确认通用订阅规则及各平台专属下载；从账户中心或客服确认。"
+  },
+  "breezenet": {
+    "name": "微风网络",
+    "v2ray": {
+      "status": "conditional_supported",
+      "note": "公开教程列出v2rayN等兼容客户端；实际订阅格式与开放状态需在账户中确认。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "历史后台出现VLESS样本，当前未确认。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "conditional_supported",
+      "note": "公开教程涉及第三方客户端导入；开放状态以账户为准。"
+    },
+    "v2rayN": {
+      "status": "conditional_supported",
+      "note": "公开教程列出v2rayN；需取得兼容订阅。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "资料未提及v2rayNG。"
+    },
+    "clash": {
+      "status": "conditional_supported",
+      "note": "公开教程列出Clash Verge Rev；需取得兼容订阅。"
+    },
+    "shadowrocket": {
+      "status": "conditional_supported",
+      "note": "公开教程列出Shadowrocket；需取得兼容订阅。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "第三方测试记录使用Windows品牌客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "VLESS 历史后台样本。",
+    "clientsRaw": "公开教程列出 Clash Verge Rev、v2rayN、Shadowrocket 等兼容客户端；实际订阅格式与开放状态须确认。"
+  },
+  "flycat": {
+    "name": "飞猫云",
+    "v2ray": {
+      "status": "official_client_only",
+      "note": "公开公告曾暂停第三方订阅，以官方客户端为主；恢复与否以最新公告为准。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "后台出现VLESS样本，当前未确认。"
+    },
+    "otherProtocols": "SS、Trojan（宣传）",
+    "thirdPartySub": {
+      "status": "official_client_only",
+      "note": "公开公告曾暂停第三方订阅。"
+    },
+    "v2rayN": {
+      "status": "official_client_only",
+      "note": "第三方订阅曾暂停，暂不按v2rayN兼容处理。"
+    },
+    "v2rayNG": {
+      "status": "official_client_only",
+      "note": "第三方订阅曾暂停。"
+    },
+    "clash": {
+      "status": "official_client_only",
+      "note": "第三方订阅曾暂停。"
+    },
+    "shadowrocket": {
+      "status": "official_client_only",
+      "note": "第三方订阅曾暂停。"
+    },
+    "officialClient": {
+      "status": "official_client_only",
+      "note": "Windows/macOS/Android/iOS按官方知识库安装。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "VLESS 后台样本；宣传另列 SS/Trojan。",
+    "clientsRaw": "公开公告曾暂停第三方订阅；Windows/macOS/Android/iOS 按官方知识库安装。"
+  },
+  "dalaoyun": {
+    "name": "大佬云",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "公开报告曾支持第三方订阅，当前状态以客服为准。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "后台出现VLESS样本，当前未确认。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "公开报告曾支持第三方订阅；当前以客服为准。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无当前资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无当前资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "无当前资料。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无当前资料。"
+    },
+    "officialClient": {
+      "status": "official_client_only",
+      "note": "Windows/macOS/Android专属客户端；iOS使用Nextin。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "VLESS 后台样本。",
+    "clientsRaw": "Windows/macOS/Android 专属客户端；iOS Nextin（历史识别码 dly）；公开报告曾支持第三方订阅，当前以客服为准。"
+  },
+  "flyv": {
+    "name": "FLYV",
+    "v2ray": {
+      "status": "official_client_only",
+      "note": "品牌资料主推官方客户端，通用订阅未确认。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "未确认统一协议。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "未确认统一协议。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "通用订阅未确认。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "officialClient": {
+      "status": "official_client_only",
+      "note": "品牌资料列Windows/macOS/Android/iOS教程，主推官方客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "未确认统一协议。",
+    "clientsRaw": "品牌资料列 Windows/macOS/Android/iOS 教程，主推官方客户端；通用订阅未确认。"
+  },
+  "wavenet": {
+    "name": "浪网",
+    "v2ray": {
+      "status": "conditional_supported",
+      "note": "品牌资料提到Android端使用v2rayNG；通用订阅格式未确认，需以账户为准。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VLESS记录。"
+    },
+    "otherProtocols": "Shadowsocks（宣传）",
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "通用订阅未确认。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "conditional_supported",
+      "note": "Android资料提到v2rayNG；导入方式需在账户确认。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "officialClient": {
+      "status": "conditional_supported",
+      "note": "Windows/macOS有客户端；iOS资料提Nextin。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "SS 宣传。",
+    "clientsRaw": "Windows/macOS 客户端；Android 资料提 v2rayNG、iOS 提 Nextin；通用订阅未确认。"
+  },
+  "invisible": {
+    "name": "隐形人",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "未确认通用订阅，无法判断V2Ray客户端兼容性。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "未确认统一协议。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "未确认统一协议。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "未确认Clash/Shadowrocket通用订阅。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "未确认。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "未确认。"
+    },
+    "officialClient": {
+      "status": "official_client_only",
+      "note": "历史后台提供四平台客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "未确认统一协议。",
+    "clientsRaw": "历史后台提供四平台客户端；未确认 Clash/Shadowrocket 通用订阅。"
+  },
+  "laddercloud": {
+    "name": "梯子云",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "统一协议与第三方订阅开放状态均未确认。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "统一协议未确认。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "统一协议未确认。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "需向品牌客服核实。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "第三方测试记录使用Windows品牌客户端；各平台安装方式需向客服核实。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "统一协议未确认。",
+    "clientsRaw": "各平台安装及第三方订阅开放状态需向品牌客服核实。"
+  },
+  "worryfree": {
+    "name": "无忧连接",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "公开教程列出v2rayN，但另有来源称未开放订阅，资料冲突，以账户为准。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "后台出现VLESS样本，当前未确认。"
+    },
+    "otherProtocols": "其他协议仅宣传",
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "资料冲突：公开教程涉及第三方客户端，另有来源称未开放订阅。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "公开教程列出，但订阅开放状态存在冲突。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "公开教程列出Clash Verge Rev，但订阅开放状态存在冲突。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "公开教程列出，但订阅开放状态存在冲突。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "资料未明确官方客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": "资料未显示新老用户客户端政策差异；如客服告知存在差异，以账户实际权限为准。",
+    "protocolsRaw": "VLESS 后台样本；其他协议仅宣传。",
+    "clientsRaw": "公开教程有 Clash Verge Rev、v2rayN、Shadowrocket 等；其他来源称未开放订阅，实际以账户为准。"
+  },
+  "firefly": {
+    "name": "Firefly",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "订阅开放资料冲突，统一协议未确认。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "未确认统一协议。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "未确认统一协议。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "订阅开放资料冲突，以账户及客服为准。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "四平台专属下载未核实。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "未确认统一协议。",
+    "clientsRaw": "四平台专属下载未核实；订阅开放资料冲突，以账户及客服为准。"
+  },
+  "globalcloud": {
+    "name": "全球云",
+    "v2ray": {
+      "status": "conditional_supported",
+      "note": "公开教程使用兼容VLESS的客户端，亦有专属客户端说法；订阅需按套餐确认。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "conditional_supported",
+      "evidence": "public_tutorial",
+      "note": "历史后台VLESS样本，公开教程面向兼容VLESS的客户端；按套餐确认。"
+    },
+    "otherProtocols": "Shadowsocks（宣传）",
+    "thirdPartySub": {
+      "status": "conditional_supported",
+      "note": "按套餐确认订阅。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "教程未点名具体客户端。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "教程未点名具体客户端。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "officialClient": {
+      "status": "conditional_supported",
+      "note": "另有专属客户端说法，未核实。"
+    },
+    "planDiff": "订阅开放情况按套餐确认。",
+    "userPolicyDiff": null,
+    "protocolsRaw": "VLESS 后台样本；SS 宣传。",
+    "clientsRaw": "公开教程有兼容 VLESS 客户端、亦有专属客户端说法；按套餐确认订阅。"
+  },
+  "civet": {
+    "name": "灵猫网络",
+    "v2ray": {
+      "status": "official_client_only",
+      "note": "四平台统一客户端；历史公告曾暂停通用订阅，需确认最新规则。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "历史状态页出现VLESS样本。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "official_client_only",
+      "note": "历史公告曾暂停通用订阅。"
+    },
+    "v2rayN": {
+      "status": "official_client_only",
+      "note": "通用订阅曾暂停。"
+    },
+    "v2rayNG": {
+      "status": "official_client_only",
+      "note": "通用订阅曾暂停。"
+    },
+    "clash": {
+      "status": "official_client_only",
+      "note": "通用订阅曾暂停。"
+    },
+    "shadowrocket": {
+      "status": "official_client_only",
+      "note": "通用订阅曾暂停。"
+    },
+    "officialClient": {
+      "status": "official_client_only",
+      "note": "Windows/macOS/Android/iOS统一客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "VLESS 历史状态页样本。",
+    "clientsRaw": "Windows/macOS/Android/iOS 统一客户端；历史公告曾暂停通用订阅，需确认最新规则。"
+  },
+  "flashleap": {
+    "name": "闪跃",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "公开资料称通用订阅，但具体协议未知，且Clash存在“客服申请”和“仅官方客户端”两种说法。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "具体协议未知。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "具体协议未知。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "资料说法不一，以客服为准。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "客服申请与仅官方客户端两种说法。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "officialClient": {
+      "status": "official_client_only",
+      "note": "四平台官方客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "公开资料称通用订阅，具体协议未知。",
+    "clientsRaw": "四平台官方客户端；Clash 有客服申请与仅官方客户端两种说法，以客服为准。"
+  },
+  "kuajie": {
+    "name": "跨界云",
+    "v2ray": {
+      "status": "conditional_supported",
+      "note": "公开教程列出v2rayN等客户端；订阅依账户开放。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "后台出现VLESS样本，当前未确认。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "conditional_supported",
+      "note": "依账户开放订阅。"
+    },
+    "v2rayN": {
+      "status": "conditional_supported",
+      "note": "公开教程列出v2rayN；依账户开放订阅。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "资料未提及v2rayNG。"
+    },
+    "clash": {
+      "status": "conditional_supported",
+      "note": "公开教程列出Clash Verge Rev。"
+    },
+    "shadowrocket": {
+      "status": "conditional_supported",
+      "note": "公开教程列出Shadowrocket。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "资料未明确官方客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "VLESS 后台样本。",
+    "clientsRaw": "公开教程列 Clash Verge Rev、v2rayN、Shadowrocket 等；依账户开放订阅。"
+  },
+  "sogo": {
+    "name": "Sogo云",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "VLESS为宣传说法；客户端与通用订阅权限需向客服确认。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "brand_claim",
+      "note": "品牌宣传VLESS，未独立确认。"
+    },
+    "otherProtocols": null,
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "通用订阅权限需向客服确认。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "平台客户端需向客服确认。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "VLESS 宣传。",
+    "clientsRaw": "平台客户端及通用订阅权限需向客服确认。"
+  },
+  "v2yun": {
+    "name": "唯兔云",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "品牌别名“V2云”与V2Ray/V2Fly项目无关；公开资料称提供兼容客户端，但订阅格式与政策以后台为准。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "VLESS/SS资料存在不同版本。"
+    },
+    "otherProtocols": "Shadowsocks（部分资料）",
+    "thirdPartySub": {
+      "status": "unconfirmed",
+      "note": "公开资料称提供兼容客户端；当前政策以后台为准。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "未点名具体客户端。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "未点名具体客户端。"
+    },
+    "clash": {
+      "status": "unconfirmed",
+      "note": "未点名具体客户端。"
+    },
+    "shadowrocket": {
+      "status": "unconfirmed",
+      "note": "未点名具体客户端。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "资料未明确官方客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "VLESS/SS 资料有不同版本。",
+    "clientsRaw": "公开资料称提供兼容客户端；实际订阅格式与当前政策以后台为准。"
+  },
+  "u1s1": {
+    "name": "U1S1",
+    "v2ray": {
+      "status": "conditional_supported",
+      "note": "公开教程列出v2rayN等客户端，需取得兼容订阅。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "后台出现VLESS样本，当前未确认。"
+    },
+    "otherProtocols": "Shadowsocks（套餐宣传）",
+    "thirdPartySub": {
+      "status": "conditional_supported",
+      "note": "须取得兼容订阅。"
+    },
+    "v2rayN": {
+      "status": "conditional_supported",
+      "note": "公开教程列出v2rayN。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "资料未提及v2rayNG。"
+    },
+    "clash": {
+      "status": "conditional_supported",
+      "note": "公开教程列出Clash Verge Rev。"
+    },
+    "shadowrocket": {
+      "status": "conditional_supported",
+      "note": "公开教程列出Shadowrocket。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "资料未明确官方客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "后台 VLESS；套餐 SS 宣传。",
+    "clientsRaw": "公开教程列 Clash Verge Rev、v2rayN、Shadowrocket 等；须取得兼容订阅。"
+  },
+  "lightspeed": {
+    "name": "光速云",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "公开记录为Clash、Shadowrocket导入，未见v2rayN/v2rayNG资料；Clash兼容不能推出V2Ray客户端兼容。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "historical_sample",
+      "note": "历史样本出现VLESS、Shadowsocks、AnyTLS；当前订阅权限需确认。"
+    },
+    "otherProtocols": "Shadowsocks、AnyTLS（历史样本）",
+    "thirdPartySub": {
+      "status": "conditional_supported",
+      "note": "公开记录可订阅导入Clash、Shadowrocket；当前权限需确认。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "conditional_supported",
+      "note": "公开记录支持Clash订阅导入。"
+    },
+    "shadowrocket": {
+      "status": "conditional_supported",
+      "note": "公开记录支持Shadowrocket订阅导入。"
+    },
+    "officialClient": {
+      "status": "conditional_supported",
+      "note": "公开记录有自研客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "历史样本出现 VLESS、Shadowsocks、AnyTLS；当前订阅权限需确认。",
+    "clientsRaw": "公开记录自研客户端、Clash、Shadowrocket 订阅导入；具体系统、设备限制、支付方式及售后以客服/结算页面为准。部分档案称不支持退款。"
+  },
+  "stardream": {
+    "name": "星岛梦",
+    "v2ray": {
+      "status": "unconfirmed",
+      "note": "公开记录支持通用订阅及Clash/Shadowrocket，但未见v2rayN/v2rayNG资料；AnyTLS需客户端内核支持。"
+    },
+    "vmess": {
+      "status": "unconfirmed",
+      "evidence": "none",
+      "note": "资料未出现VMess记录。"
+    },
+    "vless": {
+      "status": "unconfirmed",
+      "evidence": "third_party_record",
+      "note": "第三方客服记录VLESS + AnyTLS，以实际订阅为准。"
+    },
+    "otherProtocols": "AnyTLS（第三方记录）；Trojan、SS（旧资料）",
+    "thirdPartySub": {
+      "status": "conditional_supported",
+      "note": "公开记录支持通用订阅，复制入口可能需向客服获取。"
+    },
+    "v2rayN": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "v2rayNG": {
+      "status": "unconfirmed",
+      "note": "无资料。"
+    },
+    "clash": {
+      "status": "conditional_supported",
+      "note": "公开记录支持Clash订阅。"
+    },
+    "shadowrocket": {
+      "status": "conditional_supported",
+      "note": "公开记录支持Shadowrocket订阅。"
+    },
+    "officialClient": {
+      "status": "unconfirmed",
+      "note": "资料未明确官方客户端。"
+    },
+    "planDiff": null,
+    "userPolicyDiff": null,
+    "protocolsRaw": "第三方客服记录 VLESS + AnyTLS，旧资料另列 Trojan/SS；以实际订阅为准。",
+    "clientsRaw": "公开记录支持通用订阅、Clash/Shadowrocket 等，复制入口可能需向客服获取；设备不限为公开宣传，实际限制、支付、试用、退款请核对购买页面。"
+  }
+}

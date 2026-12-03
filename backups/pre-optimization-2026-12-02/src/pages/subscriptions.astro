@@ -1,0 +1,15 @@
+---
+import DocLayout from '../layouts/DocLayout.astro';
+import Matrix from '../components/ProtocolCompatibilityMatrix.astro';
+import { subscriptionsDoc, guides } from '../utils/content';
+const doc = subscriptionsDoc!;
+const { Content } = doc;
+const nav = [{ href: '/compatibility/', label: '兼容性查询' }, { href: '/clients/', label: '客户端中心' }, ...guides.map((g) => ({ href: `/guides/${g.slug}/`, label: g.frontmatter.navLabel }))];
+---
+<DocLayout fm={doc.frontmatter} headings={doc.getHeadings()} section={{ name: '订阅知识', href: '/subscriptions/' }} nav={nav}>
+  <Content />
+  <section slot="after" aria-labelledby="sub-matrix">
+    <h2 id="sub-matrix">20家机场第三方订阅政策速查</h2>
+    <Matrix columns={['thirdPartySub', 'officialClient', 'clash', 'v2rayN']} id="m-sub" showNotes />
+  </section>
+</DocLayout>

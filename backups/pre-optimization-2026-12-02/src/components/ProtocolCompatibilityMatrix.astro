@@ -1,0 +1,100 @@
+---
+import StatusBadge from './StatusBadge.astro';
+import { brands, STATUS_META, EVIDENCE_LABEL, type CompatStatus } from '../utils/site';
+
+type Col = 'v2ray' | 'vmess' | 'vless' | 'thirdPartySub' | 'v2rayN' | 'v2rayNG' | 'clash' | 'shadowrocket' | 'officialClient';
+interface Props { columns?: Col[]; filterable?: boolean; caption?: string; id?: string; showNotes?: boolean }
+const LABEL: Record<Col, string> = {
+  v2ray: 'V2Ray兼容性', vmess: 'VMess', vless: 'VLESS', thirdPartySub: '第三方订阅', v2rayN: 'v2rayN', v2rayNG: 'v2rayNG', clash: 'Clash', shadowrocket: 'Shadowrocket', officialClient: '官方客户端',
+};
+const {
+  columns = ['v2ray', 'vmess', 'vless', 'thirdPartySub', 'v2rayN', 'v2rayNG', 'clash', 'shadowrocket', 'officialClient'],
+  filterable = false,
+  caption = '数据来源：20家机场核心资料MD（核实日期 2026-12-01）。协议、客户端、订阅格式分别判断；“待确认”表示尚无充分资料，不代表不支持。',
+  id = 'matrix',
+  showNotes = false,
+} = Astro.props;
+const statuses = Object.keys(STATUS_META) as CompatStatus[];
+---
+<div class="pcm" id={id} data-matrix>
+  {filterable && (
+    <div class="card" style="margin-bottom:14px">
+      <div class="form-grid">
+        <label class="field">筛选字段
+          <select data-matrix-col>
+            {columns.map((c) => <option value={c}>{LABEL[c]}</option>)}
+          </select>
+        </label>
+        <label class="field">兼容状态
+          <select data-matrix-status>
+            <option value="">全部状态</option>
+            {statuses.map((s) => <option value={s}>{STATUS_META[s].label}</option>)}
+          </select>
+        </label>
+        <label class="field">品牌关键字
+          <input type="search" data-matrix-q placeholder="品牌名或别名" />
+        </label>
+      </div>
+      <p class="muted small mb0" style="margin-top:10px" data-matrix-count aria-live="polite">显示 {brands.length} / {brands.length} 家</p>
+    </div>
+  )}
+  <div class="table-wrap">
+    <table class="matrix">
+      <caption>{caption}</caption>
+      <thead>
+        <tr>
+          <th scope="col">品牌</th>
+          {columns.map((c) => <th scope="col">{LABEL[c]}</th>)}
+        </tr>
+      </thead>
+      <tbody>
+        {brands.map((b) => (
+          <tr data-name={`${b.name} ${b.displayName} ${b.aliases.join(' ')} ${b.englishName}`.toLowerCase()} {...Object.fromEntries(columns.map((c) => [`data-${c.toLowerCase()}`, b.compat[c].status]))}>
+            <th scope="row" style="position:sticky;left:0;background:var(--card);white-space:nowrap;font-weight:600;color:var(--text)">
+              <a href={`/brands/${b.slug}/#compat`} style="color:inherit">{String(b.order).padStart(2, '0')} {b.name}</a>
+            </th>
+            {columns.map((c) => (
+              <td>
+                <StatusBadge status={b.compat[c].status} note={b.compat[c].note} />
+                {(c === 'vmess' || c === 'vless') && b.compat[c].evidence && b.compat[c].evidence !== 'none' && <div class="muted xs">{EVIDENCE_LABEL[b.compat[c].evidence!]}</div>}
+                {showNotes && <div class="muted xs" style="margin-top:4px;min-width:180px">{b.compat[c].note}</div>}
+              </td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <div class="legend" aria-label="状态图例">
+    {statuses.map((s) => <span><StatusBadge status={s} /> {STATUS_META[s].label}</span>)}
+  </div>
+</div>
+{filterable && (
+  <script>
+    document.querySelectorAll<HTMLElement>('[data-matrix]').forEach((root) => {
+      const col = root.querySelector<HTMLSelectElement>('[data-matrix-col]');
+      const status = root.querySelector<HTMLSelectElement>('[data-matrix-status]');
+      const q = root.querySelector<HTMLInputElement>('[data-matrix-q]');
+      const count = root.querySelector<HTMLElement>('[data-matrix-count]');
+      if (!col || !status || !q) return;
+      const params = new URLSearchParams(location.search);
+      if (params.get('status')) status.value = params.get('status')!;
+      if (params.get('col')) col.value = params.get('col')!;
+      const rows = [...root.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+      const apply = () => {
+        let n = 0;
+        const key = 'data-' + col.value.toLowerCase();
+        const term = q.value.trim().toLowerCase();
+        rows.forEach((r) => {
+          const ok = (!status.value || r.getAttribute(key) === status.value) && (!term || (r.dataset.name ?? '').includes(term));
+          r.hidden = !ok;
+          if (ok) n++;
+        });
+        if (count) count.textContent = `显示 ${n} / ${rows.length} 家` + (n === 0 ? '（当前资料中没有符合该状态的品牌）' : '');
+      };
+      [col, status].forEach((el) => el.addEventListener('change', apply));
+      q.addEventListener('input', apply);
+      apply();
+    });
+  </script>
+)}

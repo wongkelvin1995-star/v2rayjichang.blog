@@ -1,0 +1,67 @@
+---
+// V2Ray客户端下载中心：版本、日期、架构全部来自 GitHub Release / App Store 官方接口（scripts/fetch-releases.mjs）。
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FaqList from '../../components/FaqList.astro';
+import { clientCatalog, releaseById, archesFor, OS_LABEL, OS_PAGE, fmtDate, RELEASES_FETCHED_AT } from '../../utils/v2ray';
+import { docsIn } from '../../utils/content';
+const osDocs = docsIn('download');
+const OSES = ['windows', 'android', 'ios', 'macos', 'linux', 'openwrt'];
+const rows = clientCatalog.map((c) => ({ c, r: releaseById(c.id) }));
+const faq = [
+  { q: '本站提供客户端安装包下载吗？', a: '不提供。本站不托管任何安装包，所有下载按钮都指向项目的 GitHub Releases 页面或 Apple App Store 官方页面，避免被篡改的安装包。' },
+  { q: '版本号和发布日期从哪里来？', a: `来自 GitHub Release API 与 App Store 查询接口，最近一次核查为 ${fmtDate(RELEASES_FETCHED_AT)}。预发布版本不会被当作稳定版展示；接口获取失败时保留上一次数据并标记，不用估算数据替代。` },
+  { q: 'Windows 和 Android 分别下载哪个客户端？', a: 'Windows 常用 v2rayN（Xray、sing-box 等多核心）或 Clash Verge Rev（mihomo 内核）；Android 常用 v2rayNG。下载前先确认机场提供的配置格式，分享链接适合 V2Ray 系客户端，Clash YAML 适合 mihomo 系客户端。' },
+  { q: 'iPhone 为什么没有免费的 V2Ray 客户端下载？', a: 'iOS 只能通过 App Store 安装应用，本站收录的 Shadowrocket 与 Stash 都是付费应用，且需要可购买该应用地区的 Apple 账户。本站不提供侧载或共享账户。' },
+  { q: '下载后如何确认安装包没有被篡改？', a: '优先从官方 Releases 页面下载，并对照页面提供的校验值或签名文件。v2rayN 与 v2rayNG 的发布页附带签名文件，具体步骤见各客户端下载页。' },
+];
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: 'V2Ray客户端官方下载', itemListElement: rows.map(({ c }, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `https://v2rayjichang.blog${c.page}` })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<BaseLayout title="V2Ray下载：Windows、Android、iOS、macOS、Linux客户端官方下载" description={`V2Ray客户端下载中心：v2rayN、v2rayNG、Clash Verge Rev、sing-box、v2rayA、Shadowrocket 等客户端的最新稳定版本、发布日期、支持架构与官方下载入口，版本数据核查于 ${fmtDate(RELEASES_FETCHED_AT)}，不托管安装包。`} crumbs={[{ name: '下载中心', href: '/download/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Official Downloads</span>
+      <h1>V2Ray客户端下载中心</h1>
+      <p class="lead muted" style="max-width:900px">按系统选择客户端。所有版本号、发布日期与安装包文件名均来自官方接口（核查 {fmtDate(RELEASES_FETCHED_AT)}），下载按钮只指向 GitHub Releases 或 App Store；本站不托管安装包，不提供网盘或修改版。</p>
+      <div class="grid grid-3" style="margin:20px 0">
+        {OSES.map((os) => {
+          const d = osDocs.find((x) => x.frontmatter.path === OS_PAGE[os]);
+          const list = clientCatalog.filter((c) => c.os.includes(os) && c.kind !== 'core');
+          return (
+            <a class="card link-card card-accent os-card" href={OS_PAGE[os]}>
+              <div class="kicker">{OS_LABEL[os]}</div>
+              <h2 class="h3">{d?.frontmatter.navLabel ?? `${OS_LABEL[os]} 客户端下载`}</h2>
+              <p class="muted small mb0">{list.map((c) => c.name).join('、')}</p>
+            </a>
+          );
+        })}
+      </div>
+
+      <h2>全部客户端最新版本</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">客户端</th><th scope="col">最新稳定版</th><th scope="col">发布日期</th><th scope="col">系统</th><th scope="col">架构</th><th scope="col">分发</th><th scope="col">下载</th></tr></thead>
+          <tbody>
+            {rows.map(({ c, r }) => (
+              <tr>
+                <td class="nowrap"><a href={c.page}>{c.name}</a></td>
+                <td class="mono nowrap">{r?.version ?? '—'}</td>
+                <td class="mono nowrap">{fmtDate(r?.publishedAt) || '—'}</td>
+                <td class="small">{c.os.map((o) => OS_LABEL[o] ?? o).join('、')}</td>
+                <td class="small mono">{archesFor(c.id).join(' / ') || '—'}</td>
+                <td class="small">{c.distribution === 'appstore' ? `App Store${r?.price ? ` · ${r.price}` : ''}` : `GitHub${r?.license ? ` · ${r.license}` : ''}`}</td>
+                <td class="nowrap">{(r?.storeUrl ?? r?.releaseUrl ?? r?.releasesUrl) && <a class="btn btn-sm" href={r?.storeUrl ?? r?.releaseUrl ?? r?.releasesUrl} rel="nofollow noopener" target="_blank">{c.distribution === 'appstore' ? 'App Store' : '官方 Releases'}</a>} <a class="small" href={c.download}>安装说明</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted">需要按版本筛选或查看安装包文件列表，请用 <a href="/tools/client-versions/">客户端版本查询</a>；导入订阅见 <a href="/guides/import/">订阅导入指南</a>；客户端对比见 <a href="/clients/">客户端中心</a>。</p>
+
+      <h2 style="margin-top:34px">下载常见问题</h2>
+      <FaqList items={faq} />
+    </div>
+  </section>
+</BaseLayout>

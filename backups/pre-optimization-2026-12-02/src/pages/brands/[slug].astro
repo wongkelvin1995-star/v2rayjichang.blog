@@ -1,0 +1,199 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import PriceTable from '../../components/PriceTable.astro';
+import FaqList from '../../components/FaqList.astro';
+import RegisterButton from '../../components/RegisterButton.astro';
+import { brands, yuan, couponLabel, EVIDENCE_LABEL, SITE, abs, type Brand } from '../../utils/site';
+import { brandFaqs } from '../../utils/faq';
+import { articles } from '../../utils/content';
+
+export function getStaticPaths() {
+  return brands.map((b) => ({ params: { slug: b.slug }, props: { brand: b } }));
+}
+interface Props { brand: Brand }
+const { brand: b } = Astro.props;
+const c = b.compat;
+const faqs = brandFaqs(b);
+const idx = brands.findIndex((x) => x.slug === b.slug);
+const prev = brands[idx - 1];
+const next = brands[idx + 1];
+const related = articles.filter((a) => a.frontmatter.relatedBrands?.includes(b.slug));
+const title = `${b.name}机场：V2Ray兼容性、第三方订阅与套餐价格资料`;
+const description = `${b.displayName}资料页：V2Ray/VMess/VLESS兼容性状态、v2rayN与Clash等客户端记录、第三方订阅政策、最低月付${yuan(b.minMonthly.price)}与年付${yuan(b.minYearly.price)}套餐、优惠码${b.coupon.code}及使用限制。`;
+const rows: [string, keyof typeof c][] = [
+  ['V2Ray兼容性', 'v2ray'], ['VMess', 'vmess'], ['VLESS', 'vless'], ['第三方订阅', 'thirdPartySub'],
+  ['v2rayN', 'v2rayN'], ['v2rayNG', 'v2rayNG'], ['Clash', 'clash'], ['Shadowrocket', 'shadowrocket'], ['官方客户端', 'officialClient'],
+];
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: `${b.displayName}品牌资料`, description,
+    inLanguage: 'zh-CN', datePublished: SITE.contentDate, dateModified: SITE.contentDate,
+    author: { '@type': 'Person', name: SITE.author, url: abs('/about/') },
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }, mainEntityOfPage: abs(`/brands/${b.slug}/`),
+    about: { '@type': 'Brand', name: b.name, alternateName: [b.englishName, ...b.aliases] },
+  },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const clientRows: [string, string | null][] = [['Windows', b.clients.windows], ['macOS', b.clients.macos], ['Android', b.clients.android], ['iOS', b.clients.ios], ['Linux', b.clients.linux]];
+---
+<BaseLayout title={title} description={description} crumbs={[{ name: '品牌大全', href: '/brands/' }, { name: b.displayName, href: `/brands/${b.slug}/` }]} schema={schema} ogType="article" published={SITE.contentDate}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <div class="grid" style="grid-template-columns:minmax(0,1fr);gap:20px">
+        <div class="card card-accent">
+          <div class="row" style="justify-content:space-between;align-items:flex-start">
+            <div class="row" style="align-items:center">
+              <div class="monogram" aria-hidden="true" style="width:58px;height:58px;font-size:26px">{b.name.slice(0, 1)}</div>
+              <div>
+                <div class="kicker">编辑推荐 #{String(b.order).padStart(2, '0')}{b.order === 1 ? ' · 第一旗舰推荐' : ''}</div>
+                <h1 style="margin:0">{b.displayName}机场资料</h1>
+                <div class="muted small">{b.englishName}{b.englishNameSource === 'pinyin' ? '（拼音）' : ''}{b.aliases.length ? ` · 别名：${b.aliases.join('、')}` : ''}</div>
+              </div>
+            </div>
+            <div class="row">
+              <button class="btn btn-sm" type="button" data-fav={`brand:${b.slug}`} data-fav-title={b.displayName} data-fav-url={`/brands/${b.slug}/`} aria-pressed="false">☆ 收藏</button>
+              <button class="btn btn-sm" type="button" data-compare={b.slug} aria-pressed="false">加入对比</button>
+            </div>
+          </div>
+          <p style="margin-top:14px">{b.tagline}。资料定位：{b.positioning}。本页所有字段来自公开历史档案与用户确认信息（核实 {b.checkedDate}），未经本站实测；编辑推荐序号不是测速或兼容性排名。</p>
+          <div class="hero-stats" style="margin-top:12px">
+            <div class="stat"><b>{yuan(b.minMonthly.price)}</b><span>最低记录月付 · {b.minMonthly.traffic}</span></div>
+            <div class="stat"><b>{yuan(b.minYearly.price)}</b><span>最低记录年付 · 折{yuan(b.minYearly.perMonth)}/月</span></div>
+            <div class="stat"><b>{b.coupon.code}</b><span>优惠码 · {couponLabel(b)}</span></div>
+            <div class="stat"><b style="font-size:16px"><StatusBadge status={c.v2ray.status} long /></b><span>V2Ray兼容性</span></div>
+          </div>
+          <div class="grid grid-2" style="margin-top:16px;gap:10px">
+            <RegisterButton brand={b} />
+            <a class="btn" href="#pricing">查看完整套餐</a>
+          </div>
+          <p class="muted xs" style="margin:8px 0 0">{b.affiliate.note} {b.affiliate.status === 'active' && '注册入口为推广链接（rel="sponsored"），本站可能获得佣金。'}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="compat" aria-labelledby="compat-h">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">Protocol × Client × Subscription</span><h2 id="compat-h">{b.name}的V2Ray协议与客户端兼容性</h2><p>协议、客户端、订阅格式分别判断。“待确认”表示资料不足，不代表不支持，也不代表支持。</p></div></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">项目</th><th scope="col">状态</th><th scope="col">资料说明</th></tr></thead>
+          <tbody>
+            {rows.map(([label, key]) => {
+              const item = c[key] as { status: any; note: string; evidence?: string };
+              return (
+                <tr>
+                  <th scope="row" style="position:static;background:none;color:var(--text);white-space:nowrap">{label}</th>
+                  <td class="nowrap"><StatusBadge status={item.status} long /></td>
+                  <td>{item.note}{item.evidence && item.evidence !== 'none' && <span class="muted xs">（证据：{EVIDENCE_LABEL[item.evidence]}）</span>}</td>
+                </tr>
+              );
+            })}
+            <tr><th scope="row" style="position:static;background:none;color:var(--text)">其他协议记录</th><td colspan="2">{c.otherProtocols ?? '无'}；原始资料：{b.network.protocolsRaw}</td></tr>
+            <tr><th scope="row" style="position:static;background:none;color:var(--text)">套餐间政策差异</th><td colspan="2">{c.planDiff ?? '资料未显示不同套餐之间的客户端政策差异。'}</td></tr>
+            <tr><th scope="row" style="position:static;background:none;color:var(--text)">新老用户差异</th><td colspan="2">{c.userPolicyDiff ?? '资料未记录新老用户政策差异。'}</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted small" style="margin-top:10px">原始客户端与订阅记录：{b.network.clientsRaw}</p>
+    </div>
+  </section>
+
+  <section class="section" id="clients" aria-labelledby="clients-h">
+    <div class="wrap">
+      <h2 id="clients-h">{b.name}客户端与设备</h2>
+      <div class="grid grid-3">
+        {clientRows.map(([os, v]) => (
+          <div class="card"><div class="kicker">{os}</div><p class="mb0">{v ?? '资料未列出，需向客服确认'}</p></div>
+        ))}
+        <div class="card"><div class="kicker">设备数量</div><p class="mb0">{b.devices}</p></div>
+      </div>
+      <p class="small muted" style="margin-top:12px">客户端知识请参阅 <a href="/clients/">客户端中心</a>；第三方客户端仅可从官方项目或官方应用商店获取，本站不提供安装包。</p>
+    </div>
+  </section>
+
+  <section class="section" id="pricing" aria-labelledby="pricing-h">
+    <div class="wrap">
+      <h2 id="pricing-h">{b.name}套餐价格与流量</h2>
+      <div class="grid grid-3" style="margin-bottom:16px">
+        <div class="card"><div class="kicker">最低记录月付</div><p class="mb0"><strong>{b.minMonthly.text}</strong></p></div>
+        <div class="card"><div class="kicker">最低记录年付</div><p class="mb0"><strong>{yuan(b.minYearly.price)}/年</strong>（{b.minYearly.plan}，{b.minYearly.traffic}），折合 {yuan(b.minYearly.perMonth)}/月，<strong>一次付清，非月付</strong>。</p></div>
+        <div class="card"><div class="kicker">计费周期 · 一次性包</div><p class="mb0">{b.billingCycles.map((x) => ({ monthly: '月付', quarterly: '季付', semiannual: '半年', yearly: '年付', biennial: '两年', triennial: '三年', oneTime: '一次性' } as Record<string, string>)[x]).join('、')}{b.oneTimePlans.length ? `；一次性包：${b.oneTimePlans.join('、')}` : '；未记录一次性包'}</p></div>
+      </div>
+      <PriceTable brand={b} />
+      {(b.historicalPriceFlags.length > 0 || b.priceNotes.length > 0) && (
+        <div class="notice" style="margin-top:14px">
+          <strong>价格说明：</strong>
+          <ul style="margin:6px 0 0;padding-left:1.2em">
+            {b.historicalPriceFlags.map((f) => <li>{f}</li>)}
+            {b.priceNotes.map((f) => <li>{f}</li>)}
+          </ul>
+        </div>
+      )}
+      <p class="small muted" style="margin-top:12px">流量重置：{b.resetRule}</p>
+    </div>
+  </section>
+
+  <section class="section" id="coupon" aria-labelledby="coupon-h">
+    <div class="wrap grid grid-2">
+      <div class="card">
+        <h2 id="coupon-h" style="font-size:22px">{b.name}优惠码</h2>
+        <div class="coupon-row"><span>优惠码 <code>{b.coupon.code}</code> · {couponLabel(b)}</span><button class="btn btn-sm" type="button" data-copy={b.coupon.code}>复制</button></div>
+        <p class="small" style="margin-top:10px">适用范围：{b.coupon.scope}</p>
+        <p class="muted xs mb0">优惠码不保证适用于全部套餐与周期，是否可与长周期折扣叠加以结算页为准。</p>
+      </div>
+      <div class="card">
+        <h2 style="font-size:22px">网络与服务资料</h2>
+        <ul class="small" style="padding-left:1.2em;margin:0">
+          <li>线路类型：{b.network.lineType ?? '未确认'}</li>
+          <li>节点地区：{b.network.regions ?? '未确认'}</li>
+          <li>节点数量：{b.nodeCount ?? '资料未提供可靠数量'}</li>
+          <li>节点倍率：资料未提供</li>
+          <li>支付方式：资料未提供，以结算页为准</li>
+          <li>客服支持：{b.support}</li>
+          <li>账号规则：{b.accountRules}</li>
+          <li>品牌发展：{b.history}</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="pros-h">
+    <div class="wrap grid grid-2">
+      <div class="card"><h2 id="pros-h" style="font-size:22px">服务优势（依据资料）</h2><ul>{b.strengths.map((s) => <li>{s}</li>)}</ul></div>
+      <div class="card"><h2 style="font-size:22px">服务限制与注意事项</h2><ul>{b.limitations.map((s) => <li>{s}</li>)}</ul></div>
+      <div class="card"><h2 style="font-size:22px">第三方测试记录</h2><ul class="small">{b.tests.map((s) => <li>{s}</li>)}</ul><p class="muted xs mb0">以上为第三方历史记录，非本站实测，不代表当前网络表现；延迟不能换算为带宽。</p></div>
+      <div class="card"><h2 style="font-size:22px">适合场景</h2><ul class="small">{b.scenarios.map((s) => <li>{s}</li>)}</ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h">{b.name}常见问题</h2>
+      <FaqList items={faqs} open={1} />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="src-h">
+    <div class="wrap">
+      <h2 id="src-h">数据来源、核查日期与版本</h2>
+      <ul class="small">
+        {b.sources.map((s) => <li><a href={s} rel="nofollow noopener" target="_blank">{s}</a>（公开历史档案，非官方实时数据）</li>)}
+        <li>优惠码及折扣：用户确认（{b.checkedDate}），本站未独立验券。</li>
+        <li>数据版本：{b.dataVersion} · 核实日期：{b.checkedDate}</li>
+      </ul>
+      {related.length > 0 && (
+        <>
+          <h3>相关文章</h3>
+          <ul>{related.map((a) => <li><a href={`/articles/${a.slug}/`}>{a.frontmatter.h1}</a></li>)}</ul>
+        </>
+      )}
+      <nav class="row" aria-label="品牌翻页" style="justify-content:space-between;margin-top:18px">
+        {prev ? <a class="btn btn-sm" href={`/brands/${prev.slug}/`}>← {prev.displayName}</a> : <span />}
+        <a class="btn btn-sm" href="/brands/">全部20家品牌</a>
+        {next ? <a class="btn btn-sm" href={`/brands/${next.slug}/`}>{next.displayName} →</a> : <span />}
+      </nav>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,31 @@
+---
+import DocLayout from '../../layouts/DocLayout.astro';
+import Matrix from '../../components/ProtocolCompatibilityMatrix.astro';
+import { protocols, clients } from '../../utils/content';
+
+export function getStaticPaths() {
+  return clients.map((p) => ({ params: { slug: p.slug }, props: { slug: p.slug } }));
+}
+const { slug } = Astro.props as { slug: string };
+const doc = clients.find((p) => p.slug === slug)!;
+const { Content } = doc;
+const nav = clients.map((p) => ({ href: `/clients/${p.slug}/`, label: p.frontmatter.navLabel }));
+const extra = { title: '协议百科', items: protocols.slice(0, 5).map((c) => ({ href: `/protocols/${c.slug}/`, label: c.frontmatter.navLabel })) };
+const COLS: Record<string, string[]> = {
+  v2rayn: ['v2rayN', 'thirdPartySub', 'v2ray'], v2rayng: ['v2rayNG', 'thirdPartySub', 'v2ray'],
+  clash: ['clash', 'v2ray', 'thirdPartySub'], shadowrocket: ['shadowrocket', 'v2ray', 'thirdPartySub'],
+  windows: ['v2rayN', 'clash', 'officialClient'], android: ['v2rayNG', 'clash', 'officialClient'],
+  ios: ['shadowrocket', 'officialClient'], macos: ['clash', 'officialClient'], selection: ['officialClient', 'thirdPartySub', 'v2rayN', 'v2rayNG', 'clash', 'shadowrocket'],
+};
+const cols = COLS[slug];
+---
+<DocLayout fm={doc.frontmatter} headings={doc.getHeadings()} section={{ name: '客户端中心', href: '/clients/' }} nav={nav} extraNav={extra}>
+  <Content />
+  {cols && (
+    <section slot="after" aria-labelledby="brand-matrix">
+      <h2 id="brand-matrix">20家机场客户端资料速查</h2>
+      <p class="muted small">状态来自品牌资料库（核实 2026-12-01）；“待确认”不代表不支持，购买前请向服务商确认订阅格式。</p>
+      <Matrix columns={cols as any} id={`m-${slug}`} />
+    </section>
+  )}
+</DocLayout>

@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TopologyFigure from '../../components/TopologyFigure.astro';
+import DocGrid from '../../components/DocGrid.astro';
+import { docsIn } from '../../utils/content';
+import { abs } from '../../utils/site';
+const protos = docsIn('protocols');
+const PROTO = ['/protocols/vmess/', '/protocols/vless/', '/protocols/trojan/', '/protocols/shadowsocks/'];
+const SEC = ['/protocols/reality/', '/protocols/xtls-vision/', '/protocols/tls/'];
+const TRANS = ['/protocols/tcp-udp/', '/protocols/websocket/', '/protocols/grpc/', '/protocols/xhttp/'];
+const NET = protos.map((d) => d.frontmatter.path).filter((p) => ![...PROTO, ...SEC, ...TRANS].includes(p));
+const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'V2Ray协议百科', itemListElement: protos.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.frontmatter.h1, url: abs(p.frontmatter.path) })) }];
+const layers = [
+  ['代理核心', 'V2Ray（V2Fly）、Xray-core', '读取配置、建立连接、路由分流的程序本体。', [['/v2ray/', 'V2Ray'], ['/core/xray/', 'Xray'], ['/compare/v2ray-xray/', 'V2Ray与Xray']]],
+  ['代理协议', 'VMess、VLESS、Trojan、Shadowsocks', '规定客户端与服务端如何认证身份、封装数据。', PROTO.map((p) => [p, p.split('/')[2]])],
+  ['传输方式', 'TCP、WebSocket、gRPC、XHTTP', '协议数据在网络上以什么方式承载。', TRANS.map((p) => [p, p.split('/')[2]])],
+  ['安全层', 'TLS、REALITY、XTLS Vision', '加密连接、校验服务端身份或改进流量特征。', SEC.map((p) => [p, p.split('/')[2]])],
+  ['客户端', 'v2rayN、v2rayNG、Shadowrocket 等', '调用核心的图形界面，导入订阅、切换节点。', [['/clients/', '客户端中心'], ['/download/', '下载中心']]],
+] as const;
+---
+<BaseLayout title="V2Ray协议：VMess、VLESS、Trojan、REALITY与传输层百科" description="V2Ray协议百科：按代理核心、代理协议、传输方式、安全层与客户端五个层次，讲解 VMess、VLESS、Trojan、Shadowsocks、REALITY、XTLS Vision、WebSocket、gRPC、XHTTP 与 TLS，并提供协议对比。" crumbs={[{ name: '协议百科', href: '/protocols/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Protocol Encyclopedia</span>
+          <h1>V2Ray协议百科</h1>
+          <p class="lead muted">选购误判多来自把“核心、协议、传输、安全层、客户端”混为一谈。本栏目按五个层次拆开讲，参考 V2Fly、Project X、sing-box 等开源项目的官方文档撰写并标注核查日期。本站不是任何开源项目的官方网站。</p>
+        </div>
+        <TopologyFigure />
+      </div>
+      <h2 style="margin-top:32px">五个层次，分别判断</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">层次</th><th scope="col">代表</th><th scope="col">作用</th><th scope="col">相关页面</th></tr></thead>
+          <tbody>{layers.map(([l, ex, d, links]) => <tr><td class="nowrap"><strong>{l}</strong></td><td>{ex}</td><td>{d}</td><td>{links.map(([h, t]) => <a href={h} style="margin-right:10px">{t}</a>)}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <h2 style="margin-top:32px">代理协议</h2>
+      <DocGrid paths={PROTO} cols={2} />
+      <h2 style="margin-top:32px">安全层：TLS、REALITY 与 XTLS Vision</h2>
+      <DocGrid paths={SEC} />
+      <h2 style="margin-top:32px">传输方式</h2>
+      <DocGrid paths={TRANS} cols={2} />
+      <h2 style="margin-top:32px">路由、DNS 与系统接入</h2>
+      <DocGrid paths={NET} />
+      <h2 style="margin-top:32px">技术对比</h2>
+      <DocGrid section="compare" />
+      <p class="muted small" style="margin-top:20px">想核对某家机场或某个客户端？前往 <a href="/compatibility/">兼容性查询中心</a>、<a href="/compatibility/matrix/">兼容矩阵</a> 或 <a href="/tools/protocol-checker/">协议兼容性检查</a>。</p>
+    </div>
+  </section>
+</BaseLayout>

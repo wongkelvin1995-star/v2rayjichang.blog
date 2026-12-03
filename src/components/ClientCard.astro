@@ -1,0 +1,60 @@
+---
+// 客户端资料卡：版本 / 发布日期 / 安装包 / 许可证来自 client-releases.json（GitHub 或 App Store API 实际数据）；
+// 协议与核心来自 client-evidence.json（官方文档逐项核查）。没有数据的字段不显示，不做推断。
+import {
+  clientCatalog, releaseById, evidenceFor, supportedKeys, assetsFor, archesFor, fmtSize, fmtDate, OS_LABEL, ITEM_LABEL,
+  PROTOCOL_KEYS, TRANSPORT_KEYS, SECURITY_KEYS, RELEASES_FETCHED_AT,
+} from '../utils/v2ray';
+interface Props { id: string; os?: string; showAssets?: boolean; headingLevel?: 2 | 3 }
+const { id, os, showAssets = true, headingLevel = 3 } = Astro.props;
+const meta = clientCatalog.find((c) => c.id === id)!;
+const rel = releaseById(id);
+const ev = evidenceFor(id);
+const protos = supportedKeys(id, PROTOCOL_KEYS);
+const trans = supportedKeys(id, [...TRANSPORT_KEYS, ...SECURITY_KEYS]);
+const assets = showAssets && rel?.source === 'github' ? assetsFor(id, os) : [];
+const arches = rel?.source === 'github' ? archesFor(id, os) : [];
+const H = headingLevel === 2 ? 'h2' : 'h3';
+const anchor = `client-${id}`;
+---
+<article class="card client-card" id={anchor}>
+  <div class="client-head">
+    <H class="mt0">{meta.name}</H>
+    <span class="tag">{meta.distribution === 'appstore' ? 'App Store 应用' : 'GitHub 开源项目'}</span>
+    {rel?.version && <span class="tag proto">{rel.version}</span>}
+  </div>
+  {rel ? (
+    <dl class="kv">
+      <div><dt>项目原始名称</dt><dd>{meta.originalName}</dd></div>
+      <div><dt>开发者</dt><dd>{rel.developer ?? rel.owner ?? ev?.developer}</dd></div>
+      {rel.repoUrl && <div><dt>官方项目主页</dt><dd><a href={rel.repoUrl} rel="noopener" target="_blank">{rel.repoUrl.replace('https://', '')}</a></dd></div>}
+      {rel.homepage && <div><dt>官方网站 / 文档</dt><dd><a href={rel.homepage} rel="noopener" target="_blank">{rel.homepage.replace(/^https?:\/\//, '')}</a></dd></div>}
+      <div><dt>当前稳定版本</dt><dd class="mono">{rel.version}</dd></div>
+      {rel.publishedAt && <div><dt>版本发布日期</dt><dd>{fmtDate(rel.publishedAt)}</dd></div>}
+      <div><dt>支持系统</dt><dd>{(ev?.os ?? meta.os).map((o) => OS_LABEL[o] ?? o).join('、')}{rel.minimumOsVersion && `（最低 iOS ${rel.minimumOsVersion}）`}</dd></div>
+      {arches.length > 0 && <div><dt>安装包架构</dt><dd>{arches.join('、')}<span class="muted xs">（按发布文件名识别）</span></dd></div>}
+      {ev?.cores && ev.cores.length > 0 && <div><dt>代理核心</dt><dd>{ev.cores.join('、')}</dd></div>}
+      {protos.length > 0 && <div><dt>官方文档列出的协议</dt><dd>{protos.map((p) => <span class="tag proto">{ITEM_LABEL[p]}</span>)}</dd></div>}
+      {trans.length > 0 && <div><dt>传输与安全</dt><dd>{trans.map((p) => <span class="tag proto">{ITEM_LABEL[p]}</span>)}</dd></div>}
+      <div><dt>授权属性</dt><dd>{rel.source === 'appstore' ? `App Store 商业应用${rel.price ? `（美区标价 ${rel.price}）` : ''}` : (rel.license ? `开源许可证 ${rel.license}` : '见项目仓库')}</dd></div>
+    </dl>
+  ) : (
+    <p class="muted small">发布信息读取失败，请直接访问官方项目页面。</p>
+  )}
+  {assets.length > 0 && (
+    <details class="assets">
+      <summary>官方发布文件（{assets.length} 个）</summary>
+      <div class="table-wrap"><table><thead><tr><th scope="col">文件名</th><th scope="col">大小</th></tr></thead>
+        <tbody>{assets.map((a) => <tr><td class="mono xs"><a href={a.url} rel="noopener nofollow">{a.name}</a></td><td class="xs">{fmtSize(a.size)}</td></tr>)}</tbody>
+      </table></div>
+    </details>
+  )}
+  <div class="row" style="margin-top:12px">
+    {rel?.source === 'github' && <a class="btn btn-primary btn-sm" href={rel.releaseUrl} rel="noopener" target="_blank">官方 Release 下载</a>}
+    {rel?.source === 'appstore' && <a class="btn btn-primary btn-sm" href={rel.storeUrl} rel="noopener" target="_blank">App Store 页面</a>}
+    {meta.guide && <a class="btn btn-sm" href={meta.guide}>安装与使用教程</a>}
+    {meta.page !== Astro.url.pathname && <a class="btn btn-sm" href={meta.page}>客户端资料</a>}
+    <a class="btn btn-sm" href="/troubleshooting/">常见故障处理</a>
+  </div>
+  <p class="muted xs" style="margin:10px 0 0">版本信息核查：{fmtDate(rel?.checkedAt ?? RELEASES_FETCHED_AT)}（{rel?.source === 'appstore' ? 'App Store 官方接口' : 'GitHub Release 官方接口，不含预发布版'}）{ev?.items?.length ? '；协议资料来自项目官方文档' : ''}。本站不提供安装包托管。</p>
+</article>

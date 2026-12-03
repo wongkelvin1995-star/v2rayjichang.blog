@@ -1,0 +1,555 @@
+[
+  {
+    "airport_id": "lingdongyun",
+    "airport_name": "灵动云",
+    "package_scope": [
+      "破晓",
+      "凌霄"
+    ],
+    "import_permission": "conditional",
+    "conditions": [
+      "仅限破晓（700GB/月）、凌霄（1.5TB/月）套餐",
+      "需联系客服领取第三方订阅配置",
+      "配置格式由客服在领取时说明"
+    ],
+    "requires_support": true,
+    "summary": "破晓、凌霄套餐可联系客服领取第三方订阅配置。",
+    "listed_clients": null,
+    "source_id": "owner-confirmation-2026-12-01",
+    "source_label": "站长书面确认",
+    "verified_at": "2026-12-01",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "lingdongyun",
+    "airport_name": "灵动云",
+    "package_scope": [
+      "拂风",
+      "驭浪",
+      "穿云（IPLC 专线）",
+      "闲云",
+      "惊云",
+      "飞云",
+      "至尊私人定制"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "拂风、驭浪、穿云、闲云、惊云、飞云、至尊私人定制等其余套餐使用官方客户端"
+    ],
+    "requires_support": false,
+    "summary": "破晓、凌霄以外的套餐使用官方客户端，不提供第三方订阅配置。",
+    "listed_clients": null,
+    "source_id": "owner-confirmation-2026-12-01",
+    "source_label": "站长书面确认",
+    "verified_at": "2026-12-01",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "twilight",
+    "airport_name": "暮光加速",
+    "package_scope": [
+      "基础版",
+      "标准版",
+      "旗舰版",
+      "至尊版",
+      "年付轻量版",
+      "轻量包",
+      "标准包",
+      "大容量包",
+      "独享私人定制节点"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：不推荐导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "breezenet",
+    "airport_name": "微风网络",
+    "package_scope": [
+      "乘风（Riding）",
+      "破风（Breaking）",
+      "御风（Mastery）",
+      "清风（Breeze）",
+      "微风·不限时",
+      "信风·不限时",
+      "长风·不限时"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "订阅链接：不提供（2026 年 10 月起新订单只能使用官方客户端，老用户原有订阅不受影响）",
+      "第三方客户端：不支持导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不提供订阅链接或不支持第三方客户端，使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "flycat",
+    "airport_name": "飞猫云",
+    "package_scope": [
+      "星耀版",
+      "星环版",
+      "银河版",
+      "宇宙版",
+      "学生版",
+      "不限时套餐",
+      "定制套餐"
+    ],
+    "import_permission": "allowed",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：支持导入 Clash、小火箭等",
+      "资料列出的客户端：Clash、小火箭；未列出 v2rayN / v2rayNG 时，导入前先确认订阅格式"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明支持第三方客户端导入（Clash、小火箭）。",
+    "listed_clients": "Clash、小火箭",
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "dalaoyun",
+    "airport_name": "大佬云",
+    "package_scope": [
+      "初云·福利版",
+      "初云·进阶版",
+      "凌云·基础版",
+      "御云·高级版",
+      "年付活动包",
+      "闲云·随心包",
+      "悠云·长享包"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：可导入 Clash"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接，建议使用官方客户端；资料另写明第三方客户端可导入 Clash（仅限所列客户端，不代表 v2rayN 等可用）。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "invisible",
+    "airport_name": "隐形人",
+    "package_scope": [
+      "白银纪元",
+      "黄金序列",
+      "铂金至臻",
+      "钻石穹顶",
+      "星耀风暴",
+      "小流量包",
+      "标准流量包",
+      "精英流量包",
+      "王者定制版（独享带宽）"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：官方不推荐导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "laddercloud",
+    "airport_name": "梯子云",
+    "package_scope": [
+      "初阶网络·基础视界",
+      "中阶加速·极清多线",
+      "高阶专线·全球智联",
+      "顶阶商业·全球骨干",
+      "天梯随行·年度保活方案",
+      "永不限时轻量包",
+      "永不限时标准包",
+      "永不限时精英包",
+      "云端独享·私人定制专线"
+    ],
+    "import_permission": "allowed",
+    "conditions": [
+      "订阅链接：提供通用订阅，可用于 Clash、Clash Verge、Shadowrocket、sing-box 等",
+      "第三方客户端：支持；建议优先使用官方客户端",
+      "资料列出的客户端：Clash、Clash Verge、Shadowrocket、sing-box ；未列出 v2rayN / v2rayNG 时，导入前先确认订阅格式"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明支持第三方客户端导入（Clash、Clash Verge、Shadowrocket、sing-box ）。",
+    "listed_clients": "Clash、Clash Verge、Shadowrocket、sing-box",
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "flyv",
+    "airport_name": "FLYV",
+    "package_scope": [
+      "入门方案",
+      "进阶方案",
+      "高端方案",
+      "商业方案",
+      "年付标准轻量版",
+      "单次轻量版 · 小流量包",
+      "单次轻量版 · 标准流量包",
+      "单次轻量版 · 精英流量包",
+      "原生 IP · 独享黄金专线"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "订阅链接：不对外发放，防止订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：不支持导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不提供订阅链接或不支持第三方客户端，使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "wavenet",
+    "airport_name": "浪网",
+    "package_scope": [
+      "入门",
+      "进阶",
+      "高端",
+      "商业",
+      "年付标准（全 IPLC 专线）",
+      "小流量包",
+      "标准流量包",
+      "精英流量包",
+      "定制线路包"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "订阅链接：不提供，只能使用官方客户端",
+      "第三方客户端：不支持导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不提供订阅链接或不支持第三方客户端，使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "worryfree",
+    "airport_name": "无忧连接",
+    "package_scope": [
+      "舒心链接",
+      "省心链接",
+      "随心链接",
+      "忘忧链接",
+      "MINI 链接",
+      "100G 永久不限时",
+      "300G 永久不限时"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "订阅链接：不提供（2026 年 10 月起新订单只能使用官方客户端，老用户原有订阅不受影响）",
+      "第三方客户端：不支持导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不提供订阅链接或不支持第三方客户端，使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "firefly",
+    "airport_name": "Firefly",
+    "package_scope": [
+      "Lite",
+      "Plus",
+      "Blaze",
+      "Nova",
+      "年付版",
+      "不限时套餐"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "订阅链接：不提供（2026 年 10 月起新订单只能使用官方客户端）",
+      "第三方客户端：不支持导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不提供订阅链接或不支持第三方客户端，使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "v2yun",
+    "airport_name": "唯兔云",
+    "package_scope": [
+      "普通版",
+      "进阶版",
+      "专业版",
+      "至尊版",
+      "节假日限时",
+      "年付版限量款（全 IPLC 专线）",
+      "年付加强专线（IEPL）",
+      "永久不限时 100GB",
+      "永久不限时 200GB",
+      "永久不限时 500GB"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "订阅链接：不再提供，统一使用官方客户端",
+      "第三方客户端：不支持导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不提供订阅链接或不支持第三方客户端，使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "civet",
+    "airport_name": "灵猫网络",
+    "package_scope": [
+      "Small",
+      "Big",
+      "年付小包",
+      "大流量定制（直播、电商专线）"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "订阅链接：不提供（2026 年 10 月起新订单只能使用官方客户端）",
+      "第三方客户端：不支持导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不提供订阅链接或不支持第三方客户端，使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "globalcloud",
+    "airport_name": "全球云",
+    "package_scope": [
+      "入门方案",
+      "进阶方案",
+      "高端方案",
+      "商业方案",
+      "轻量版（全 IPLC 专线）",
+      "不限时轻量包",
+      "不限时标准包",
+      "不限时大容量包",
+      "独享私人专线节点"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：官方不推荐导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "kuajie",
+    "airport_name": "跨界云",
+    "package_scope": [
+      "轻云 Lite",
+      "跃云 Leap",
+      "凌云 Soar",
+      "无界 Infinity",
+      "跨界年付版"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：官方不推荐导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "flashleap",
+    "airport_name": "闪跃",
+    "package_scope": [
+      "闪动 Flicker",
+      "飞跃 Leap",
+      "瞬移 Teleport",
+      "跃迁 Warp",
+      "闪跃年付版"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：官方不推荐导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "sogo",
+    "airport_name": "Sogo云",
+    "package_scope": [
+      "基础版",
+      "优选版",
+      "强化版",
+      "顶配版",
+      "小包·年付版",
+      "基础餐不限时版",
+      "优选餐不限时版",
+      "强化餐不限时版",
+      "至尊餐不限时版"
+    ],
+    "import_permission": "official_client_only",
+    "conditions": [
+      "订阅链接：不提供，只能使用自研官方客户端",
+      "第三方客户端：不支持导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不提供订阅链接或不支持第三方客户端，使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "stardream",
+    "airport_name": "星岛梦",
+    "package_scope": [
+      "超量150G",
+      "进阶300G",
+      "闪光500G",
+      "旗舰1T版",
+      "贴心小包（全 IPLC 专线）",
+      "永久不限时 100",
+      "永久不限时 300",
+      "永久不限时 1TB",
+      "定制套餐"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：官方不推荐导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "lightspeed",
+    "airport_name": "光速云",
+    "package_scope": [
+      "极速版",
+      "流光版",
+      "量子版",
+      "无界版",
+      "轻量版",
+      "不限时套餐",
+      "定制套餐（美国原生家宽 IP，全 IPLC 专线接入）"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：官方不推荐导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  },
+  {
+    "airport_id": "u1s1",
+    "airport_name": "U1S1",
+    "package_scope": [
+      "普通人真够了包",
+      "你以为用不到包",
+      "瘾大就拉满包",
+      "我全都要包",
+      "就是好用包",
+      "定制包"
+    ],
+    "import_permission": "discouraged",
+    "conditions": [
+      "订阅链接：不推荐使用，避免订阅外泄被他人盗用导致节点拥挤",
+      "第三方客户端：官方不推荐导入 Clash、小火箭等"
+    ],
+    "requires_support": false,
+    "summary": "品牌资料写明不推荐使用订阅链接和第三方客户端，建议使用官方客户端。",
+    "listed_clients": null,
+    "source_id": "owner-md-2026-12-03",
+    "source_label": "站长提供的品牌资料",
+    "verified_at": "2026-12-03",
+    "verification_level": 1,
+    "publication_status": "published"
+  }
+]

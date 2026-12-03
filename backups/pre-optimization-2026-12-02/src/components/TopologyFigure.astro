@@ -1,0 +1,33 @@
+---
+// 网络拓扑概念示意图：仅说明“客户端 → 协议/传输 → 服务端”的概念关系，并非任何机场的真实节点拓扑。
+---
+<figure class="topology">
+  <svg viewBox="0 0 520 340" role="img" aria-labelledby="topo-title topo-desc">
+    <title id="topo-title">V2Ray 连接概念示意图</title>
+    <desc id="topo-desc">客户端通过订阅获取配置，经过协议与传输层，连接到服务端入口与出口。仅为概念示意，不代表任何机场的真实节点拓扑。</desc>
+    <defs>
+      <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#2563EB" /><stop offset="1" stop-color="#44CCBD" /></linearGradient>
+    </defs>
+    <g stroke="#263D54" stroke-width="1.4" fill="none">
+      <path d="M96 90 L250 170" /><path d="M96 170 L250 170" /><path d="M96 250 L250 170" />
+      <path d="M290 170 L424 92" /><path d="M290 170 L424 170" /><path d="M290 170 L424 248" />
+    </g>
+    <path d="M96 170 L250 170 L424 170" stroke="url(#tg)" stroke-width="2.4" fill="none" stroke-dasharray="6 6" />
+    <g font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#A8B8CB">
+      <text x="20" y="64">CLIENT</text><text x="226" y="120">PROTOCOL</text><text x="400" y="64">SERVER</text>
+    </g>
+    <g font-size="13" fill="#F1F5F9" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif">
+      <rect x="20" y="74" width="96" height="32" rx="8" fill="#142338" stroke="#2563EB" /><text x="36" y="95">v2rayN</text>
+      <rect x="20" y="154" width="96" height="32" rx="8" fill="#142338" stroke="#2563EB" /><text x="36" y="175">v2rayNG</text>
+      <rect x="20" y="234" width="96" height="32" rx="8" fill="#142338" stroke="#8B7CF6" /><text x="30" y="255">官方客户端</text>
+      <rect x="214" y="140" width="112" height="60" rx="12" fill="#101D30" stroke="#44CCBD" />
+      <text x="232" y="166" font-family="JetBrains Mono, Consolas, monospace" fill="#44CCBD">VMess/VLESS</text>
+      <text x="236" y="186" font-size="12" fill="#A8B8CB">TLS · WS · TCP</text>
+      <rect x="404" y="76" width="96" height="32" rx="8" fill="#142338" stroke="#263D54" /><text x="420" y="97">入口 A</text>
+      <rect x="404" y="154" width="96" height="32" rx="8" fill="#142338" stroke="#263D54" /><text x="420" y="175">入口 B</text>
+      <rect x="404" y="232" width="96" height="32" rx="8" fill="#142338" stroke="#263D54" /><text x="420" y="253">入口 C</text>
+    </g>
+    <text x="20" y="316" font-size="12" fill="#A8B8CB" font-family="Noto Sans SC, PingFang SC, Microsoft YaHei, sans-serif">订阅 → 解析配置 → 协议封装 → 传输/加密 → 服务端</text>
+  </svg>
+  <figcaption>概念示意图：说明客户端、协议与服务端的关系，不代表任何机场的真实节点、线路或拓扑。</figcaption>
+</figure>

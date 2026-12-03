@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SortableTable from '../../components/SortableTable.astro';
+import { yuan, perMonth } from '../../utils/site';
+import { yearlyPlans, perGb } from '../../utils/plans';
+---
+<BaseLayout title="V2Ray机场年付价格：年付套餐、折月成本与一次付清说明" description="V2Ray机场年付套餐比较：列出20家机场全部年付套餐的年付总价、年付折月与每GB成本，说明年付需一次付清、不能按折月价按月购买，并对比月付连续12个月的成本。" crumbs={[{ name: '套餐价格', href: '/pricing/' }, { name: '年付套餐', href: '/pricing/yearly/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场年付套餐比较</h1>
+      <div class="notice" style="max-width:880px"><strong>年付折月 ≠ 月付价格。</strong>例如灵动云穿云 ¥99/年折合 ¥8.25/月，需要一次付清 ¥99，并不能每月支付 ¥8.25。年付锁定一年，如服务变化需自行承担风险，建议先用月付或短周期验证。</div>
+      <SortableTable id="yearly-table">
+        <table>
+          <caption>“月付×12”为同一套餐若连续按月付费12个月的标价总额，用于比较年付节省幅度；“—”表示该套餐无月付记录。</caption>
+          <thead><tr><th data-sort="num">#</th><th data-sort="text">品牌</th><th data-sort="text">套餐</th><th data-sort="num">月流量(GB)</th><th data-sort="num">年付总价</th><th data-sort="num">年付折月</th><th data-sort="num">月付×12</th><th data-sort="num">元/GB·月</th></tr></thead>
+          <tbody>
+            {yearlyPlans.map((x) => {
+              const y = x.plan.prices.yearly!.value;
+              const m12 = x.plan.prices.monthly ? x.plan.prices.monthly.value * 12 : null;
+              return (
+                <tr>
+                  <td class="num" data-v={x.brand.order}>{String(x.brand.order).padStart(2, '0')}</td>
+                  <td class="nowrap"><a href={`/brands/${x.brand.slug}/#pricing`}>{x.brand.name}</a></td>
+                  <td>{x.plan.name}</td>
+                  <td class="num" data-v={x.plan.traffic.gb ?? 0}>{x.plan.traffic.raw}</td>
+                  <td class="num" data-v={y}>{yuan(y)}</td>
+                  <td class="num" data-v={perMonth(y)}>{yuan(perMonth(y))}</td>
+                  <td class="num" data-v={m12 ?? 99999}>{m12 ? yuan(Math.round(m12 * 100) / 100) : '—'}</td>
+                  <td class="num" data-v={perGb(perMonth(y), x.plan.traffic.gb) ?? 999}>{perGb(perMonth(y), x.plan.traffic.gb) ?? '—'}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </SortableTable>
+      <p class="muted small" style="margin-top:14px">另见 <a href="/pricing/monthly/">月付套餐</a>、<a href="/articles/monthly-cost-calculation/">如何计算实际月均成本</a>。</p>
+    </div>
+  </section>
+</BaseLayout>

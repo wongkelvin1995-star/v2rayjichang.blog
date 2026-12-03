@@ -1,0 +1,133 @@
+{
+  "at": "2026-12-02T10:24:27.271Z",
+  "note": "本机回环测量，非真实网络；未运行 Lighthouse",
+  "totals": {
+    "html": 3686757,
+    "css": 19926,
+    "js": 17822,
+    "png": 61126,
+    "files": 138
+  },
+  "assets": [
+    {
+      "file": "_astro/account.astro_astro_type_script_index_0_lang.BVvzsVnb.js",
+      "bytes": 1988,
+      "gzip": 1001
+    },
+    {
+      "file": "_astro/BaseLayout.astro_astro_type_script_index_0_lang.COC5j62x.js",
+      "bytes": 4947,
+      "gzip": 2243
+    },
+    {
+      "file": "_astro/BaseLayout.B5BPLoh_.css",
+      "bytes": 19926,
+      "gzip": 5044
+    },
+    {
+      "file": "_astro/budget.astro_astro_type_script_index_0_lang.CBJKcqoF.js",
+      "bytes": 1819,
+      "gzip": 1106
+    },
+    {
+      "file": "_astro/calc.BXQNT4D6.js",
+      "bytes": 837,
+      "gzip": 541
+    },
+    {
+      "file": "_astro/client-match.astro_astro_type_script_index_0_lang.BwH8NCl0.js",
+      "bytes": 2318,
+      "gzip": 1215
+    },
+    {
+      "file": "_astro/compare.astro_astro_type_script_index_0_lang.DaYnVpZI.js",
+      "bytes": 2632,
+      "gzip": 1528
+    },
+    {
+      "file": "_astro/protocol-check.astro_astro_type_script_index_0_lang.DnwpIZZt.js",
+      "bytes": 1218,
+      "gzip": 760
+    },
+    {
+      "file": "_astro/store.bgAqCmAB.js",
+      "bytes": 468,
+      "gzip": 290
+    },
+    {
+      "file": "_astro/tooldata.CNCQd7XC.js",
+      "bytes": 430,
+      "gzip": 348
+    },
+    {
+      "file": "_astro/traffic.astro_astro_type_script_index_0_lang.Ce5cUOko.js",
+      "bytes": 1165,
+      "gzip": 744
+    }
+  ],
+  "timings": [
+    {
+      "page": "/",
+      "domContentLoaded": 132,
+      "load": 543,
+      "lcp": 564,
+      "cls": 0,
+      "htmlBytes": 147865,
+      "requests": 4
+    },
+    {
+      "page": "/brands/",
+      "domContentLoaded": 213,
+      "load": 213,
+      "lcp": 220,
+      "cls": 0,
+      "htmlBytes": 63701,
+      "requests": 4
+    },
+    {
+      "page": "/brands/lingdongyun/",
+      "domContentLoaded": 262,
+      "load": 262,
+      "lcp": 264,
+      "cls": 0,
+      "htmlBytes": 37386,
+      "requests": 4
+    },
+    {
+      "page": "/compatibility/",
+      "domContentLoaded": 190,
+      "load": 191,
+      "lcp": 208,
+      "cls": 0,
+      "htmlBytes": 55172,
+      "requests": 4
+    },
+    {
+      "page": "/pricing/",
+      "domContentLoaded": 234,
+      "load": 234,
+      "lcp": 240,
+      "cls": 0,
+      "htmlBytes": 33469,
+      "requests": 4
+    },
+    {
+      "page": "/articles/v2ray-jichang-2027-checklist/",
+      "domContentLoaded": 27,
+      "load": 30,
+      "lcp": 240,
+      "cls": 0,
+      "htmlBytes": 23468,
+      "requests": 4
+    },
+    {
+      "page": "/tools/budget/",
+      "domContentLoaded": 154,
+      "load": 174,
+      "lcp": 164,
+      "cls": 0,
+      "htmlBytes": 74847,
+      "requests": 7
+    }
+  ]
+}

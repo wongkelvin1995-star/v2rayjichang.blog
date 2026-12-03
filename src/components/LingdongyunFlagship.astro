@@ -1,0 +1,65 @@
+---
+// 灵动云首位推荐专区：第三方订阅规则来自统一数据中心的已发布记录（站长书面确认，2026-12-01）。
+import PermissionBadge from './PermissionBadge.astro';
+import RegisterButton from './RegisterButton.astro';
+import { brandBySlug, pricing, yuan } from '../utils/site';
+import { permissionsFor } from '../utils/v2ray';
+const b = brandBySlug('lingdongyun')!;
+const perms = permissionsFor('lingdongyun');
+const permOf = (plan: string) => perms.find((p) => p.package_scope.includes(plan));
+const plans = pricing.lingdongyun.filter((p) => (p.prices.monthly || p.prices.yearly) && !p.name.includes('定制'));
+const cond = perms.find((p) => p.import_permission === 'conditional');
+---
+<section class="section" id="flagship" aria-labelledby="flagship-title">
+  <div class="wrap">
+    <div class="flagship">
+      <div>
+        <span class="ribbon">★ 站方首位推荐 · 灵动云</span>
+        <h2 id="flagship-title" style="margin-top:14px">灵动云：套餐与第三方订阅规则</h2>
+        <p>灵动云在本站展示顺序中固定排在第一位（站方指定顺序，不是测速排名）。公开档案显示它提供月付到三年付的完整周期、700GB 与 1.5TB 的高流量档，以及一次性总量包。</p>
+        {cond && (
+          <div class="notice info small">
+            <strong>第三方订阅规则（已核查）：</strong>{cond.conditions.join('；')}。其余套餐使用官方客户端。
+            领取到的配置在哪些客户端可用，取决于客服提供的配置格式，请对照 <a href="/compatibility/">兼容性查询中心</a> 与 <a href="/subscription/formats/">订阅格式说明</a>。核查日期 {cond.verified_at}。
+          </div>
+        )}
+        <div class="row" style="margin-top:16px">
+          <span class="coupon-row" style="flex:1;min-width:240px">
+            <span>优惠码 <code>ld888</code> <span class="muted xs">8折（用户已确认）</span></span>
+            <button class="btn btn-sm" type="button" data-copy="ld888" aria-label="复制灵动云优惠码 ld888">复制</button>
+          </span>
+        </div>
+        <p class="muted xs" style="margin-top:6px">{b.coupon.scope}</p>
+      </div>
+      <div class="stack">
+        <div class="table-wrap">
+          <table>
+            <caption>灵动云周期套餐（历史公开档案标价，元）</caption>
+            <thead><tr><th scope="col">套餐</th><th scope="col">流量</th><th scope="col" class="num">月付</th><th scope="col" class="num">年付</th><th scope="col">订阅方式</th></tr></thead>
+            <tbody>
+              {plans.map((p) => {
+                const pm = permOf(p.name);
+                return (
+                  <tr>
+                    <td class="nowrap">{p.name}</td>
+                    <td class="nowrap">{p.traffic.raw}</td>
+                    <td class="num">{yuan(p.prices.monthly?.value)}</td>
+                    <td class="num">{yuan(p.prices.yearly?.value)}</td>
+                    <td>{pm && <PermissionBadge permission={pm.import_permission!} />}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <p class="muted xs mb0">年付价格需一次付清，并非可按月购买；“—”表示该周期没有公开标价。</p>
+        <div class="grid grid-2" style="gap:10px">
+          <a class="btn" href="/brands/lingdongyun/">品牌完整资料</a>
+          <a class="btn" href="/brands/lingdongyun/#clients">客户端与下载安装</a>
+        </div>
+        <RegisterButton brand={b} label="前往灵动云注册（推广链接）" />
+        <p class="muted xs mb0">商业披露：该入口为推广链接，本站可能获得佣金。</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,4033 @@
+{
+  "fetchedAt": "2026-12-02T14:59:35.838Z",
+  "items": [
+    {
+      "id": "v2ray-core",
+      "source": "github",
+      "repo": "v2fly/v2ray-core",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/v2fly/v2ray-core",
+      "description": "A platform for building proxies to bypass network restrictions.",
+      "homepage": "https://v2fly.org",
+      "license": "MIT",
+      "archived": false,
+      "owner": "v2fly",
+      "version": "v5.53.0",
+      "releaseName": "v5.53.0",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-08-02T22:46:29Z",
+      "releaseUrl": "https://github.com/v2fly/v2ray-core/releases/tag/v5.53.0",
+      "releasesUrl": "https://github.com/v2fly/v2ray-core/releases",
+      "assets": [
+        {
+          "name": "Release",
+          "size": 70697,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/Release",
+          "updatedAt": "2026-08-21T16:49:28Z"
+        },
+        {
+          "name": "Release.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/Release.dgst",
+          "updatedAt": "2026-08-21T16:49:30Z"
+        },
+        {
+          "name": "Release.unsigned",
+          "size": 70557,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/Release.unsigned",
+          "updatedAt": "2026-08-02T22:52:07Z"
+        },
+        {
+          "name": "Release.unsigned.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/Release.unsigned.dgst",
+          "updatedAt": "2026-08-02T22:52:06Z"
+        },
+        {
+          "name": "v2ray-android-arm64-v8a.zip",
+          "size": 18773863,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-android-arm64-v8a.zip",
+          "updatedAt": "2026-08-02T22:50:46Z"
+        },
+        {
+          "name": "v2ray-android-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-android-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:45Z"
+        },
+        {
+          "name": "v2ray-dragonfly-64.zip",
+          "size": 18870257,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-dragonfly-64.zip",
+          "updatedAt": "2026-08-02T22:48:58Z"
+        },
+        {
+          "name": "v2ray-dragonfly-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-dragonfly-64.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:57Z"
+        },
+        {
+          "name": "v2ray-extra.zip",
+          "size": 296846,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-extra.zip",
+          "updatedAt": "2026-08-02T22:52:08Z"
+        },
+        {
+          "name": "v2ray-freebsd-32.zip",
+          "size": 18238120,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-32.zip",
+          "updatedAt": "2026-08-02T22:48:37Z"
+        },
+        {
+          "name": "v2ray-freebsd-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-32.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:36Z"
+        },
+        {
+          "name": "v2ray-freebsd-64.zip",
+          "size": 19135274,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-64.zip",
+          "updatedAt": "2026-08-02T22:48:56Z"
+        },
+        {
+          "name": "v2ray-freebsd-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-64.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:55Z"
+        },
+        {
+          "name": "v2ray-freebsd-arm32-v6.zip",
+          "size": 18175017,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-arm32-v6.zip",
+          "updatedAt": "2026-08-02T22:51:15Z"
+        },
+        {
+          "name": "v2ray-freebsd-arm32-v6.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-arm32-v6.zip.dgst",
+          "updatedAt": "2026-08-02T22:51:14Z"
+        },
+        {
+          "name": "v2ray-freebsd-arm32-v7a.zip",
+          "size": 18157378,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-arm32-v7a.zip",
+          "updatedAt": "2026-08-02T22:50:03Z"
+        },
+        {
+          "name": "v2ray-freebsd-arm32-v7a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-arm32-v7a.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:01Z"
+        },
+        {
+          "name": "v2ray-freebsd-arm64-v8a.zip",
+          "size": 17694060,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-arm64-v8a.zip",
+          "updatedAt": "2026-08-02T22:50:46Z"
+        },
+        {
+          "name": "v2ray-freebsd-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:45Z"
+        },
+        {
+          "name": "v2ray-linux-32.zip",
+          "size": 18392999,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-32.zip",
+          "updatedAt": "2026-08-02T22:48:38Z"
+        },
+        {
+          "name": "v2ray-linux-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-32.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:37Z"
+        },
+        {
+          "name": "v2ray-linux-64-pie.zip",
+          "size": 20310018,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-64-pie.zip",
+          "updatedAt": "2026-08-02T22:50:24Z"
+        },
+        {
+          "name": "v2ray-linux-64-pie.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-64-pie.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:23Z"
+        },
+        {
+          "name": "v2ray-linux-64.zip",
+          "size": 19386738,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-64.zip",
+          "updatedAt": "2026-08-02T22:49:50Z"
+        },
+        {
+          "name": "v2ray-linux-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-64.zip.dgst",
+          "updatedAt": "2026-08-02T22:49:48Z"
+        },
+        {
+          "name": "v2ray-linux-arm32-v5.zip",
+          "size": 18312696,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm32-v5.zip",
+          "updatedAt": "2026-08-02T22:48:58Z"
+        },
+        {
+          "name": "v2ray-linux-arm32-v5.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm32-v5.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:57Z"
+        },
+        {
+          "name": "v2ray-linux-arm32-v6.zip",
+          "size": 18306031,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm32-v6.zip",
+          "updatedAt": "2026-08-02T22:48:38Z"
+        },
+        {
+          "name": "v2ray-linux-arm32-v6.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm32-v6.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:37Z"
+        },
+        {
+          "name": "v2ray-linux-arm32-v7a.zip",
+          "size": 18287507,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm32-v7a.zip",
+          "updatedAt": "2026-08-02T22:48:03Z"
+        },
+        {
+          "name": "v2ray-linux-arm32-v7a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm32-v7a.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:01Z"
+        },
+        {
+          "name": "v2ray-linux-arm64-v8a-pie.zip",
+          "size": 18842615,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm64-v8a-pie.zip",
+          "updatedAt": "2026-08-02T22:49:44Z"
+        },
+        {
+          "name": "v2ray-linux-arm64-v8a-pie.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm64-v8a-pie.zip.dgst",
+          "updatedAt": "2026-08-02T22:49:42Z"
+        },
+        {
+          "name": "v2ray-linux-arm64-v8a.zip",
+          "size": 17930791,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm64-v8a.zip",
+          "updatedAt": "2026-08-02T22:50:12Z"
+        },
+        {
+          "name": "v2ray-linux-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:11Z"
+        },
+        {
+          "name": "v2ray-linux-loong64.zip",
+          "size": 18412796,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-loong64.zip",
+          "updatedAt": "2026-08-02T22:50:10Z"
+        },
+        {
+          "name": "v2ray-linux-loong64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-loong64.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:08Z"
+        },
+        {
+          "name": "v2ray-linux-mips32.zip",
+          "size": 17644701,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips32.zip",
+          "updatedAt": "2026-08-02T22:49:18Z"
+        },
+        {
+          "name": "v2ray-linux-mips32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips32.zip.dgst",
+          "updatedAt": "2026-08-02T22:49:17Z"
+        },
+        {
+          "name": "v2ray-linux-mips32le.zip",
+          "size": 17535667,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips32le.zip",
+          "updatedAt": "2026-08-02T22:49:48Z"
+        },
+        {
+          "name": "v2ray-linux-mips32le.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips32le.zip.dgst",
+          "updatedAt": "2026-08-02T22:49:47Z"
+        },
+        {
+          "name": "v2ray-linux-mips64.zip",
+          "size": 17353614,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips64.zip",
+          "updatedAt": "2026-08-02T22:50:33Z"
+        },
+        {
+          "name": "v2ray-linux-mips64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips64.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:32Z"
+        },
+        {
+          "name": "v2ray-linux-mips64le.zip",
+          "size": 17237623,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips64le.zip",
+          "updatedAt": "2026-08-02T22:50:29Z"
+        },
+        {
+          "name": "v2ray-linux-mips64le.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips64le.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:28Z"
+        },
+        {
+          "name": "v2ray-linux-riscv64.zip",
+          "size": 18272406,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-riscv64.zip",
+          "updatedAt": "2026-08-02T22:48:41Z"
+        },
+        {
+          "name": "v2ray-linux-riscv64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-riscv64.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:39Z"
+        },
+        {
+          "name": "v2ray-macos-64.zip",
+          "size": 19509781,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-macos-64.zip",
+          "updatedAt": "2026-08-02T22:49:17Z"
+        },
+        {
+          "name": "v2ray-macos-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-macos-64.zip.dgst",
+          "updatedAt": "2026-08-02T22:49:15Z"
+        },
+        {
+          "name": "v2ray-macos-arm64-v8a.zip",
+          "size": 18358846,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-macos-arm64-v8a.zip",
+          "updatedAt": "2026-08-02T22:49:03Z"
+        },
+        {
+          "name": "v2ray-macos-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-macos-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-08-02T22:49:02Z"
+        },
+        {
+          "name": "v2ray-openbsd-32.zip",
+          "size": 18161308,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-32.zip",
+          "updatedAt": "2026-08-02T22:48:59Z"
+        },
+        {
+          "name": "v2ray-openbsd-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-32.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:58Z"
+        },
+        {
+          "name": "v2ray-openbsd-64.zip",
+          "size": 19052938,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-64.zip",
+          "updatedAt": "2026-08-02T22:48:59Z"
+        },
+        {
+          "name": "v2ray-openbsd-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-64.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:58Z"
+        },
+        {
+          "name": "v2ray-openbsd-arm32-v6.zip",
+          "size": 18098852,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-arm32-v6.zip",
+          "updatedAt": "2026-08-02T22:50:30Z"
+        },
+        {
+          "name": "v2ray-openbsd-arm32-v6.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-arm32-v6.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:28Z"
+        },
+        {
+          "name": "v2ray-openbsd-arm32-v7a.zip",
+          "size": 18079598,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-arm32-v7a.zip",
+          "updatedAt": "2026-08-02T22:51:09Z"
+        },
+        {
+          "name": "v2ray-openbsd-arm32-v7a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-arm32-v7a.zip.dgst",
+          "updatedAt": "2026-08-02T22:51:08Z"
+        },
+        {
+          "name": "v2ray-openbsd-arm64-v8a.zip",
+          "size": 17625570,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-arm64-v8a.zip",
+          "updatedAt": "2026-08-02T22:50:34Z"
+        },
+        {
+          "name": "v2ray-openbsd-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-openbsd-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:32Z"
+        },
+        {
+          "name": "v2ray-windows-32.zip",
+          "size": 18739706,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-32.zip",
+          "updatedAt": "2026-08-02T22:49:35Z"
+        },
+        {
+          "name": "v2ray-windows-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-32.zip.dgst",
+          "updatedAt": "2026-08-02T22:49:33Z"
+        },
+        {
+          "name": "v2ray-windows-64.zip",
+          "size": 19363950,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-64.zip",
+          "updatedAt": "2026-08-02T22:48:07Z"
+        },
+        {
+          "name": "v2ray-windows-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-64.zip.dgst",
+          "updatedAt": "2026-08-02T22:48:05Z"
+        },
+        {
+          "name": "v2ray-windows-arm64-v8a.zip",
+          "size": 17736372,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-arm64-v8a.zip",
+          "updatedAt": "2026-08-02T22:50:03Z"
+        },
+        {
+          "name": "v2ray-windows-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-08-02T22:50:02Z"
+        }
+      ]
+    },
+    {
+      "id": "xray-core",
+      "source": "github",
+      "repo": "XTLS/Xray-core",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/XTLS/Xray-core",
+      "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+      "homepage": "https://t.me/projectXray",
+      "license": "MPL-2.0",
+      "archived": false,
+      "owner": "XTLS",
+      "version": "v26.11.9",
+      "releaseName": "Xray-core v26.11.9",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-11-09T05:31:16Z",
+      "releaseUrl": "https://github.com/XTLS/Xray-core/releases/tag/v26.11.9",
+      "releasesUrl": "https://github.com/XTLS/Xray-core/releases",
+      "assets": [
+        {
+          "name": "Xray-android-amd64.zip",
+          "size": 16900215,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-android-amd64.zip",
+          "updatedAt": "2026-11-09T05:32:56Z"
+        },
+        {
+          "name": "Xray-android-amd64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-android-amd64.zip.dgst",
+          "updatedAt": "2026-11-09T05:32:54Z"
+        },
+        {
+          "name": "Xray-android-arm64-v8a.zip",
+          "size": 15621040,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-android-arm64-v8a.zip",
+          "updatedAt": "2026-11-09T05:36:18Z"
+        },
+        {
+          "name": "Xray-android-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-android-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-11-09T05:36:17Z"
+        },
+        {
+          "name": "Xray-freebsd-32.zip",
+          "size": 15489529,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-32.zip",
+          "updatedAt": "2026-11-09T05:34:10Z"
+        },
+        {
+          "name": "Xray-freebsd-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-32.zip.dgst",
+          "updatedAt": "2026-11-09T05:34:08Z"
+        },
+        {
+          "name": "Xray-freebsd-64.zip",
+          "size": 16205981,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-64.zip",
+          "updatedAt": "2026-11-09T05:33:06Z"
+        },
+        {
+          "name": "Xray-freebsd-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-64.zip.dgst",
+          "updatedAt": "2026-11-09T05:33:04Z"
+        },
+        {
+          "name": "Xray-freebsd-arm32-v7a.zip",
+          "size": 15455002,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-arm32-v7a.zip",
+          "updatedAt": "2026-11-09T05:37:28Z"
+        },
+        {
+          "name": "Xray-freebsd-arm32-v7a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-arm32-v7a.zip.dgst",
+          "updatedAt": "2026-11-09T05:37:26Z"
+        },
+        {
+          "name": "Xray-freebsd-arm64-v8a.zip",
+          "size": 14762847,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-arm64-v8a.zip",
+          "updatedAt": "2026-11-09T05:35:51Z"
+        },
+        {
+          "name": "Xray-freebsd-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:49Z"
+        },
+        {
+          "name": "Xray-linux-32.zip",
+          "size": 15985369,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-32.zip",
+          "updatedAt": "2026-11-09T05:33:14Z"
+        },
+        {
+          "name": "Xray-linux-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-32.zip.dgst",
+          "updatedAt": "2026-11-09T05:33:13Z"
+        },
+        {
+          "name": "Xray-linux-64.zip",
+          "size": 16754078,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip",
+          "updatedAt": "2026-11-09T05:33:07Z"
+        },
+        {
+          "name": "Xray-linux-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip.dgst",
+          "updatedAt": "2026-11-09T05:33:05Z"
+        },
+        {
+          "name": "Xray-linux-arm32-v5.zip",
+          "size": 15995406,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v5.zip",
+          "updatedAt": "2026-11-09T05:35:38Z"
+        },
+        {
+          "name": "Xray-linux-arm32-v5.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v5.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:36Z"
+        },
+        {
+          "name": "Xray-linux-arm32-v6.zip",
+          "size": 15986365,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v6.zip",
+          "updatedAt": "2026-11-09T05:35:31Z"
+        },
+        {
+          "name": "Xray-linux-arm32-v6.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v6.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:29Z"
+        },
+        {
+          "name": "Xray-linux-arm32-v7a.zip",
+          "size": 15967355,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v7a.zip",
+          "updatedAt": "2026-11-09T05:33:09Z"
+        },
+        {
+          "name": "Xray-linux-arm32-v7a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v7a.zip.dgst",
+          "updatedAt": "2026-11-09T05:33:08Z"
+        },
+        {
+          "name": "Xray-linux-arm64-v8a.zip",
+          "size": 15231921,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm64-v8a.zip",
+          "updatedAt": "2026-11-09T05:35:45Z"
+        },
+        {
+          "name": "Xray-linux-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:42Z"
+        },
+        {
+          "name": "Xray-linux-loong64.zip",
+          "size": 15850075,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-loong64.zip",
+          "updatedAt": "2026-11-09T05:33:24Z"
+        },
+        {
+          "name": "Xray-linux-loong64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-loong64.zip.dgst",
+          "updatedAt": "2026-11-09T05:33:23Z"
+        },
+        {
+          "name": "Xray-linux-mips32.zip",
+          "size": 24865673,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips32.zip",
+          "updatedAt": "2026-11-09T05:33:32Z"
+        },
+        {
+          "name": "Xray-linux-mips32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips32.zip.dgst",
+          "updatedAt": "2026-11-09T05:33:29Z"
+        },
+        {
+          "name": "Xray-linux-mips32le.zip",
+          "size": 24722238,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips32le.zip",
+          "updatedAt": "2026-11-09T05:33:59Z"
+        },
+        {
+          "name": "Xray-linux-mips32le.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips32le.zip.dgst",
+          "updatedAt": "2026-11-09T05:33:57Z"
+        },
+        {
+          "name": "Xray-linux-mips64.zip",
+          "size": 14829892,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips64.zip",
+          "updatedAt": "2026-11-09T05:35:28Z"
+        },
+        {
+          "name": "Xray-linux-mips64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips64.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:26Z"
+        },
+        {
+          "name": "Xray-linux-mips64le.zip",
+          "size": 14748938,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips64le.zip",
+          "updatedAt": "2026-11-09T05:36:33Z"
+        },
+        {
+          "name": "Xray-linux-mips64le.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips64le.zip.dgst",
+          "updatedAt": "2026-11-09T05:36:31Z"
+        },
+        {
+          "name": "Xray-linux-ppc64.zip",
+          "size": 15351423,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-ppc64.zip",
+          "updatedAt": "2026-11-09T05:35:12Z"
+        },
+        {
+          "name": "Xray-linux-ppc64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-ppc64.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:10Z"
+        },
+        {
+          "name": "Xray-linux-ppc64le.zip",
+          "size": 15330651,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-ppc64le.zip",
+          "updatedAt": "2026-11-09T05:34:23Z"
+        },
+        {
+          "name": "Xray-linux-ppc64le.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-ppc64le.zip.dgst",
+          "updatedAt": "2026-11-09T05:34:20Z"
+        },
+        {
+          "name": "Xray-linux-riscv64.zip",
+          "size": 15938762,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-riscv64.zip",
+          "updatedAt": "2026-11-09T05:37:24Z"
+        },
+        {
+          "name": "Xray-linux-riscv64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-riscv64.zip.dgst",
+          "updatedAt": "2026-11-09T05:37:22Z"
+        },
+        {
+          "name": "Xray-linux-s390x.zip",
+          "size": 16301981,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-s390x.zip",
+          "updatedAt": "2026-11-09T05:35:11Z"
+        },
+        {
+          "name": "Xray-linux-s390x.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-s390x.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:08Z"
+        },
+        {
+          "name": "Xray-macos-64.zip",
+          "size": 16509590,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-64.zip",
+          "updatedAt": "2026-11-09T05:32:50Z"
+        },
+        {
+          "name": "Xray-macos-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-64.zip.dgst",
+          "updatedAt": "2026-11-09T05:32:48Z"
+        },
+        {
+          "name": "Xray-macos-arm64-v8a.zip",
+          "size": 15319055,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-arm64-v8a.zip",
+          "updatedAt": "2026-11-09T05:32:58Z"
+        },
+        {
+          "name": "Xray-macos-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-11-09T05:32:56Z"
+        },
+        {
+          "name": "Xray-openbsd-32.zip",
+          "size": 15375866,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-32.zip",
+          "updatedAt": "2026-11-09T05:35:10Z"
+        },
+        {
+          "name": "Xray-openbsd-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-32.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:08Z"
+        },
+        {
+          "name": "Xray-openbsd-64.zip",
+          "size": 16082256,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-64.zip",
+          "updatedAt": "2026-11-09T05:32:46Z"
+        },
+        {
+          "name": "Xray-openbsd-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-64.zip.dgst",
+          "updatedAt": "2026-11-09T05:32:44Z"
+        },
+        {
+          "name": "Xray-openbsd-arm32-v7a.zip",
+          "size": 15341531,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-arm32-v7a.zip",
+          "updatedAt": "2026-11-09T05:35:39Z"
+        },
+        {
+          "name": "Xray-openbsd-arm32-v7a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-arm32-v7a.zip.dgst",
+          "updatedAt": "2026-11-09T05:35:37Z"
+        },
+        {
+          "name": "Xray-openbsd-arm64-v8a.zip",
+          "size": 14654316,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-arm64-v8a.zip",
+          "updatedAt": "2026-11-09T05:34:04Z"
+        },
+        {
+          "name": "Xray-openbsd-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-11-09T05:34:02Z"
+        },
+        {
+          "name": "Xray-win7-32.zip",
+          "size": 16381274,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-win7-32.zip",
+          "updatedAt": "2026-11-09T05:34:43Z"
+        },
+        {
+          "name": "Xray-win7-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-win7-32.zip.dgst",
+          "updatedAt": "2026-11-09T05:34:42Z"
+        },
+        {
+          "name": "Xray-win7-64.zip",
+          "size": 16699142,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-win7-64.zip",
+          "updatedAt": "2026-11-09T05:44:23Z"
+        },
+        {
+          "name": "Xray-win7-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-win7-64.zip.dgst",
+          "updatedAt": "2026-11-09T05:44:21Z"
+        },
+        {
+          "name": "Xray-windows-32.zip",
+          "size": 16380276,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-32.zip",
+          "updatedAt": "2026-11-09T05:32:40Z"
+        },
+        {
+          "name": "Xray-windows-32.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-32.zip.dgst",
+          "updatedAt": "2026-11-09T05:32:39Z"
+        },
+        {
+          "name": "Xray-windows-64.zip",
+          "size": 16697596,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-64.zip",
+          "updatedAt": "2026-11-09T05:34:17Z"
+        },
+        {
+          "name": "Xray-windows-64.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-64.zip.dgst",
+          "updatedAt": "2026-11-09T05:34:15Z"
+        },
+        {
+          "name": "Xray-windows-arm64-v8a.zip",
+          "size": 15008516,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-arm64-v8a.zip",
+          "updatedAt": "2026-11-09T05:33:47Z"
+        },
+        {
+          "name": "Xray-windows-arm64-v8a.zip.dgst",
+          "size": 299,
+          "url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-arm64-v8a.zip.dgst",
+          "updatedAt": "2026-11-09T05:33:45Z"
+        }
+      ]
+    },
+    {
+      "id": "v2rayn",
+      "source": "github",
+      "repo": "2dust/v2rayN",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/2dust/v2rayN",
+      "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+      "homepage": "https://v2rayn.2dust.link",
+      "license": "GPL-3.0",
+      "archived": false,
+      "owner": "2dust",
+      "version": "7.25.6",
+      "releaseName": "",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-10-11T05:59:58Z",
+      "releaseUrl": "https://github.com/2dust/v2rayN/releases/tag/7.25.6",
+      "releasesUrl": "https://github.com/2dust/v2rayN/releases",
+      "assets": [
+        {
+          "name": "v2rayN-linux-64.deb",
+          "size": 86619748,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.deb",
+          "updatedAt": "2026-10-11T06:03:14Z"
+        },
+        {
+          "name": "v2rayN-linux-64.deb.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.deb.sig",
+          "updatedAt": "2026-10-11T06:03:16Z"
+        },
+        {
+          "name": "v2rayN-linux-64.zip",
+          "size": 142814357,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.zip",
+          "updatedAt": "2026-10-11T06:01:59Z"
+        },
+        {
+          "name": "v2rayN-linux-64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.zip.sig",
+          "updatedAt": "2026-10-11T06:02:01Z"
+        },
+        {
+          "name": "v2rayN-linux-arm64.deb",
+          "size": 78251484,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.deb",
+          "updatedAt": "2026-10-11T06:03:11Z"
+        },
+        {
+          "name": "v2rayN-linux-arm64.deb.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.deb.sig",
+          "updatedAt": "2026-10-11T06:03:16Z"
+        },
+        {
+          "name": "v2rayN-linux-arm64.zip",
+          "size": 134147380,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.zip",
+          "updatedAt": "2026-10-11T06:02:05Z"
+        },
+        {
+          "name": "v2rayN-linux-arm64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.zip.sig",
+          "updatedAt": "2026-10-11T06:02:07Z"
+        },
+        {
+          "name": "v2rayN-linux-loong64.deb",
+          "size": 74266148,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-loong64.deb",
+          "updatedAt": "2026-10-11T06:19:31Z"
+        },
+        {
+          "name": "v2rayN-linux-loong64.deb.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-loong64.deb.sig",
+          "updatedAt": "2026-10-11T06:19:33Z"
+        },
+        {
+          "name": "v2rayN-linux-rhel-64.rpm",
+          "size": 95991224,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-64.rpm",
+          "updatedAt": "2026-10-11T06:05:50Z"
+        },
+        {
+          "name": "v2rayN-linux-rhel-64.rpm.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-64.rpm.sig",
+          "updatedAt": "2026-10-11T06:05:53Z"
+        },
+        {
+          "name": "v2rayN-linux-rhel-arm64.rpm",
+          "size": 89654209,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-arm64.rpm",
+          "updatedAt": "2026-10-11T06:05:45Z"
+        },
+        {
+          "name": "v2rayN-linux-rhel-arm64.rpm.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-arm64.rpm.sig",
+          "updatedAt": "2026-10-11T06:05:52Z"
+        },
+        {
+          "name": "v2rayN-linux-rhel-loong64.rpm",
+          "size": 85261781,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-loong64.rpm",
+          "updatedAt": "2026-10-11T06:29:46Z"
+        },
+        {
+          "name": "v2rayN-linux-rhel-loong64.rpm.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-loong64.rpm.sig",
+          "updatedAt": "2026-10-11T06:29:48Z"
+        },
+        {
+          "name": "v2rayN-linux-rhel-riscv64.rpm",
+          "size": 88744588,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-riscv64.rpm",
+          "updatedAt": "2026-10-11T06:24:22Z"
+        },
+        {
+          "name": "v2rayN-linux-rhel-riscv64.rpm.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-rhel-riscv64.rpm.sig",
+          "updatedAt": "2026-10-11T06:24:24Z"
+        },
+        {
+          "name": "v2rayN-linux-riscv64.deb",
+          "size": 147686188,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-riscv64.deb",
+          "updatedAt": "2026-10-11T06:17:07Z"
+        },
+        {
+          "name": "v2rayN-linux-riscv64.deb.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-riscv64.deb.sig",
+          "updatedAt": "2026-10-11T06:17:09Z"
+        },
+        {
+          "name": "v2rayN-macos-64.dmg",
+          "size": 142743437,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.dmg",
+          "updatedAt": "2026-10-11T06:03:31Z"
+        },
+        {
+          "name": "v2rayN-macos-64.dmg.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.dmg.sig",
+          "updatedAt": "2026-10-11T06:03:32Z"
+        },
+        {
+          "name": "v2rayN-macos-64.zip",
+          "size": 144964687,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.zip",
+          "updatedAt": "2026-10-11T06:02:21Z"
+        },
+        {
+          "name": "v2rayN-macos-64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.zip.sig",
+          "updatedAt": "2026-10-11T06:02:22Z"
+        },
+        {
+          "name": "v2rayN-macos-arm64.dmg",
+          "size": 135534635,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.dmg",
+          "updatedAt": "2026-10-11T06:03:34Z"
+        },
+        {
+          "name": "v2rayN-macos-arm64.dmg.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.dmg.sig",
+          "updatedAt": "2026-10-11T06:03:35Z"
+        },
+        {
+          "name": "v2rayN-macos-arm64.zip",
+          "size": 137451000,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.zip",
+          "updatedAt": "2026-10-11T06:02:23Z"
+        },
+        {
+          "name": "v2rayN-macos-arm64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.zip.sig",
+          "updatedAt": "2026-10-11T06:02:25Z"
+        },
+        {
+          "name": "v2rayN-public-key.asc",
+          "size": 547,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-public-key.asc",
+          "updatedAt": "2026-10-11T05:59:59Z"
+        },
+        {
+          "name": "v2rayN-windows-64-desktop.zip",
+          "size": 144735873,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64-desktop.zip",
+          "updatedAt": "2026-10-11T06:04:49Z"
+        },
+        {
+          "name": "v2rayN-windows-64-desktop.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64-desktop.zip.sig",
+          "updatedAt": "2026-10-11T06:04:51Z"
+        },
+        {
+          "name": "v2rayN-windows-64.zip",
+          "size": 168730000,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip",
+          "updatedAt": "2026-10-11T06:03:41Z"
+        },
+        {
+          "name": "v2rayN-windows-64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip.sig",
+          "updatedAt": "2026-10-11T06:03:42Z"
+        },
+        {
+          "name": "v2rayN-windows-86-desktop.zip",
+          "size": 145408272,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86-desktop.zip",
+          "updatedAt": "2026-10-11T06:04:05Z"
+        },
+        {
+          "name": "v2rayN-windows-86-desktop.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86-desktop.zip.sig",
+          "updatedAt": "2026-10-11T06:04:06Z"
+        },
+        {
+          "name": "v2rayN-windows-86.zip",
+          "size": 141128830,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86.zip",
+          "updatedAt": "2026-10-11T06:04:02Z"
+        },
+        {
+          "name": "v2rayN-windows-86.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86.zip.sig",
+          "updatedAt": "2026-10-11T06:04:03Z"
+        },
+        {
+          "name": "v2rayN-windows-arm64-desktop.zip",
+          "size": 134940538,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64-desktop.zip",
+          "updatedAt": "2026-10-11T06:04:50Z"
+        },
+        {
+          "name": "v2rayN-windows-arm64-desktop.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64-desktop.zip.sig",
+          "updatedAt": "2026-10-11T06:04:51Z"
+        },
+        {
+          "name": "v2rayN-windows-arm64.zip",
+          "size": 155862162,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64.zip",
+          "updatedAt": "2026-10-11T06:03:46Z"
+        },
+        {
+          "name": "v2rayN-windows-arm64.zip.sig",
+          "size": 297,
+          "url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64.zip.sig",
+          "updatedAt": "2026-10-11T06:03:48Z"
+        }
+      ]
+    },
+    {
+      "id": "v2rayng",
+      "source": "github",
+      "repo": "2dust/v2rayNG",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/2dust/v2rayNG",
+      "description": "A V2Ray client for Android, support Xray core and v2fly core",
+      "homepage": "https://v2rayng.2dust.link",
+      "license": "GPL-3.0",
+      "archived": false,
+      "owner": "2dust",
+      "version": "2.3.15",
+      "releaseName": "",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-11-01T06:59:32Z",
+      "releaseUrl": "https://github.com/2dust/v2rayNG/releases/tag/2.3.15",
+      "releasesUrl": "https://github.com/2dust/v2rayNG/releases",
+      "assets": [
+        {
+          "name": "v2rayN-public-key.asc",
+          "size": 547,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayN-public-key.asc",
+          "updatedAt": "2026-11-01T07:00:09Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_arm64-v8a.apk",
+          "size": 32462388,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_arm64-v8a.apk",
+          "updatedAt": "2026-11-01T07:00:08Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_arm64-v8a.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_arm64-v8a.apk.sig",
+          "updatedAt": "2026-11-01T07:00:05Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_armeabi-v7a.apk",
+          "size": 33004234,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_armeabi-v7a.apk",
+          "updatedAt": "2026-11-01T07:00:04Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_armeabi-v7a.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_armeabi-v7a.apk.sig",
+          "updatedAt": "2026-11-01T07:00:01Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_universal.apk",
+          "size": 71869421,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_universal.apk",
+          "updatedAt": "2026-11-01T07:00:00Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_universal.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_universal.apk.sig",
+          "updatedAt": "2026-11-01T06:59:57Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_x86.apk",
+          "size": 34031118,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86.apk",
+          "updatedAt": "2026-11-01T06:59:56Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_x86.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86.apk.sig",
+          "updatedAt": "2026-11-01T06:59:54Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_x86_64.apk",
+          "size": 33514211,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86_64.apk",
+          "updatedAt": "2026-11-01T06:59:53Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15-fdroid_x86_64.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86_64.apk.sig",
+          "updatedAt": "2026-11-01T06:59:51Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_arm64-v8a.apk",
+          "size": 32462468,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk",
+          "updatedAt": "2026-11-01T06:59:50Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_arm64-v8a.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk.sig",
+          "updatedAt": "2026-11-01T06:59:48Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_armeabi-v7a.apk",
+          "size": 33004314,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_armeabi-v7a.apk",
+          "updatedAt": "2026-11-01T06:59:47Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_armeabi-v7a.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_armeabi-v7a.apk.sig",
+          "updatedAt": "2026-11-01T06:59:45Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_universal.apk",
+          "size": 71869497,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_universal.apk",
+          "updatedAt": "2026-11-01T06:59:44Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_universal.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_universal.apk.sig",
+          "updatedAt": "2026-11-01T06:59:40Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_x86.apk",
+          "size": 34031194,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86.apk",
+          "updatedAt": "2026-11-01T06:59:39Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_x86.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86.apk.sig",
+          "updatedAt": "2026-11-01T06:59:36Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_x86_64.apk",
+          "size": 33514283,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86_64.apk",
+          "updatedAt": "2026-11-01T06:59:35Z"
+        },
+        {
+          "name": "v2rayNG_2.3.15_x86_64.apk.sig",
+          "size": 171,
+          "url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86_64.apk.sig",
+          "updatedAt": "2026-11-01T06:59:33Z"
+        }
+      ]
+    },
+    {
+      "id": "v2flyng",
+      "source": "github",
+      "repo": "2dust/v2flyNG",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/2dust/v2flyNG",
+      "description": "A V2Ray client for Android, support v2fly core",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "archived": false,
+      "owner": "2dust",
+      "version": "1.10.31",
+      "releaseName": "",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2025-12-12T07:46:27Z",
+      "releaseUrl": "https://github.com/2dust/v2flyNG/releases/tag/1.10.31",
+      "releasesUrl": "https://github.com/2dust/v2flyNG/releases",
+      "assets": [
+        {
+          "name": "v2flyNG_1.10.31_arm64-v8a.apk",
+          "size": 36758902,
+          "url": "https://github.com/2dust/v2flyNG/releases/download/1.10.31/v2flyNG_1.10.31_arm64-v8a.apk",
+          "updatedAt": "2025-12-12T07:46:13Z"
+        },
+        {
+          "name": "v2flyNG_1.10.31_armeabi-v7a.apk",
+          "size": 37296381,
+          "url": "https://github.com/2dust/v2flyNG/releases/download/1.10.31/v2flyNG_1.10.31_armeabi-v7a.apk",
+          "updatedAt": "2025-12-12T07:46:17Z"
+        },
+        {
+          "name": "v2flyNG_1.10.31_x86.apk",
+          "size": 39056022,
+          "url": "https://github.com/2dust/v2flyNG/releases/download/1.10.31/v2flyNG_1.10.31_x86.apk",
+          "updatedAt": "2025-12-12T07:46:21Z"
+        },
+        {
+          "name": "v2flyNG_1.10.31_x86_64.apk",
+          "size": 38471593,
+          "url": "https://github.com/2dust/v2flyNG/releases/download/1.10.31/v2flyNG_1.10.31_x86_64.apk",
+          "updatedAt": "2025-12-12T07:46:25Z"
+        }
+      ]
+    },
+    {
+      "id": "v2raya",
+      "source": "github",
+      "repo": "v2rayA/v2rayA",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/v2rayA/v2rayA",
+      "description": "A web client for its own Xray-based core with global transparent proxy on Linux, Windows and macOS.",
+      "homepage": null,
+      "license": "AGPL-3.0",
+      "archived": false,
+      "owner": "v2rayA",
+      "version": "v2.5.16",
+      "releaseName": "v2.5.16",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-11-18T11:45:54Z",
+      "releaseUrl": "https://github.com/v2rayA/v2rayA/releases/tag/v2.5.16",
+      "releasesUrl": "https://github.com/v2rayA/v2rayA/releases",
+      "assets": [
+        {
+          "name": "installer_alpine_arm64_2.5.16.apk",
+          "size": 32095676,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_arm64_2.5.16.apk",
+          "updatedAt": "2026-11-18T11:45:57Z"
+        },
+        {
+          "name": "installer_alpine_arm64_2.5.16.apk.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_arm64_2.5.16.apk.sha256.txt",
+          "updatedAt": "2026-11-18T11:45:55Z"
+        },
+        {
+          "name": "installer_alpine_armv7_2.5.16.apk",
+          "size": 33051933,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_armv7_2.5.16.apk",
+          "updatedAt": "2026-11-18T11:45:57Z"
+        },
+        {
+          "name": "installer_alpine_armv7_2.5.16.apk.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_armv7_2.5.16.apk.sha256.txt",
+          "updatedAt": "2026-11-18T11:45:56Z"
+        },
+        {
+          "name": "installer_alpine_loongarch64_2.5.16.apk",
+          "size": 32709127,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_loongarch64_2.5.16.apk",
+          "updatedAt": "2026-11-18T11:45:57Z"
+        },
+        {
+          "name": "installer_alpine_loongarch64_2.5.16.apk.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_loongarch64_2.5.16.apk.sha256.txt",
+          "updatedAt": "2026-11-18T11:45:56Z"
+        },
+        {
+          "name": "installer_alpine_riscv64_2.5.16.apk",
+          "size": 33005619,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_riscv64_2.5.16.apk",
+          "updatedAt": "2026-11-18T11:45:57Z"
+        },
+        {
+          "name": "installer_alpine_riscv64_2.5.16.apk.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_riscv64_2.5.16.apk.sha256.txt",
+          "updatedAt": "2026-11-18T11:45:57Z"
+        },
+        {
+          "name": "installer_alpine_x64_2.5.16.apk",
+          "size": 34534028,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_x64_2.5.16.apk",
+          "updatedAt": "2026-11-18T11:45:58Z"
+        },
+        {
+          "name": "installer_alpine_x64_2.5.16.apk.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_x64_2.5.16.apk.sha256.txt",
+          "updatedAt": "2026-11-18T11:45:58Z"
+        },
+        {
+          "name": "installer_alpine_x86_2.5.16.apk",
+          "size": 33079908,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_x86_2.5.16.apk",
+          "updatedAt": "2026-11-18T11:45:59Z"
+        },
+        {
+          "name": "installer_alpine_x86_2.5.16.apk.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_alpine_x86_2.5.16.apk.sha256.txt",
+          "updatedAt": "2026-11-18T11:45:58Z"
+        },
+        {
+          "name": "installer_archlinux_arm64_2.5.16.pkg.tar.zst",
+          "size": 30185180,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_arm64_2.5.16.pkg.tar.zst",
+          "updatedAt": "2026-11-18T11:45:59Z"
+        },
+        {
+          "name": "installer_archlinux_arm64_2.5.16.pkg.tar.zst.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_arm64_2.5.16.pkg.tar.zst.sha256.txt",
+          "updatedAt": "2026-11-18T11:45:59Z"
+        },
+        {
+          "name": "installer_archlinux_armv7_2.5.16.pkg.tar.zst",
+          "size": 30858810,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_armv7_2.5.16.pkg.tar.zst",
+          "updatedAt": "2026-11-18T11:45:59Z"
+        },
+        {
+          "name": "installer_archlinux_armv7_2.5.16.pkg.tar.zst.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_armv7_2.5.16.pkg.tar.zst.sha256.txt",
+          "updatedAt": "2026-11-18T11:45:59Z"
+        },
+        {
+          "name": "installer_archlinux_loongarch64_2.5.16.pkg.tar.zst",
+          "size": 30518795,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_loongarch64_2.5.16.pkg.tar.zst",
+          "updatedAt": "2026-11-18T11:46:00Z"
+        },
+        {
+          "name": "installer_archlinux_loongarch64_2.5.16.pkg.tar.zst.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_loongarch64_2.5.16.pkg.tar.zst.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:00Z"
+        },
+        {
+          "name": "installer_archlinux_riscv64_2.5.16.pkg.tar.zst",
+          "size": 31080897,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_riscv64_2.5.16.pkg.tar.zst",
+          "updatedAt": "2026-11-18T11:46:01Z"
+        },
+        {
+          "name": "installer_archlinux_riscv64_2.5.16.pkg.tar.zst.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_riscv64_2.5.16.pkg.tar.zst.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:00Z"
+        },
+        {
+          "name": "installer_archlinux_x64_2.5.16.pkg.tar.zst",
+          "size": 32654096,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_x64_2.5.16.pkg.tar.zst",
+          "updatedAt": "2026-11-18T11:46:01Z"
+        },
+        {
+          "name": "installer_archlinux_x64_2.5.16.pkg.tar.zst.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_x64_2.5.16.pkg.tar.zst.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:00Z"
+        },
+        {
+          "name": "installer_archlinux_x86_2.5.16.pkg.tar.zst",
+          "size": 31108992,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_x86_2.5.16.pkg.tar.zst",
+          "updatedAt": "2026-11-18T11:46:02Z"
+        },
+        {
+          "name": "installer_archlinux_x86_2.5.16.pkg.tar.zst.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_archlinux_x86_2.5.16.pkg.tar.zst.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:01Z"
+        },
+        {
+          "name": "installer_debian_arm64_2.5.16.deb",
+          "size": 30623304,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_arm64_2.5.16.deb",
+          "updatedAt": "2026-11-18T11:46:03Z"
+        },
+        {
+          "name": "installer_debian_arm64_2.5.16.deb.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_arm64_2.5.16.deb.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:01Z"
+        },
+        {
+          "name": "installer_debian_armv7_2.5.16.deb",
+          "size": 31507658,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_armv7_2.5.16.deb",
+          "updatedAt": "2026-11-18T11:46:03Z"
+        },
+        {
+          "name": "installer_debian_armv7_2.5.16.deb.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_armv7_2.5.16.deb.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:02Z"
+        },
+        {
+          "name": "installer_debian_loongarch64_2.5.16.deb",
+          "size": 31226760,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_loongarch64_2.5.16.deb",
+          "updatedAt": "2026-11-18T11:46:04Z"
+        },
+        {
+          "name": "installer_debian_loongarch64_2.5.16.deb.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_loongarch64_2.5.16.deb.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:03Z"
+        },
+        {
+          "name": "installer_debian_riscv64_2.5.16.deb",
+          "size": 31555828,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_riscv64_2.5.16.deb",
+          "updatedAt": "2026-11-18T11:46:04Z"
+        },
+        {
+          "name": "installer_debian_riscv64_2.5.16.deb.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_riscv64_2.5.16.deb.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:03Z"
+        },
+        {
+          "name": "installer_debian_x64_2.5.16.deb",
+          "size": 32948782,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_x64_2.5.16.deb",
+          "updatedAt": "2026-11-18T11:46:04Z"
+        },
+        {
+          "name": "installer_debian_x64_2.5.16.deb.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_x64_2.5.16.deb.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:04Z"
+        },
+        {
+          "name": "installer_debian_x86_2.5.16.deb",
+          "size": 31613876,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_x86_2.5.16.deb",
+          "updatedAt": "2026-11-18T11:46:05Z"
+        },
+        {
+          "name": "installer_debian_x86_2.5.16.deb.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_debian_x86_2.5.16.deb.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:04Z"
+        },
+        {
+          "name": "installer_redhat_arm64_2.5.16.rpm",
+          "size": 31644127,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_arm64_2.5.16.rpm",
+          "updatedAt": "2026-11-18T11:46:06Z"
+        },
+        {
+          "name": "installer_redhat_arm64_2.5.16.rpm.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_arm64_2.5.16.rpm.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:05Z"
+        },
+        {
+          "name": "installer_redhat_armv7_2.5.16.rpm",
+          "size": 32506012,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_armv7_2.5.16.rpm",
+          "updatedAt": "2026-11-18T11:46:06Z"
+        },
+        {
+          "name": "installer_redhat_armv7_2.5.16.rpm.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_armv7_2.5.16.rpm.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:05Z"
+        },
+        {
+          "name": "installer_redhat_loongarch64_2.5.16.rpm",
+          "size": 32262960,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_loongarch64_2.5.16.rpm",
+          "updatedAt": "2026-11-18T11:46:06Z"
+        },
+        {
+          "name": "installer_redhat_loongarch64_2.5.16.rpm.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_loongarch64_2.5.16.rpm.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:05Z"
+        },
+        {
+          "name": "installer_redhat_riscv64_2.5.16.rpm",
+          "size": 32507629,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_riscv64_2.5.16.rpm",
+          "updatedAt": "2026-11-18T11:46:07Z"
+        },
+        {
+          "name": "installer_redhat_riscv64_2.5.16.rpm.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_riscv64_2.5.16.rpm.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:06Z"
+        },
+        {
+          "name": "installer_redhat_x64_2.5.16.rpm",
+          "size": 34082883,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_x64_2.5.16.rpm",
+          "updatedAt": "2026-11-18T11:46:07Z"
+        },
+        {
+          "name": "installer_redhat_x64_2.5.16.rpm.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_x64_2.5.16.rpm.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:07Z"
+        },
+        {
+          "name": "installer_redhat_x86_2.5.16.rpm",
+          "size": 32653286,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_x86_2.5.16.rpm",
+          "updatedAt": "2026-11-18T11:46:08Z"
+        },
+        {
+          "name": "installer_redhat_x86_2.5.16.rpm.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_redhat_x86_2.5.16.rpm.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:07Z"
+        },
+        {
+          "name": "installer_windows_inno_arm64_2.5.16.exe",
+          "size": 24321888,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_windows_inno_arm64_2.5.16.exe",
+          "updatedAt": "2026-11-18T11:46:09Z"
+        },
+        {
+          "name": "installer_windows_inno_arm64_2.5.16.exe.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_windows_inno_arm64_2.5.16.exe.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:08Z"
+        },
+        {
+          "name": "installer_windows_inno_x64_2.5.16.exe",
+          "size": 26421739,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_windows_inno_x64_2.5.16.exe",
+          "updatedAt": "2026-11-18T11:46:09Z"
+        },
+        {
+          "name": "installer_windows_inno_x64_2.5.16.exe.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/installer_windows_inno_x64_2.5.16.exe.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:08Z"
+        },
+        {
+          "name": "v2raya_core_darwin_arm64_2.5.16",
+          "size": 33705874,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_darwin_arm64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:10Z"
+        },
+        {
+          "name": "v2raya_core_darwin_arm64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_darwin_arm64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:09Z"
+        },
+        {
+          "name": "v2raya_core_darwin_x64_2.5.16",
+          "size": 35940160,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_darwin_x64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:10Z"
+        },
+        {
+          "name": "v2raya_core_darwin_x64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_darwin_x64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:10Z"
+        },
+        {
+          "name": "v2raya_core_freebsd_arm64_2.5.16",
+          "size": 32374954,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_freebsd_arm64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:11Z"
+        },
+        {
+          "name": "v2raya_core_freebsd_arm64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_freebsd_arm64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:10Z"
+        },
+        {
+          "name": "v2raya_core_freebsd_x64_2.5.16",
+          "size": 34836650,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_freebsd_x64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:12Z"
+        },
+        {
+          "name": "v2raya_core_freebsd_x64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_freebsd_x64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:11Z"
+        },
+        {
+          "name": "v2raya_core_linux_arm64_2.5.16",
+          "size": 33685664,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_arm64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:12Z"
+        },
+        {
+          "name": "v2raya_core_linux_arm64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_arm64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:11Z"
+        },
+        {
+          "name": "v2raya_core_linux_armv7_2.5.16",
+          "size": 34406560,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_armv7_2.5.16",
+          "updatedAt": "2026-11-18T11:46:13Z"
+        },
+        {
+          "name": "v2raya_core_linux_armv7_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_armv7_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:12Z"
+        },
+        {
+          "name": "v2raya_core_linux_loongarch64_2.5.16",
+          "size": 35617240,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_loongarch64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:13Z"
+        },
+        {
+          "name": "v2raya_core_linux_loongarch64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_loongarch64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:12Z"
+        },
+        {
+          "name": "v2raya_core_linux_riscv64_2.5.16",
+          "size": 31850656,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_riscv64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:14Z"
+        },
+        {
+          "name": "v2raya_core_linux_riscv64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_riscv64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:13Z"
+        },
+        {
+          "name": "v2raya_core_linux_x64_2.5.16",
+          "size": 36176032,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_x64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:14Z"
+        },
+        {
+          "name": "v2raya_core_linux_x64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_x64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:14Z"
+        },
+        {
+          "name": "v2raya_core_linux_x86_2.5.16",
+          "size": 34267296,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_x86_2.5.16",
+          "updatedAt": "2026-11-18T11:46:15Z"
+        },
+        {
+          "name": "v2raya_core_linux_x86_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_linux_x86_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:14Z"
+        },
+        {
+          "name": "v2raya_core_openbsd_arm64_2.5.16",
+          "size": 32178459,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_openbsd_arm64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:15Z"
+        },
+        {
+          "name": "v2raya_core_openbsd_arm64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_openbsd_arm64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:14Z"
+        },
+        {
+          "name": "v2raya_core_openbsd_x64_2.5.16",
+          "size": 34578715,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_openbsd_x64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:16Z"
+        },
+        {
+          "name": "v2raya_core_openbsd_x64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_openbsd_x64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:15Z"
+        },
+        {
+          "name": "v2raya_core_windows_arm64_2.5.16.exe",
+          "size": 32801792,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_windows_arm64_2.5.16.exe",
+          "updatedAt": "2026-11-18T11:46:16Z"
+        },
+        {
+          "name": "v2raya_core_windows_arm64_2.5.16.exe.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_windows_arm64_2.5.16.exe.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:15Z"
+        },
+        {
+          "name": "v2raya_core_windows_x64_2.5.16.exe",
+          "size": 35727872,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_windows_x64_2.5.16.exe",
+          "updatedAt": "2026-11-18T11:46:17Z"
+        },
+        {
+          "name": "v2raya_core_windows_x64_2.5.16.exe.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_core_windows_x64_2.5.16.exe.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:16Z"
+        },
+        {
+          "name": "v2raya_darwin_arm64_2.5.16",
+          "size": 27577666,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_darwin_arm64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:17Z"
+        },
+        {
+          "name": "v2raya_darwin_arm64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_darwin_arm64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:16Z"
+        },
+        {
+          "name": "v2raya_darwin_x64_2.5.16",
+          "size": 29059776,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_darwin_x64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:18Z"
+        },
+        {
+          "name": "v2raya_darwin_x64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_darwin_x64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:17Z"
+        },
+        {
+          "name": "v2raya_freebsd_arm64_2.5.16",
+          "size": 26673322,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_freebsd_arm64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:18Z"
+        },
+        {
+          "name": "v2raya_freebsd_arm64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_freebsd_arm64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:17Z"
+        },
+        {
+          "name": "v2raya_freebsd_x64_2.5.16",
+          "size": 28262570,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_freebsd_x64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:19Z"
+        },
+        {
+          "name": "v2raya_freebsd_x64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_freebsd_x64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:18Z"
+        },
+        {
+          "name": "v2raya_linux_arm64_2.5.16",
+          "size": 27852960,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_arm64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:19Z"
+        },
+        {
+          "name": "v2raya_linux_arm64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_arm64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:18Z"
+        },
+        {
+          "name": "v2raya_linux_armv7_2.5.16",
+          "size": 28508320,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_armv7_2.5.16",
+          "updatedAt": "2026-11-18T11:46:19Z"
+        },
+        {
+          "name": "v2raya_linux_armv7_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_armv7_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:19Z"
+        },
+        {
+          "name": "v2raya_linux_loongarch64_2.5.16",
+          "size": 27707592,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_loongarch64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:20Z"
+        },
+        {
+          "name": "v2raya_linux_loongarch64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_loongarch64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:19Z"
+        },
+        {
+          "name": "v2raya_linux_riscv64_2.5.16",
+          "size": 26149024,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_riscv64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:20Z"
+        },
+        {
+          "name": "v2raya_linux_riscv64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_riscv64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:20Z"
+        },
+        {
+          "name": "v2raya_linux_x64_2.5.16",
+          "size": 29573280,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_x64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:21Z"
+        },
+        {
+          "name": "v2raya_linux_x64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_x64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:20Z"
+        },
+        {
+          "name": "v2raya_linux_x86_2.5.16",
+          "size": 28123296,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_x86_2.5.16",
+          "updatedAt": "2026-11-18T11:46:22Z"
+        },
+        {
+          "name": "v2raya_linux_x86_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_linux_x86_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:20Z"
+        },
+        {
+          "name": "v2raya_openbsd_arm64_2.5.16",
+          "size": 26542363,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_openbsd_arm64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:22Z"
+        },
+        {
+          "name": "v2raya_openbsd_arm64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_openbsd_arm64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:21Z"
+        },
+        {
+          "name": "v2raya_openbsd_x64_2.5.16",
+          "size": 28221723,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_openbsd_x64_2.5.16",
+          "updatedAt": "2026-11-18T11:46:22Z"
+        },
+        {
+          "name": "v2raya_openbsd_x64_2.5.16.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_openbsd_x64_2.5.16.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:22Z"
+        },
+        {
+          "name": "v2raya_windows_arm64_2.5.16.exe",
+          "size": 27139072,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_windows_arm64_2.5.16.exe",
+          "updatedAt": "2026-11-18T11:46:23Z"
+        },
+        {
+          "name": "v2raya_windows_arm64_2.5.16.exe.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_windows_arm64_2.5.16.exe.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:22Z"
+        },
+        {
+          "name": "v2raya_windows_x64_2.5.16.exe",
+          "size": 29164544,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_windows_x64_2.5.16.exe",
+          "updatedAt": "2026-11-18T11:46:23Z"
+        },
+        {
+          "name": "v2raya_windows_x64_2.5.16.exe.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/v2raya_windows_x64_2.5.16.exe.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:22Z"
+        },
+        {
+          "name": "web.tar.gz",
+          "size": 895045,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/web.tar.gz",
+          "updatedAt": "2026-11-18T11:46:23Z"
+        },
+        {
+          "name": "web.tar.gz.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/web.tar.gz.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:23Z"
+        },
+        {
+          "name": "web.zip",
+          "size": 908310,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/web.zip",
+          "updatedAt": "2026-11-18T11:46:23Z"
+        },
+        {
+          "name": "web.zip.sha256.txt",
+          "size": 65,
+          "url": "https://github.com/v2rayA/v2rayA/releases/download/v2.5.16/web.zip.sha256.txt",
+          "updatedAt": "2026-11-18T11:46:24Z"
+        }
+      ]
+    },
+    {
+      "id": "mihomo",
+      "source": "github",
+      "repo": "MetaCubeX/mihomo",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/MetaCubeX/mihomo",
+      "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
+      "homepage": "https://wiki.metacubex.one",
+      "license": "MIT",
+      "archived": false,
+      "owner": "MetaCubeX",
+      "version": "v1.19.34",
+      "releaseName": "v1.19.34",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-11-11T07:01:35Z",
+      "releaseUrl": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34",
+      "releasesUrl": "https://github.com/MetaCubeX/mihomo/releases",
+      "assets": [
+        {
+          "name": "mihomo-android-386-v1.19.34.gz",
+          "size": 23578105,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-android-386-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-android-amd64-v1.19.34.gz",
+          "size": 23366135,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-android-amd64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-android-arm64-v8-v1.19.34.gz",
+          "size": 21755016,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-android-arm64-v8-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-android-armv7-v1.19.34.gz",
+          "size": 22090976,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-android-armv7-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-compatible-v1.19.34.gz",
+          "size": 22213898,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-compatible-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v1-go120-v1.19.34.gz",
+          "size": 25607375,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v1-go120-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v1-go122-v1.19.34.gz",
+          "size": 21903525,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v1-go122-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v1-go124-v1.19.34.gz",
+          "size": 21987228,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v1-go124-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v1-v1.19.34.gz",
+          "size": 22213891,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v1-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v1.19.34.gz",
+          "size": 22185002,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v2-go120-v1.19.34.gz",
+          "size": 25579358,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v2-go120-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v2-go122-v1.19.34.gz",
+          "size": 21889789,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v2-go122-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v2-go124-v1.19.34.gz",
+          "size": 21971942,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v2-go124-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v2-v1.19.34.gz",
+          "size": 22197957,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v2-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v3-go120-v1.19.34.gz",
+          "size": 25564066,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v3-go120-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v3-go122-v1.19.34.gz",
+          "size": 21881656,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v3-go122-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v3-go124-v1.19.34.gz",
+          "size": 21954114,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v3-go124-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-amd64-v3-v1.19.34.gz",
+          "size": 22185005,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-amd64-v3-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-arm64-go120-v1.19.34.gz",
+          "size": 24807654,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-arm64-go120-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-darwin-arm64-go122-v1.19.34.gz",
+          "size": 20760760,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-arm64-go122-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-darwin-arm64-go124-v1.19.34.gz",
+          "size": 20747692,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-arm64-go124-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-darwin-arm64-v1.19.34.gz",
+          "size": 20649699,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-darwin-arm64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-freebsd-386-v1.19.34.gz",
+          "size": 20243860,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-freebsd-386-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-freebsd-amd64-compatible-v1.19.34.gz",
+          "size": 21673434,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-freebsd-amd64-compatible-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-freebsd-amd64-v1-v1.19.34.gz",
+          "size": 21673426,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-freebsd-amd64-v1-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-freebsd-amd64-v1.19.34.gz",
+          "size": 21643405,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-freebsd-amd64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-freebsd-amd64-v2-v1.19.34.gz",
+          "size": 21660203,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-freebsd-amd64-v2-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-freebsd-amd64-v3-v1.19.34.gz",
+          "size": 21643409,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-freebsd-amd64-v3-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-freebsd-arm64-v1.19.34.gz",
+          "size": 19682364,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-freebsd-arm64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-386-go120-v1.19.34.gz",
+          "size": 24192877,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-386-go120-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-386-go123-v1.19.34.gz",
+          "size": 20962230,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-386-go123-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-386-softfloat-v1.19.34.gz",
+          "size": 21317422,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-386-softfloat-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-386-v1.19.34.deb",
+          "size": 21163238,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-386-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-386-v1.19.34.gz",
+          "size": 21306145,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-386-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-386-v1.19.34.rpm",
+          "size": 21105968,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-386-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-compatible-v1.19.34.gz",
+          "size": 22766457,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-compatible-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1-go120-v1.19.34.gz",
+          "size": 25584171,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1-go120-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1-go123-v1.19.34.gz",
+          "size": 22585041,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1-go123-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1-v1.19.34.deb",
+          "size": 22626330,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1-v1.19.34.gz",
+          "size": 22766449,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1-v1.19.34.pkg.tar.zst",
+          "size": 22006763,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1-v1.19.34.pkg.tar.zst",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1-v1.19.34.rpm",
+          "size": 22581807,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1.19.34.deb",
+          "size": 22596908,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1.19.34.gz",
+          "size": 22731319,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1.19.34.pkg.tar.zst",
+          "size": 21973740,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.pkg.tar.zst",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v1.19.34.rpm",
+          "size": 22549257,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v2-go120-v1.19.34.gz",
+          "size": 25560230,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v2-go120-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v2-go123-v1.19.34.gz",
+          "size": 22568083,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v2-go123-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v2-v1.19.34.deb",
+          "size": 22614988,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v2-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v2-v1.19.34.gz",
+          "size": 22751967,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v2-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v2-v1.19.34.pkg.tar.zst",
+          "size": 21991304,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v2-v1.19.34.pkg.tar.zst",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v2-v1.19.34.rpm",
+          "size": 22573359,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v2-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v3-go120-v1.19.34.gz",
+          "size": 25546090,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v3-go120-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v3-go123-v1.19.34.gz",
+          "size": 22548531,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v3-go123-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v3-v1.19.34.deb",
+          "size": 22596914,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v3-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v3-v1.19.34.gz",
+          "size": 22731322,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v3-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v3-v1.19.34.pkg.tar.zst",
+          "size": 21973733,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v3-v1.19.34.pkg.tar.zst",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-amd64-v3-v1.19.34.rpm",
+          "size": 22549257,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-v3-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-arm64-v1.19.34.deb",
+          "size": 20591824,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-arm64-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-arm64-v1.19.34.gz",
+          "size": 20684679,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-arm64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-arm64-v1.19.34.pkg.tar.zst",
+          "size": 19932675,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-arm64-v1.19.34.pkg.tar.zst",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-arm64-v1.19.34.rpm",
+          "size": 20566112,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-arm64-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-armv5-v1.19.34.gz",
+          "size": 21074337,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-armv5-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-armv6-v1.19.34.deb",
+          "size": 20942784,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-armv6-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-armv6-v1.19.34.gz",
+          "size": 21074773,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-armv6-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-armv6-v1.19.34.rpm",
+          "size": 20898231,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-armv6-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-armv7-v1.19.34.deb",
+          "size": 20917918,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-armv7-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-armv7-v1.19.34.gz",
+          "size": 21048350,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-armv7-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-armv7-v1.19.34.pkg.tar.zst",
+          "size": 20171274,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-armv7-v1.19.34.pkg.tar.zst",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-armv7-v1.19.34.rpm",
+          "size": 20867965,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-armv7-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-loong64-abi1-v1.19.34.deb",
+          "size": 21509600,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-loong64-abi1-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-loong64-abi1-v1.19.34.gz",
+          "size": 21623099,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-loong64-abi1-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-loong64-abi1-v1.19.34.rpm",
+          "size": 21489854,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-loong64-abi1-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-loong64-abi2-v1.19.34.deb",
+          "size": 21125694,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-loong64-abi2-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-loong64-abi2-v1.19.34.gz",
+          "size": 21241310,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-loong64-abi2-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-loong64-abi2-v1.19.34.rpm",
+          "size": 21095320,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-loong64-abi2-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-mips-hardfloat-v1.19.34.gz",
+          "size": 20597488,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-mips-hardfloat-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-mips-softfloat-v1.19.34.gz",
+          "size": 20595892,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-mips-softfloat-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-mips64-v1.19.34.gz",
+          "size": 20028242,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-mips64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-mips64le-v1.19.34.deb",
+          "size": 19483808,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-mips64le-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-mips64le-v1.19.34.gz",
+          "size": 19635756,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-mips64le-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-mips64le-v1.19.34.rpm",
+          "size": 19418839,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-mips64le-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-mipsle-hardfloat-v1.19.34.gz",
+          "size": 20248710,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-mipsle-hardfloat-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-mipsle-softfloat-v1.19.34.gz",
+          "size": 20243322,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-mipsle-softfloat-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-ppc64le-v1.19.34.deb",
+          "size": 20292820,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-ppc64le-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-ppc64le-v1.19.34.gz",
+          "size": 20400727,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-ppc64le-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-ppc64le-v1.19.34.rpm",
+          "size": 20231600,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-ppc64le-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-riscv64-v1.19.34.deb",
+          "size": 20827622,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-riscv64-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-riscv64-v1.19.34.gz",
+          "size": 20918299,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-riscv64-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-riscv64-v1.19.34.rpm",
+          "size": 20811904,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-riscv64-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-linux-s390x-v1.19.34.deb",
+          "size": 21499340,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-s390x-v1.19.34.deb",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-s390x-v1.19.34.gz",
+          "size": 21804498,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-s390x-v1.19.34.gz",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-linux-s390x-v1.19.34.rpm",
+          "size": 21448798,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-s390x-v1.19.34.rpm",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-386-go120-v1.19.34.zip",
+          "size": 24230105,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-386-go120-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-386-go121-v1.19.34.zip",
+          "size": 23911273,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-386-go121-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-386-go122-v1.19.34.zip",
+          "size": 20869393,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-386-go122-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-386-go123-v1.19.34.zip",
+          "size": 21012518,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-386-go123-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-windows-386-go124-v1.19.34.zip",
+          "size": 21057909,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-386-go124-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-386-go125-v1.19.34.zip",
+          "size": 21191350,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-386-go125-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "mihomo-windows-386-v1.19.34.zip",
+          "size": 21370366,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-386-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-compatible-v1.19.34.zip",
+          "size": 22417383,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-compatible-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v1-go120-v1.19.34.zip",
+          "size": 25007247,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1-go120-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v1-go121-v1.19.34.zip",
+          "size": 25123262,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1-go121-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v1-go122-v1.19.34.zip",
+          "size": 22098840,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1-go122-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v1-go123-v1.19.34.zip",
+          "size": 22245849,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1-go123-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v1-go124-v1.19.34.zip",
+          "size": 22177327,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1-go124-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v1-go125-v1.19.34.zip",
+          "size": 22290938,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1-go125-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v1-v1.19.34.zip",
+          "size": 22417367,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v1.19.34.zip",
+          "size": 22386201,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v2-go120-v1.19.34.zip",
+          "size": 24980577,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v2-go120-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v2-go121-v1.19.34.zip",
+          "size": 25092357,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v2-go121-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v2-go122-v1.19.34.zip",
+          "size": 22088397,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v2-go122-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v2-go123-v1.19.34.zip",
+          "size": 22233226,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v2-go123-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v2-go124-v1.19.34.zip",
+          "size": 22162834,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v2-go124-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v2-go125-v1.19.34.zip",
+          "size": 22280914,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v2-go125-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v2-v1.19.34.zip",
+          "size": 22403387,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v2-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v3-go120-v1.19.34.zip",
+          "size": 24962883,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v3-go120-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v3-go121-v1.19.34.zip",
+          "size": 25077322,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v3-go121-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v3-go122-v1.19.34.zip",
+          "size": 22075070,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v3-go122-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v3-go123-v1.19.34.zip",
+          "size": 22218790,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v3-go123-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v3-go124-v1.19.34.zip",
+          "size": 22144398,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v3-go124-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v3-go125-v1.19.34.zip",
+          "size": 22263881,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v3-go125-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-amd64-v3-v1.19.34.zip",
+          "size": 22386207,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-v3-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:32Z"
+        },
+        {
+          "name": "mihomo-windows-arm64-v1.19.34.zip",
+          "size": 20065674,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-arm64-v1.19.34.zip",
+          "updatedAt": "2026-11-11T07:01:31Z"
+        },
+        {
+          "name": "toolchain.tar.gz",
+          "size": 67840835,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/toolchain.tar.gz",
+          "updatedAt": "2026-11-11T07:01:34Z"
+        },
+        {
+          "name": "vendor.tar.gz",
+          "size": 17429609,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/vendor.tar.gz",
+          "updatedAt": "2026-11-11T07:01:30Z"
+        },
+        {
+          "name": "version.txt",
+          "size": 9,
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/version.txt",
+          "updatedAt": "2026-11-11T07:01:22Z"
+        }
+      ]
+    },
+    {
+      "id": "sing-box",
+      "source": "github",
+      "repo": "SagerNet/sing-box",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/SagerNet/sing-box",
+      "description": "The universal proxy platform",
+      "homepage": "https://sing-box.sagernet.org/",
+      "license": "Other",
+      "archived": false,
+      "owner": "SagerNet",
+      "version": "v1.14.7",
+      "releaseName": "1.14.7",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-12-01T11:44:16Z",
+      "releaseUrl": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.7",
+      "releasesUrl": "https://github.com/SagerNet/sing-box/releases",
+      "assets": [
+        {
+          "name": "SFA-1.14.7-arm64-v8a.apk",
+          "size": 37002823,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-arm64-v8a.apk",
+          "updatedAt": "2026-12-01T10:18:23Z"
+        },
+        {
+          "name": "SFA-1.14.7-armeabi-v7a.apk",
+          "size": 36863993,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-armeabi-v7a.apk",
+          "updatedAt": "2026-12-01T10:18:23Z"
+        },
+        {
+          "name": "SFA-1.14.7-legacy-android-5-arm64-v8a.apk",
+          "size": 31406704,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-arm64-v8a.apk",
+          "updatedAt": "2026-12-01T10:18:24Z"
+        },
+        {
+          "name": "SFA-1.14.7-legacy-android-5-armeabi-v7a.apk",
+          "size": 31941317,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-armeabi-v7a.apk",
+          "updatedAt": "2026-12-01T10:17:40Z"
+        },
+        {
+          "name": "SFA-1.14.7-legacy-android-5-universal.apk",
+          "size": 107465369,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-universal.apk",
+          "updatedAt": "2026-12-01T10:17:42Z"
+        },
+        {
+          "name": "SFA-1.14.7-legacy-android-5-x86.apk",
+          "size": 33947935,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-x86.apk",
+          "updatedAt": "2026-12-01T10:17:40Z"
+        },
+        {
+          "name": "SFA-1.14.7-legacy-android-5-x86_64.apk",
+          "size": 33164021,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-x86_64.apk",
+          "updatedAt": "2026-12-01T10:18:23Z"
+        },
+        {
+          "name": "SFA-1.14.7-universal.apk",
+          "size": 128612576,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-universal.apk",
+          "updatedAt": "2026-12-01T10:17:42Z"
+        },
+        {
+          "name": "SFA-1.14.7-x86.apk",
+          "size": 39994541,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-x86.apk",
+          "updatedAt": "2026-12-01T10:17:42Z"
+        },
+        {
+          "name": "SFA-1.14.7-x86_64.apk",
+          "size": 38935146,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-x86_64.apk",
+          "updatedAt": "2026-12-01T10:17:42Z"
+        },
+        {
+          "name": "SFA-version-metadata.json",
+          "size": 54,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-version-metadata.json",
+          "updatedAt": "2026-12-01T10:17:41Z"
+        },
+        {
+          "name": "SFI-1.14.7-iphoneos-arm64.deb",
+          "size": 30194084,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFI-1.14.7-iphoneos-arm64.deb",
+          "updatedAt": "2026-12-01T10:17:42Z"
+        },
+        {
+          "name": "SFI-1.14.7-iphoneos-arm64e.deb",
+          "size": 30188664,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFI-1.14.7-iphoneos-arm64e.deb",
+          "updatedAt": "2026-12-01T10:17:44Z"
+        },
+        {
+          "name": "SFL-1.14.7-aarch64.pkg.tar.zst",
+          "size": 119967846,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-aarch64.pkg.tar.zst",
+          "updatedAt": "2026-12-01T10:17:46Z"
+        },
+        {
+          "name": "SFL-1.14.7-aarch64.rpm",
+          "size": 104646933,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-aarch64.rpm",
+          "updatedAt": "2026-12-01T10:17:46Z"
+        },
+        {
+          "name": "SFL-1.14.7-amd64.deb",
+          "size": 113004418,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-amd64.deb",
+          "updatedAt": "2026-12-01T10:17:46Z"
+        },
+        {
+          "name": "SFL-1.14.7-arm64.deb",
+          "size": 104645694,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-arm64.deb",
+          "updatedAt": "2026-12-01T10:17:46Z"
+        },
+        {
+          "name": "SFL-1.14.7-armv7l.deb",
+          "size": 109609102,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-armv7l.deb",
+          "updatedAt": "2026-12-01T10:17:47Z"
+        },
+        {
+          "name": "SFL-1.14.7-armv7l.pkg.tar.zst",
+          "size": 123351194,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-armv7l.pkg.tar.zst",
+          "updatedAt": "2026-12-01T10:17:50Z"
+        },
+        {
+          "name": "SFL-1.14.7-armv7l.rpm",
+          "size": 109612461,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-armv7l.rpm",
+          "updatedAt": "2026-12-01T10:17:49Z"
+        },
+        {
+          "name": "SFL-1.14.7-x64.pkg.tar.zst",
+          "size": 122587862,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-x64.pkg.tar.zst",
+          "updatedAt": "2026-12-01T10:17:51Z"
+        },
+        {
+          "name": "SFL-1.14.7-x86_64.rpm",
+          "size": 113012393,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-x86_64.rpm",
+          "updatedAt": "2026-12-01T10:17:51Z"
+        },
+        {
+          "name": "SFM-1.14.7-Apple.pkg",
+          "size": 48565581,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Apple.pkg",
+          "updatedAt": "2026-12-01T10:17:50Z"
+        },
+        {
+          "name": "SFM-1.14.7-Intel.pkg",
+          "size": 57114519,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Intel.pkg",
+          "updatedAt": "2026-12-01T10:17:52Z"
+        },
+        {
+          "name": "SFM-1.14.7-Universal.pkg",
+          "size": 104185541,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Universal.pkg",
+          "updatedAt": "2026-12-01T10:17:53Z"
+        },
+        {
+          "name": "SFM-1.14.7.dSYMs.zip",
+          "size": 28186767,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7.dSYMs.zip",
+          "updatedAt": "2026-12-01T10:17:52Z"
+        },
+        {
+          "name": "SFW-1.14.7-arm64.exe",
+          "size": 118608624,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFW-1.14.7-arm64.exe",
+          "updatedAt": "2026-12-01T10:17:55Z"
+        },
+        {
+          "name": "SFW-1.14.7-x64.exe",
+          "size": 115614520,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFW-1.14.7-x64.exe",
+          "updatedAt": "2026-12-01T10:17:55Z"
+        },
+        {
+          "name": "SFW-1.14.7-x86.exe",
+          "size": 99381296,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFW-1.14.7-x86.exe",
+          "updatedAt": "2026-12-01T10:17:55Z"
+        },
+        {
+          "name": "sing-box-1.14.7-android-386.tar.gz",
+          "size": 28595685,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-android-386.tar.gz",
+          "updatedAt": "2026-12-01T10:17:53Z"
+        },
+        {
+          "name": "sing-box-1.14.7-android-amd64.tar.gz",
+          "size": 27671501,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-android-amd64.tar.gz",
+          "updatedAt": "2026-12-01T10:17:55Z"
+        },
+        {
+          "name": "sing-box-1.14.7-android-arm.tar.gz",
+          "size": 26282092,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-android-arm.tar.gz",
+          "updatedAt": "2026-12-01T10:17:55Z"
+        },
+        {
+          "name": "sing-box-1.14.7-android-arm64.tar.gz",
+          "size": 25753300,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-android-arm64.tar.gz",
+          "updatedAt": "2026-12-01T10:17:56Z"
+        },
+        {
+          "name": "sing-box-1.14.7-darwin-amd64-legacy-macos-10.13.tar.gz",
+          "size": 26281830,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-darwin-amd64-legacy-macos-10.13.tar.gz",
+          "updatedAt": "2026-12-01T10:17:56Z"
+        },
+        {
+          "name": "sing-box-1.14.7-darwin-amd64.tar.gz",
+          "size": 31810278,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-darwin-amd64.tar.gz",
+          "updatedAt": "2026-12-01T10:17:57Z"
+        },
+        {
+          "name": "sing-box-1.14.7-darwin-arm64.tar.gz",
+          "size": 29451748,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-darwin-arm64.tar.gz",
+          "updatedAt": "2026-12-01T10:17:57Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-386-glibc.tar.gz",
+          "size": 31526964,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-386-glibc.tar.gz",
+          "updatedAt": "2026-12-01T10:17:57Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-386-musl.tar.gz",
+          "size": 31541137,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-386-musl.tar.gz",
+          "updatedAt": "2026-12-01T10:17:58Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-386-softfloat.tar.gz",
+          "size": 25956323,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-386-softfloat.tar.gz",
+          "updatedAt": "2026-12-01T10:17:58Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-386.tar.gz",
+          "size": 25944404,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-386.tar.gz",
+          "updatedAt": "2026-12-01T10:17:58Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-amd64-glibc.tar.gz",
+          "size": 32863850,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64-glibc.tar.gz",
+          "updatedAt": "2026-12-01T10:17:59Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-amd64-musl.tar.gz",
+          "size": 32889440,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64-musl.tar.gz",
+          "updatedAt": "2026-12-01T10:17:59Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-amd64.tar.gz",
+          "size": 32006206,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64.tar.gz",
+          "updatedAt": "2026-12-01T10:18:00Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-arm64-glibc.tar.gz",
+          "size": 30034498,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-arm64-glibc.tar.gz",
+          "updatedAt": "2026-12-01T10:18:00Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-arm64-musl.tar.gz",
+          "size": 30066284,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-arm64-musl.tar.gz",
+          "updatedAt": "2026-12-01T10:18:00Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-arm64.tar.gz",
+          "size": 29416390,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-arm64.tar.gz",
+          "updatedAt": "2026-12-01T10:18:00Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-armv5.tar.gz",
+          "size": 25501782,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv5.tar.gz",
+          "updatedAt": "2026-12-01T10:18:01Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-armv6.tar.gz",
+          "size": 25491460,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv6.tar.gz",
+          "updatedAt": "2026-12-01T10:18:02Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-armv7-glibc.tar.gz",
+          "size": 30180248,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv7-glibc.tar.gz",
+          "updatedAt": "2026-12-01T10:18:02Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-armv7-musl.tar.gz",
+          "size": 30206168,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv7-musl.tar.gz",
+          "updatedAt": "2026-12-01T10:18:03Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-armv7.tar.gz",
+          "size": 25461390,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv7.tar.gz",
+          "updatedAt": "2026-12-01T10:18:03Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-loong64-glibc.tar.gz",
+          "size": 31699225,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-loong64-glibc.tar.gz",
+          "updatedAt": "2026-12-01T10:18:02Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-loong64-musl.tar.gz",
+          "size": 31729634,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-loong64-musl.tar.gz",
+          "updatedAt": "2026-12-01T10:18:03Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-loong64.tar.gz",
+          "size": 26362004,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-loong64.tar.gz",
+          "updatedAt": "2026-12-01T10:18:03Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mips-softfloat.tar.gz",
+          "size": 24729520,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips-softfloat.tar.gz",
+          "updatedAt": "2026-12-01T10:18:04Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mips64-softfloat.tar.gz",
+          "size": 24088598,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips64-softfloat.tar.gz",
+          "updatedAt": "2026-12-01T10:18:04Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mips64le-glibc.tar.gz",
+          "size": 29325041,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips64le-glibc.tar.gz",
+          "updatedAt": "2026-12-01T10:18:04Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mips64le-softfloat.tar.gz",
+          "size": 23516750,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips64le-softfloat.tar.gz",
+          "updatedAt": "2026-12-01T10:18:05Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mips64le.tar.gz",
+          "size": 23507265,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips64le.tar.gz",
+          "updatedAt": "2026-12-01T10:18:05Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mipsle-glibc.tar.gz",
+          "size": 30461165,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mipsle-glibc.tar.gz",
+          "updatedAt": "2026-12-01T10:18:05Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mipsle-softfloat-musl.tar.gz",
+          "size": 30474252,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mipsle-softfloat-musl.tar.gz",
+          "updatedAt": "2026-12-01T10:18:06Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mipsle-softfloat.tar.gz",
+          "size": 24214337,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mipsle-softfloat.tar.gz",
+          "updatedAt": "2026-12-01T10:18:06Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-mipsle.tar.gz",
+          "size": 24217791,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mipsle.tar.gz",
+          "updatedAt": "2026-12-01T10:18:06Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-ppc64le.tar.gz",
+          "size": 25006101,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-ppc64le.tar.gz",
+          "updatedAt": "2026-12-01T10:18:07Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-riscv64-glibc.tar.gz",
+          "size": 30718376,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-riscv64-glibc.tar.gz",
+          "updatedAt": "2026-12-01T10:18:07Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-riscv64-musl.tar.gz",
+          "size": 30746529,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-riscv64-musl.tar.gz",
+          "updatedAt": "2026-12-01T10:18:08Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-riscv64.tar.gz",
+          "size": 25816802,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-riscv64.tar.gz",
+          "updatedAt": "2026-12-01T10:18:08Z"
+        },
+        {
+          "name": "sing-box-1.14.7-linux-s390x.tar.gz",
+          "size": 26976637,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-s390x.tar.gz",
+          "updatedAt": "2026-12-01T10:18:08Z"
+        },
+        {
+          "name": "sing-box-1.14.7-windows-386-legacy-windows-7.zip",
+          "size": 26057522,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-386-legacy-windows-7.zip",
+          "updatedAt": "2026-12-01T10:18:08Z"
+        },
+        {
+          "name": "sing-box-1.14.7-windows-386.zip",
+          "size": 26792270,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-386.zip",
+          "updatedAt": "2026-12-01T10:18:09Z"
+        },
+        {
+          "name": "sing-box-1.14.7-windows-amd64-legacy-windows-7.zip",
+          "size": 27121278,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-amd64-legacy-windows-7.zip",
+          "updatedAt": "2026-12-01T10:18:10Z"
+        },
+        {
+          "name": "sing-box-1.14.7-windows-amd64.zip",
+          "size": 33200836,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-amd64.zip",
+          "updatedAt": "2026-12-01T10:18:10Z"
+        },
+        {
+          "name": "sing-box-1.14.7-windows-arm64.zip",
+          "size": 29695421,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-arm64.zip",
+          "updatedAt": "2026-12-01T10:18:10Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_aarch64.apk",
+          "size": 29860605,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_aarch64.apk",
+          "updatedAt": "2026-12-01T10:18:10Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_aarch64.pkg.tar.zst",
+          "size": 28942347,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_aarch64.pkg.tar.zst",
+          "updatedAt": "2026-12-01T10:18:10Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_aarch64.rpm",
+          "size": 29868043,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_aarch64.rpm",
+          "updatedAt": "2026-12-01T10:18:12Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_amd64.deb",
+          "size": 32663644,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_amd64.deb",
+          "updatedAt": "2026-12-01T10:18:12Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_arm64.deb",
+          "size": 29901690,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_arm64.deb",
+          "updatedAt": "2026-12-01T10:18:12Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_armel.deb",
+          "size": 25306554,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armel.deb",
+          "updatedAt": "2026-12-01T10:18:12Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_armhf.deb",
+          "size": 30015106,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armhf.deb",
+          "updatedAt": "2026-12-01T10:18:12Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_armv6hl.rpm",
+          "size": 25248529,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armv6hl.rpm",
+          "updatedAt": "2026-12-01T10:18:13Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_armv7.apk",
+          "size": 29944109,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armv7.apk",
+          "updatedAt": "2026-12-01T10:18:13Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_armv7hl.pkg.tar.zst",
+          "size": 29176348,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armv7hl.pkg.tar.zst",
+          "updatedAt": "2026-12-01T10:18:13Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_armv7hl.rpm",
+          "size": 29953753,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armv7hl.rpm",
+          "updatedAt": "2026-12-01T10:18:14Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_i386.deb",
+          "size": 31321920,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_i386.deb",
+          "updatedAt": "2026-12-01T10:18:14Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_i386.rpm",
+          "size": 31245288,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_i386.rpm",
+          "updatedAt": "2026-12-01T10:18:15Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_loongarch64.apk",
+          "size": 31458995,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_loongarch64.apk",
+          "updatedAt": "2026-12-01T10:18:15Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_loongarch64.deb",
+          "size": 31529042,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_loongarch64.deb",
+          "updatedAt": "2026-12-01T10:18:15Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_loongarch64.rpm",
+          "size": 31467249,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_loongarch64.rpm",
+          "updatedAt": "2026-12-01T10:18:15Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_mips64el.deb",
+          "size": 29082994,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_mips64el.deb",
+          "updatedAt": "2026-12-01T10:18:16Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_mips64el.rpm",
+          "size": 28967252,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_mips64el.rpm",
+          "updatedAt": "2026-12-01T10:18:17Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_mipsel.deb",
+          "size": 30258322,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_mipsel.deb",
+          "updatedAt": "2026-12-01T10:18:17Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_mipsel.rpm",
+          "size": 30136144,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_mipsel.rpm",
+          "updatedAt": "2026-12-01T10:18:17Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_ppc64el.deb",
+          "size": 24843306,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_ppc64el.deb",
+          "updatedAt": "2026-12-01T10:18:17Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_ppc64le.rpm",
+          "size": 24756180,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_ppc64le.rpm",
+          "updatedAt": "2026-12-01T10:18:17Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_riscv64.apk",
+          "size": 30570892,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_riscv64.apk",
+          "updatedAt": "2026-12-01T10:18:19Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_riscv64.deb",
+          "size": 30597810,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_riscv64.deb",
+          "updatedAt": "2026-12-01T10:18:19Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_riscv64.rpm",
+          "size": 30578298,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_riscv64.rpm",
+          "updatedAt": "2026-12-01T10:18:19Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_s390x.deb",
+          "size": 26521316,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_s390x.deb",
+          "updatedAt": "2026-12-01T10:18:18Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_s390x.rpm",
+          "size": 26448334,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_s390x.rpm",
+          "updatedAt": "2026-12-01T10:18:19Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_x86.apk",
+          "size": 31239176,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_x86.apk",
+          "updatedAt": "2026-12-01T10:18:20Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_x86_64.apk",
+          "size": 32594193,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_x86_64.apk",
+          "updatedAt": "2026-12-01T10:18:21Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_x86_64.pkg.tar.zst",
+          "size": 31786196,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_x86_64.pkg.tar.zst",
+          "updatedAt": "2026-12-01T10:18:20Z"
+        },
+        {
+          "name": "sing-box_1.14.7_linux_x86_64.rpm",
+          "size": 32599748,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_x86_64.rpm",
+          "updatedAt": "2026-12-01T10:18:21Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_aarch64_cortex-a53.apk",
+          "size": 29860310,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a53.apk",
+          "updatedAt": "2026-12-01T10:18:21Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_aarch64_cortex-a53.ipk",
+          "size": 29809379,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a53.ipk",
+          "updatedAt": "2026-12-01T10:18:22Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_aarch64_cortex-a72.apk",
+          "size": 29860309,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a72.apk",
+          "updatedAt": "2026-12-01T10:18:22Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_aarch64_cortex-a72.ipk",
+          "size": 29809387,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a72.ipk",
+          "updatedAt": "2026-12-01T10:18:30Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_aarch64_cortex-a76.apk",
+          "size": 29860309,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a76.apk",
+          "updatedAt": "2026-12-01T10:18:28Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_aarch64_cortex-a76.ipk",
+          "size": 29809385,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a76.ipk",
+          "updatedAt": "2026-12-01T10:18:29Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_aarch64_generic.apk",
+          "size": 29860293,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_generic.apk",
+          "updatedAt": "2026-12-01T10:18:30Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_aarch64_generic.ipk",
+          "size": 29809389,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_generic.ipk",
+          "updatedAt": "2026-12-01T10:18:30Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_arm1176jzf-s_vfp.apk",
+          "size": 25243549,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_arm1176jzf-s_vfp.apk",
+          "updatedAt": "2026-12-01T10:18:30Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_arm1176jzf-s_vfp.ipk",
+          "size": 25259473,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_arm1176jzf-s_vfp.ipk",
+          "updatedAt": "2026-12-01T10:18:31Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_arm926ej-s.apk",
+          "size": 25256269,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_arm926ej-s.apk",
+          "updatedAt": "2026-12-01T10:18:32Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_arm926ej-s.ipk",
+          "size": 25269363,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_arm926ej-s.ipk",
+          "updatedAt": "2026-12-01T10:18:32Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a15_neon-vfpv4.apk",
+          "size": 29943761,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a15_neon-vfpv4.apk",
+          "updatedAt": "2026-12-01T10:18:33Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a15_neon-vfpv4.ipk",
+          "size": 29965710,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a15_neon-vfpv4.ipk",
+          "updatedAt": "2026-12-01T10:18:36Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a5_vfpv4.apk",
+          "size": 29943766,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a5_vfpv4.apk",
+          "updatedAt": "2026-12-01T10:18:35Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a5_vfpv4.ipk",
+          "size": 29965706,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a5_vfpv4.ipk",
+          "updatedAt": "2026-12-01T10:18:37Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a7.apk",
+          "size": 25256267,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7.apk",
+          "updatedAt": "2026-12-01T10:18:37Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a7.ipk",
+          "size": 25269364,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7.ipk",
+          "updatedAt": "2026-12-01T10:18:37Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a7_neon-vfpv4.apk",
+          "size": 29943748,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7_neon-vfpv4.apk",
+          "updatedAt": "2026-12-01T10:18:26Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a7_neon-vfpv4.ipk",
+          "size": 29965713,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7_neon-vfpv4.ipk",
+          "updatedAt": "2026-12-01T10:18:25Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a7_vfpv4.apk",
+          "size": 29943766,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7_vfpv4.apk",
+          "updatedAt": "2026-12-01T10:18:24Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a7_vfpv4.ipk",
+          "size": 29965707,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7_vfpv4.ipk",
+          "updatedAt": "2026-12-01T10:18:25Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a8_vfpv3.apk",
+          "size": 29943766,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a8_vfpv3.apk",
+          "updatedAt": "2026-12-01T10:18:26Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a8_vfpv3.ipk",
+          "size": 29965714,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a8_vfpv3.ipk",
+          "updatedAt": "2026-12-01T10:18:27Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a9.apk",
+          "size": 25256264,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9.apk",
+          "updatedAt": "2026-12-01T10:18:26Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a9.ipk",
+          "size": 25269351,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9.ipk",
+          "updatedAt": "2026-12-01T10:18:26Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a9_neon.apk",
+          "size": 29943771,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9_neon.apk",
+          "updatedAt": "2026-12-01T10:18:28Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a9_neon.ipk",
+          "size": 29965705,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9_neon.ipk",
+          "updatedAt": "2026-12-01T10:18:28Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a9_vfpv3-d16.apk",
+          "size": 29943756,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9_vfpv3-d16.apk",
+          "updatedAt": "2026-12-01T10:18:28Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_cortex-a9_vfpv3-d16.ipk",
+          "size": 29965704,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9_vfpv3-d16.ipk",
+          "updatedAt": "2026-12-01T10:18:28Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_fa526.apk",
+          "size": 25256251,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_fa526.apk",
+          "updatedAt": "2026-12-01T10:18:44Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_fa526.ipk",
+          "size": 25269349,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_fa526.ipk",
+          "updatedAt": "2026-12-01T10:18:37Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_xscale.apk",
+          "size": 25256253,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_xscale.apk",
+          "updatedAt": "2026-12-01T10:18:42Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_arm_xscale.ipk",
+          "size": 25269355,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_xscale.ipk",
+          "updatedAt": "2026-12-01T10:18:24Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_i386_pentium-mmx.apk",
+          "size": 25665896,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_i386_pentium-mmx.apk",
+          "updatedAt": "2026-12-01T10:18:31Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_i386_pentium-mmx.ipk",
+          "size": 25687268,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_i386_pentium-mmx.ipk",
+          "updatedAt": "2026-12-01T10:18:32Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_i386_pentium4.apk",
+          "size": 31238785,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_i386_pentium4.apk",
+          "updatedAt": "2026-12-01T10:18:32Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_i386_pentium4.ipk",
+          "size": 31258350,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_i386_pentium4.ipk",
+          "updatedAt": "2026-12-01T10:18:33Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_loongarch64_generic.apk",
+          "size": 31458462,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_loongarch64_generic.apk",
+          "updatedAt": "2026-12-01T10:18:34Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_loongarch64_generic.ipk",
+          "size": 31364818,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_loongarch64_generic.ipk",
+          "updatedAt": "2026-12-01T10:18:34Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips64el_mips64r2.apk",
+          "size": 23209197,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64el_mips64r2.apk",
+          "updatedAt": "2026-12-01T10:18:36Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips64el_mips64r2.ipk",
+          "size": 23217096,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64el_mips64r2.ipk",
+          "updatedAt": "2026-12-01T10:18:38Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips64_mips64r2.apk",
+          "size": 23462746,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64_mips64r2.apk",
+          "updatedAt": "2026-12-01T10:18:34Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips64_mips64r2.ipk",
+          "size": 23434163,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64_mips64r2.ipk",
+          "updatedAt": "2026-12-01T10:18:35Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips64_octeonplus.apk",
+          "size": 23462762,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64_octeonplus.apk",
+          "updatedAt": "2026-12-01T10:18:35Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips64_octeonplus.ipk",
+          "size": 23434173,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64_octeonplus.ipk",
+          "updatedAt": "2026-12-01T10:18:35Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mipsel_24kc.apk",
+          "size": 30126873,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_24kc.apk",
+          "updatedAt": "2026-12-01T10:18:40Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mipsel_24kc.ipk",
+          "size": 30183265,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_24kc.ipk",
+          "updatedAt": "2026-12-01T10:18:41Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mipsel_24kc_24kf.apk",
+          "size": 23929125,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_24kc_24kf.apk",
+          "updatedAt": "2026-12-01T10:18:39Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mipsel_24kc_24kf.ipk",
+          "size": 23959278,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_24kc_24kf.ipk",
+          "updatedAt": "2026-12-01T10:18:42Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mipsel_74kc.apk",
+          "size": 30126871,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_74kc.apk",
+          "updatedAt": "2026-12-01T10:18:42Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mipsel_74kc.ipk",
+          "size": 30183268,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_74kc.ipk",
+          "updatedAt": "2026-12-01T10:18:43Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mipsel_mips32.apk",
+          "size": 30126863,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_mips32.apk",
+          "updatedAt": "2026-12-01T10:18:41Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mipsel_mips32.ipk",
+          "size": 30183270,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_mips32.ipk",
+          "updatedAt": "2026-12-01T10:18:44Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips_24kc.apk",
+          "size": 24156628,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_24kc.apk",
+          "updatedAt": "2026-12-01T10:18:39Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips_24kc.ipk",
+          "size": 24166808,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_24kc.ipk",
+          "updatedAt": "2026-12-01T10:18:38Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips_4kec.apk",
+          "size": 24156629,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_4kec.apk",
+          "updatedAt": "2026-12-01T10:18:39Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips_4kec.ipk",
+          "size": 24166817,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_4kec.ipk",
+          "updatedAt": "2026-12-01T10:18:40Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips_mips32.apk",
+          "size": 24156616,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_mips32.apk",
+          "updatedAt": "2026-12-01T10:18:40Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_mips_mips32.ipk",
+          "size": 24166805,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_mips32.ipk",
+          "updatedAt": "2026-12-01T10:18:40Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_riscv64_generic.apk",
+          "size": 30570496,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_riscv64_generic.apk",
+          "updatedAt": "2026-12-01T10:18:43Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_riscv64_generic.ipk",
+          "size": 30493252,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_riscv64_generic.ipk",
+          "updatedAt": "2026-12-01T10:18:44Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_x86_64.apk",
+          "size": 32593840,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_x86_64.apk",
+          "updatedAt": "2026-12-01T10:18:44Z"
+        },
+        {
+          "name": "sing-box_1.14.7_openwrt_x86_64.ipk",
+          "size": 32577628,
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_x86_64.ipk",
+          "updatedAt": "2026-12-01T10:17:40Z"
+        }
+      ]
+    },
+    {
+      "id": "clash-verge-rev",
+      "source": "github",
+      "repo": "clash-verge-rev/clash-verge-rev",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "homepage": "https://www.clashverge.dev",
+      "license": "GPL-3.0",
+      "archived": false,
+      "owner": "clash-verge-rev",
+      "version": "v2.5.10",
+      "releaseName": "Clash Verge Rev v2.5.10",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-11-03T10:04:21Z",
+      "releaseUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.10",
+      "releasesUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+      "assets": [
+        {
+          "name": "Clash.Verge-2.5.10-1.aarch64.rpm",
+          "size": 99578034,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.aarch64.rpm",
+          "updatedAt": "2026-11-03T09:49:01Z"
+        },
+        {
+          "name": "Clash.Verge-2.5.10-1.armhfp.rpm",
+          "size": 103733756,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.armhfp.rpm",
+          "updatedAt": "2026-11-03T09:47:50Z"
+        },
+        {
+          "name": "Clash.Verge-2.5.10-1.x86_64.rpm",
+          "size": 103401106,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.x86_64.rpm",
+          "updatedAt": "2026-11-03T09:46:22Z"
+        },
+        {
+          "name": "Clash.Verge-2.5.10-1.x86_64.rpm.sig",
+          "size": 444,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.x86_64.rpm.sig",
+          "updatedAt": "2026-11-03T09:46:23Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_aarch64.app.tar.gz",
+          "size": 82623790,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.app.tar.gz",
+          "updatedAt": "2026-11-03T09:54:47Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_aarch64.app.tar.gz.sig",
+          "size": 432,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.app.tar.gz.sig",
+          "updatedAt": "2026-11-03T09:54:47Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_aarch64.dmg",
+          "size": 80769307,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.dmg",
+          "updatedAt": "2026-11-03T09:54:43Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_amd64.deb",
+          "size": 103408266,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_amd64.deb",
+          "updatedAt": "2026-11-03T09:46:19Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_amd64.deb.sig",
+          "size": 440,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_amd64.deb.sig",
+          "updatedAt": "2026-11-03T09:46:19Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_arm64-setup.exe",
+          "size": 53759493,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64-setup.exe",
+          "updatedAt": "2026-11-03T09:54:49Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_arm64-setup.exe.sig",
+          "size": 448,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64-setup.exe.sig",
+          "updatedAt": "2026-11-03T09:54:49Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_arm64.deb",
+          "size": 99580912,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64.deb",
+          "updatedAt": "2026-11-03T09:49:01Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_arm64_fixed_webview2-setup.exe",
+          "size": 232404200,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64_fixed_webview2-setup.exe",
+          "updatedAt": "2026-11-03T10:03:59Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_arm64_fixed_webview2-setup.exe.sig",
+          "size": 448,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_arm64_fixed_webview2-setup.exe.sig",
+          "updatedAt": "2026-11-03T10:03:50Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_armhf.deb",
+          "size": 103730238,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_armhf.deb",
+          "updatedAt": "2026-11-03T09:47:51Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_x64-setup.exe",
+          "size": 60045702,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe",
+          "updatedAt": "2026-11-03T09:59:04Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_x64-setup.exe.sig",
+          "size": 444,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe.sig",
+          "updatedAt": "2026-11-03T09:59:05Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_x64.app.tar.gz",
+          "size": 88095155,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.app.tar.gz",
+          "updatedAt": "2026-11-03T09:59:34Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_x64.app.tar.gz.sig",
+          "size": 432,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.app.tar.gz.sig",
+          "updatedAt": "2026-11-03T09:59:35Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_x64.dmg",
+          "size": 86532364,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.dmg",
+          "updatedAt": "2026-11-03T09:59:30Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_x64_fixed_webview2-setup.exe",
+          "size": 250213903,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64_fixed_webview2-setup.exe",
+          "updatedAt": "2026-11-03T10:03:32Z"
+        },
+        {
+          "name": "Clash.Verge_2.5.10_x64_fixed_webview2-setup.exe.sig",
+          "size": 444,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64_fixed_webview2-setup.exe.sig",
+          "updatedAt": "2026-11-03T10:03:25Z"
+        },
+        {
+          "name": "latest.json",
+          "size": 6712,
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/latest.json",
+          "updatedAt": "2026-11-03T09:59:37Z"
+        }
+      ]
+    },
+    {
+      "id": "openclash",
+      "source": "github",
+      "repo": "vernesong/OpenClash",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "repoUrl": "https://github.com/vernesong/OpenClash",
+      "description": "A Clash Client For OpenWrt",
+      "homepage": null,
+      "license": "MIT",
+      "archived": false,
+      "owner": "vernesong",
+      "version": "v0.48.002",
+      "releaseName": "v0.48.002",
+      "prerelease": false,
+      "draft": false,
+      "publishedAt": "2026-10-12T03:40:07Z",
+      "releaseUrl": "https://github.com/vernesong/OpenClash/releases/tag/v0.48.002",
+      "releasesUrl": "https://github.com/vernesong/OpenClash/releases",
+      "assets": [
+        {
+          "name": "luci-app-openclash-0.48.002.apk",
+          "size": 10702048,
+          "url": "https://github.com/vernesong/OpenClash/releases/download/v0.48.002/luci-app-openclash-0.48.002.apk",
+          "updatedAt": "2026-10-12T03:34:13Z"
+        },
+        {
+          "name": "luci-app-openclash_0.48.002_all.ipk",
+          "size": 10710754,
+          "url": "https://github.com/vernesong/OpenClash/releases/download/v0.48.002/luci-app-openclash_0.48.002_all.ipk",
+          "updatedAt": "2026-10-12T03:34:12Z"
+        }
+      ]
+    },
+    {
+      "id": "shadowrocket",
+      "source": "appstore",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "appId": "932747118",
+      "name": "Shadowrocket",
+      "developer": "Shadow Launch Technology Limited",
+      "version": "2.2.93",
+      "publishedAt": "2026-10-29T03:15:39Z",
+      "minimumOsVersion": "13.0",
+      "price": "$2.99",
+      "currency": "USD",
+      "storeUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+      "sellerUrl": "https://shadowlaunch.com/",
+      "region": "us"
+    },
+    {
+      "id": "stash",
+      "source": "appstore",
+      "ok": true,
+      "checkedAt": "2026-12-02T14:59:35.838Z",
+      "appId": "1596063349",
+      "name": "Stash - Rule Based Proxy",
+      "developer": "STASH NETWORKS LIMITED",
+      "version": "5.0.0",
+      "publishedAt": "2026-11-14T17:09:45Z",
+      "minimumOsVersion": "16.0",
+      "price": "$5.99",
+      "currency": "USD",
+      "storeUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+      "sellerUrl": null,
+      "region": "us"
+    }
+  ]
+}

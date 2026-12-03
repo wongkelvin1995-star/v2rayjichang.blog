@@ -1,0 +1,12 @@
+---
+import ProtocolCompatPage from '../../components/ProtocolCompatPage.astro';
+---
+<ProtocolCompatPage proto="vless" title="VLESS机场推荐2027：20家机场VLESS资料与证据类型" description="VLESS机场怎么选？核对20家机场的VLESS记录：多数为历史后台样本，另有品牌宣传、公开教程与第三方客服记录。本页区分证据类型，并说明确认VLESS可用的方法。" h1="VLESS机场资料核对：20家品牌VLESS记录与证据">
+  <Fragment slot="intro">VLESS 是不少机场后台出现过的协议，但“出现过样本”不等于“你的套餐现在能用、你的客户端能导入”。本页把每条 VLESS 记录按证据类型分开展示。协议本身见 <a href="/protocols/vless/">VLESS协议</a>。</Fragment>
+  <h2 style="margin-top:32px">VLESS机场怎么选</h2>
+  <ul>
+    <li><strong>看证据类型</strong>：全球云同时有历史样本与公开教程，标为条件支持；星岛梦为第三方客服记录（VLESS + AnyTLS，AnyTLS需客户端内核支持）；Sogo云仅为品牌宣传。</li>
+    <li><strong>看订阅能否导出</strong>：飞猫云、灵猫网络等曾暂停第三方订阅，即便后台使用 VLESS，也可能只能在官方客户端内使用。</li>
+    <li><strong>看客户端内核</strong>：支持 VLESS 的客户端不等于支持所有 VLESS 扩展（如 REALITY、Vision），参见 <a href="/protocols/v2ray-vs-xray/">V2Ray与Xray的区别</a>。</li>
+  </ul>
+</ProtocolCompatPage>

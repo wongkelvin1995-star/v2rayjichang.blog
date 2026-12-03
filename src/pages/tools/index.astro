@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { toolMeta } from '../../utils/clientData';
+const groups = [
+  {
+    title: '客户端与协议',
+    items: [
+      ['/tools/client-matcher/', 'V2Ray客户端匹配', '选择系统、协议、传输方式、安全层与配置格式，列出官方文档写明支持的客户端，附来源与下载页。'],
+      ['/tools/protocol-identifier/', '分享链接协议识别', '粘贴 vmess、vless、trojan、ss、hysteria2、tuic 链接，在浏览器本地解析协议、传输、TLS/REALITY、端口与 SNI，敏感字段自动打码。'],
+      ['/tools/format-checker/', '订阅格式检测', '粘贴订阅内容，判断它是 Base64 订阅、分享链接列表、Clash YAML 还是 sing-box JSON，并统计各协议节点数量。'],
+      ['/tools/protocol-checker/', '协议兼容性检查', '按协议 + 传输 + 安全层逐个客户端对照官方文档，含 REALITY 与 XTLS Vision 的核心要求说明。'],
+      ['/tools/client-versions/', 'V2Ray客户端版本查询', '各客户端与核心的最新版本、发布日期、系统、安装包架构与官方发布页，可按系统筛选。'],
+    ],
+  },
+  {
+    title: '套餐与价格',
+    items: [
+      ['/tools/traffic-calculator/', 'V2Ray流量计算器', '按每天的视频、通话、浏览时长估算每日与每月流量，并比较各套餐每 GB 价格。'],
+      ['/tools/pricing-calculator/', 'V2Ray套餐计算器', '按预算、流量、周期与使用月数计算折合月成本和总成本，最多勾选 4 个套餐并排对比。'],
+      ['/compare/', '多品牌对比', '任选 2–4 家机场，并排比较价格、优惠码、套餐与已发布的第三方订阅权限。'],
+      ['/deals/', '优惠码汇总', '20 家机场优惠码与折扣说明，一键复制。'],
+    ],
+  },
+  {
+    title: '机场规则与个人记录',
+    items: [
+      ['/tools/permission-lookup/', '第三方订阅权限查询', '按品牌查看本站已发布的第三方订阅导入规则：适用套餐、条件与核查日期。'],
+      ['/compatibility/', '兼容性查询中心', '品牌、客户端与协议兼容资料的统一入口，只显示已核查并发布的记录。'],
+      ['/account/', '个人中心', '管理收藏、阅读记录与对比记录，数据只保存在本机浏览器。'],
+    ],
+  },
+] as const;
+---
+<BaseLayout title="V2Ray工具：客户端匹配、协议识别、订阅格式检测与流量计算" description="V2Ray实用工具合集：客户端匹配、分享链接协议识别、订阅格式检测、协议兼容性检查、客户端版本查询、流量与套餐计算、第三方订阅权限查询与多品牌对比，全部在浏览器本地运行，不上传输入内容。" crumbs={[{ name: '实用工具', href: '/tools/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Tools</span>
+      <h1>V2Ray实用工具</h1>
+      <p class="muted" style="max-width:860px">所有工具在浏览器本地运行：不上传、不保存你粘贴的链接或订阅内容，也不会连接、测速或扫描任何服务器。客户端支持情况来自各项目官方文档（文档层面，非连接测试），版本数据核查日期 {toolMeta.releasesFetchedAt}；价格来自品牌公开档案（核实 2026-12-01）。</p>
+      {groups.map((g) => (
+        <>
+          <h2 style="margin-top:28px">{g.title}</h2>
+          <div class="grid grid-2" style="margin-top:12px">
+            {g.items.map(([href, name, desc]) => <a class="card link-card card-accent" href={href}><h3 style="font-size:19px">{name}</h3><p class="muted small mb0">{desc}</p></a>)}
+          </div>
+        </>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

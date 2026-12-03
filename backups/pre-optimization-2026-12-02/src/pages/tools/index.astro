@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const tools = [
+  ['/tools/budget/', '机场预算计算器', '按预算、流量需求与付费周期筛选套餐，计算月付、年付折月与整段使用总成本，只对已确认折扣的优惠码应用折扣。'],
+  ['/tools/traffic/', '流量需求计算器', '根据每天视频、通话、浏览等使用时长估算每月流量，并给出流量档位建议。'],
+  ['/tools/client-match/', '客户端需求匹配', '按设备类型与客户端偏好，匹配有相应资料记录的品牌和推荐阅读。'],
+  ['/tools/protocol-check/', 'VMess与VLESS协议查询', '查询品牌资料中的VMess、VLESS、Shadowsocks、Trojan、AnyTLS记录与证据类型。'],
+  ['/compare/', '多品牌对比工具', '2至4家机场并排比较价格、兼容性与限制。'],
+  ['/compatibility/', 'V2Ray兼容性筛选器', '按字段与状态筛选20家机场的兼容性资料。'],
+  ['/coupons/', '优惠码复制', '一键复制20家优惠码，查看适用范围。'],
+  ['/account/', '个人中心', '管理收藏、阅读记录、对比记录与主题，数据仅存于本机。'],
+] as const;
+---
+<BaseLayout title="V2Ray机场选购工具：预算、流量、客户端匹配与协议查询" description="V2Ray机场选购工具合集：预算计算器、流量计算器、客户端需求匹配、VMess与VLESS协议查询、多品牌对比与兼容性筛选，全部基于同一份品牌数据，在浏览器本地运行。" crumbs={[{ name: '实用工具', href: '/tools/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场选购工具</h1>
+      <p class="muted" style="max-width:860px">所有工具在浏览器本地运行，不收集输入内容，不连接或扫描任何第三方服务器。数据与品牌资料页、价格中心使用同一数据源（核实 2026-12-01）。</p>
+      <div class="grid grid-2" style="margin-top:20px">
+        {tools.map(([href, name, desc]) => <a class="card link-card card-accent" href={href}><h2 style="font-size:20px">{name}</h2><p class="muted small mb0">{desc}</p></a>)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

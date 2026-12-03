@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+import { brands } from '../../utils/site';
+---
+<BaseLayout title="V2Ray机场预算计算器：月付、年付折月与总成本计算" description="V2Ray机场套餐预算计算器：输入每月预算、最低流量与付费周期，从20家机场套餐中筛选符合条件的方案，计算折合月成本与使用期总支出，优惠仅对已确认8折的品牌生效。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '预算计算器', href: '/tools/budget/' }]}>
+  <ToolData />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场预算计算器</h1>
+      <p class="muted" style="max-width:860px">计算规则：折合月成本 = 周期价格 ÷ 周期月数；使用期总成本按整周期购买计算（例如使用 5 个月选季付，需要购买 2 个季度）。年付折月只是比较口径，年付需一次付清。优惠码折扣只对用户已确认 8 折的品牌生效，历史限时档不叠加；实际是否适用以结算页为准。</p>
+      <form class="card" id="budget-form" style="margin:16px 0" onsubmit="return false">
+        <div class="form-grid">
+          <label class="field">每月预算上限（元，折合）<input type="number" id="b-budget" min="1" step="1" value="30" inputmode="decimal" /></label>
+          <label class="field">最低月流量（GB）<input type="number" id="b-gb" min="0" step="10" value="100" inputmode="numeric" /></label>
+          <label class="field">付费周期
+            <select id="b-cycle"><option value="any">任意周期（取最低）</option><option value="m">月付</option><option value="q">季付</option><option value="h">半年付</option><option value="y">年付</option></select>
+          </label>
+          <label class="field">计划使用月数<input type="number" id="b-months" min="1" max="36" step="1" value="12" inputmode="numeric" /></label>
+          <label class="field">只看品牌
+            <select id="b-brand"><option value="">全部20家</option>{brands.map((b) => <option value={b.slug}>{b.displayName}</option>)}</select>
+          </label>
+          <label class="field">V2Ray兼容性要求
+            <select id="b-compat"><option value="">不限</option><option value="conditional">仅“条件支持”及以上</option></select>
+          </label>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <label class="check"><input type="checkbox" id="b-coupon" checked /> 应用已确认的优惠码折扣</label>
+          <label class="check"><input type="checkbox" id="b-limited" /> 包含历史限时档</label>
+        </div>
+      </form>
+      <div class="result-box" aria-live="polite">
+        <p class="mb0" id="b-summary">正在计算…</p>
+      </div>
+      <div class="table-wrap" style="margin-top:14px">
+        <table>
+          <caption>结果按折合月成本从低到高排列，最多显示 30 条。价格为历史公开档案标价。</caption>
+          <thead><tr><th>品牌</th><th>套餐</th><th>流量</th><th>周期</th><th class="num">周期标价</th><th class="num">折合月成本</th><th class="num">使用期总成本</th><th>V2Ray</th></tr></thead>
+          <tbody id="b-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, yuan, esc, badge } from '../../scripts/tooldata';
+  import { monthlyEquivalent, totalCost, CYCLE_NAME, type Cycle } from '../../scripts/calc';
+  const { brands, labels } = loadData();
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const inputs = ['b-budget', 'b-gb', 'b-cycle', 'b-months', 'b-brand', 'b-compat', 'b-coupon', 'b-limited'].map((id) => $(id));
+  function run() {
+    const budget = Number(($('b-budget') as HTMLInputElement).value) || 0;
+    const minGb = Number(($('b-gb') as HTMLInputElement).value) || 0;
+    const cyc = ($('b-cycle') as HTMLSelectElement).value;
+    const months = Math.max(1, Math.min(36, Number(($('b-months') as HTMLInputElement).value) || 1));
+    const only = ($('b-brand') as HTMLSelectElement).value;
+    const compat = ($('b-compat') as HTMLSelectElement).value;
+    const useCoupon = ($('b-coupon') as HTMLInputElement).checked;
+    const incLimited = ($('b-limited') as HTMLInputElement).checked;
+    const rows: { html: string; eq: number }[] = [];
+    for (const b of brands) {
+      if (only && b.slug !== only) continue;
+      if (compat && !['confirmed_supported', 'conditional_supported'].includes(b.compat.v2ray.s)) continue;
+      for (const p of b.plans) {
+        if (p.kind !== 'monthly' || (p.gb ?? 0) < minGb || p.from) continue;
+        const limited = /限时/.test(p.name);
+        if (limited && !incLimited) continue;
+        const discount = useCoupon && b.discount && !limited ? b.discount : null;
+        for (const c of (cyc === 'any' ? ['m', 'q', 'h', 'y'] : [cyc]) as Cycle[]) {
+          const price = p[c];
+          if (price == null) continue;
+          const eq = monthlyEquivalent(price, c, discount);
+          if (eq > budget) continue;
+          rows.push({
+            eq,
+            html: `<tr><td class="nowrap"><a href="/brands/${b.slug}/#pricing">${esc(b.name)}</a></td><td>${esc(p.name)}${limited ? ' <span class="flag-hist">限时</span>' : ''}</td><td class="nowrap">${esc(p.traffic)}</td><td>${CYCLE_NAME[c]}${discount ? ' · 已按8折' : ''}</td><td class="num">${yuan(price)}</td><td class="num">${yuan(eq)}</td><td class="num">${yuan(totalCost(price, c, months, discount))}</td><td>${badge(labels, b.compat.v2ray.s)}</td></tr>`,
+          });
+        }
+      }
+    }
+    rows.sort((a, b) => a.eq - b.eq);
+    $('b-rows').innerHTML = rows.slice(0, 30).map((r) => r.html).join('') || '<tr><td colspan="8" class="muted">没有符合条件的套餐，可提高预算或降低流量要求。</td></tr>';
+    $('b-summary').innerHTML = rows.length
+      ? `找到 <strong>${rows.length}</strong> 个方案；最低折合月成本 <span class="big">${yuan(rows[0].eq)}</span>。使用 ${months} 个月的总成本见表格最后一列。`
+      : '没有符合条件的方案。';
+  }
+  inputs.forEach((el) => el.addEventListener('input', run));
+  inputs.forEach((el) => el.addEventListener('change', run));
+  run();
+</script>

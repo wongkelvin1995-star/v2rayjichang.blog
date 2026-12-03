@@ -1,0 +1,84 @@
+---
+// 单条测速记录：站长提供的节点延迟测试图 / 单节点测速，或品牌方提供的测速与连通性检测。
+// 每条都写明来源、日期时段、测试条件与局限；不把延迟换算成带宽，也不写成“本站实测”。
+import { type Brand, type SpeedTest, SPEEDTEST_IMAGES, TEST_KIND_LABEL } from '../utils/site';
+interface Props { brand: Brand; test: SpeedTest; headingLevel?: 3 | 4 }
+const { brand: b, test: t, headingLevel = 3 } = Astro.props;
+const H = `h${headingLevel}` as 'h3' | 'h4';
+const img = t.kind === 'latency_chart' ? SPEEDTEST_IMAGES[b.slug] : undefined;
+const s = t.summary;
+const skip = new Set(['网络时段', '数据来源', '节点', '各地区延迟（按平均延迟由低到高）', '辅助策略（不计入统计）', '低延迟节点', '高延迟节点', '异常节点', '节点说明', '推荐主力时段', '适合人群', '使用建议', '统计口径', '说明', '协议']);
+const extra = t.kind === 'latency_chart' ? t.items.filter((i) => !skip.has(i.key ?? '')) : t.items;
+---
+<article class="card speedtest" id={t.kind === 'latency_chart' ? `test-${b.slug}` : undefined}>
+  <div class="kicker">{TEST_KIND_LABEL[t.kind] ?? t.label}</div>
+  <H style="margin:4px 0 6px">{b.name} · {t.head.replace(/（中国测试）$/, '')}{t.kind === 'latency_chart' ? '（中国测试）' : ''}</H>
+  {t.period && <p class="small muted" style="margin:0 0 10px">网络时段：{t.period}{t.protocol ? ` · 协议：${t.protocol}` : ''}</p>}
+
+  {t.kind === 'latency_chart' && s && (
+    <div class="hero-stats speed-stats">
+      <div class="stat"><b>{s.total}</b><span>{/可识别/.test(s.raw) ? '可识别节点' : '测试节点'}</span></div>
+      <div class="stat"><b>{s.rate != null ? `${s.rate}%` : '—'}</b><span>本次响应率{s.timeouts ? ` · 超时 ${s.timeouts}` : ' · 零超时'}</span></div>
+      <div class="stat"><b>{s.avg ?? '—'} ms</b><span>平均延迟</span></div>
+      <div class="stat"><b>{s.min ?? '—'}–{s.max ?? '—'} ms</b><span>最低–最高</span></div>
+    </div>
+  )}
+
+  {t.regions && t.regions.length > 0 && (
+    <div class="table-wrap" style="margin-top:12px">
+      <table>
+        <caption class="sr-only">{b.name}各地区节点延迟</caption>
+        <thead><tr><th scope="col">地区</th><th scope="col">节点</th><th scope="col">响应</th><th scope="col">平均延迟</th><th scope="col">范围</th></tr></thead>
+        <tbody>
+          {t.regions.map((r) => r.region ? (
+            <tr><th scope="row">{r.region}</th><td class="mono">{r.nodes}</td><td class="mono">{r.responded}</td><td class="mono">{r.avg != null ? `${r.avg} ms` : '超时'}</td><td class="mono">{r.min != null && r.max != null && r.min !== r.max ? `${r.min}–${r.max} ms` : r.avg != null ? `${r.avg} ms` : '—'}</td></tr>
+          ) : <tr><td colspan="5" class="small">{r.raw}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  )}
+
+  {t.kind === 'latency_chart' && (
+    <ul class="small" style="margin:12px 0 0;padding-left:1.2em">
+      {s?.timeoutNodes && <li>超时节点：{s.timeoutNodes}（不计入平均值）</li>}
+      {t.abnormal && <li>异常节点：{t.abnormal}</li>}
+      {t.lowNodes && <li>低延迟节点：{t.lowNodes}</li>}
+      {t.highNodes && <li>高延迟节点：{t.highNodes}</li>}
+      {t.aux && <li>辅助策略（不计入统计）：{t.aux}</li>}
+      {t.nodeNote && <li>节点说明：{t.nodeNote}</li>}
+      {t.method && <li>统计口径：{t.method}</li>}
+    </ul>
+  )}
+
+  {extra.length > 0 && (
+    <ul class="small" style="margin:10px 0 0;padding-left:1.2em">
+      {extra.map((i) => (
+        <li>{i.key ? <><strong>{i.key}：</strong>{i.value}</> : i.value}
+          {i.children.length > 0 && <ul>{i.children.map((c) => <li>{c}</li>)}</ul>}
+        </li>
+      ))}
+    </ul>
+  )}
+
+  {(t.recommend || t.audience) && (
+    <div class="grid grid-2" style="margin-top:12px;gap:10px">
+      {t.recommend && <div class="notice info small" style="margin:0"><strong>推荐使用时段：</strong>{t.recommend}</div>}
+      {t.audience && <div class="notice info small" style="margin:0"><strong>适合人群：</strong>{t.audience}</div>}
+    </div>
+  )}
+  {t.advice && <p class="small" style="margin:10px 0 0">{t.advice}</p>}
+
+  {img && (
+    <figure style="margin:14px 0 0">
+      <a href={img.src} target="_blank" rel="noopener"><img src={img.src} width={img.width} height={img.height} loading="lazy" decoding="async" alt={`${b.name}节点延迟测试图：北京时间 ${t.window ?? ''}，${s ? `${s.total} 个节点，平均延迟 ${s.avg} ms` : ''}`} style="width:100%;max-width:720px;height:auto;border-radius:10px;border:1px solid var(--line)" /></a>
+      <figcaption class="xs muted">原图：站长提供（{t.source?.replace(/^站长提供（?|）$/g, '') || '原套餐节点测试'}），点击查看大图。</figcaption>
+    </figure>
+  )}
+  <p class="xs muted" style="margin:10px 0 0">
+    {t.kind === 'latency_chart' ? (t.note ?? '数据为客户端节点延迟（ms），平均延迟只统计有读数的节点；延迟不等于下载速度，也不代表长期在线率。')
+      : t.kind === 'brand_speedtest' ? '品牌方提供的测速，测试线路带宽远高于家庭宽带，读数反映节点带宽上限，不代表日常使用速度。'
+      : t.kind === 'brand_connectivity' ? '品牌方提供的连通性检测，只代表当次能否连通，不等于能使用付费功能。'
+      : '单次单节点测试，只代表当时的网络环境，不代表长期表现。'}
+    来源：{t.kind.startsWith('brand') ? '品牌方提供' : '站长提供'}，收录于站长资料（2026-12-03）。
+  </p>
+</article>

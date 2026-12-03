@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+import { ITEM_LABEL, PROTOCOL_KEYS, TRANSPORT_KEYS, SECURITY_KEYS, RELEASES_FETCHED_AT, fmtDate, clientCatalog } from '../../utils/v2ray';
+const self = '/tools/protocol-checker/';
+const opts = (keys: string[]) => keys.map((k) => ({ k, l: ITEM_LABEL[k] ?? k }));
+---
+<BaseLayout title="V2Ray协议兼容性检查：协议、传输与TLS/REALITY客户端对照" description="V2Ray协议兼容性检查工具：选择VMess、VLESS、Trojan、Shadowsocks等协议，再选WebSocket、gRPC、XHTTP等传输方式与TLS、REALITY、XTLS Vision，逐个客户端查看官方文档是否写明支持，附文档来源。结果为文档层面，非连接测试。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '协议兼容性检查', href: self }]}>
+  <ToolData only={['clients']} />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Protocol Compatibility Checker</span>
+      <h1>V2Ray协议兼容性检查</h1>
+      <p class="muted" style="max-width:860px">选择一组节点参数，逐个客户端对照它（或它内置核心）的官方文档是否写明支持。表中的“✓”都附有文档来源，含义是<strong>官方文档声明支持（文档层面，非连接测试）</strong>；“官方文档未写明”只表示本站没有找到明确的官方说明，不是“不支持”的结论。客户端版本核查日期 {fmtDate(RELEASES_FETCHED_AT)}。</p>
+      <form class="card" id="pk-form" style="margin:16px 0" onsubmit="return false">
+        <div class="form-grid">
+          <label class="field">协议
+            <select id="pk-proto">{opts(PROTOCOL_KEYS).map((o) => <option value={o.k} selected={o.k === 'vless'}>{o.l}</option>)}</select>
+          </label>
+          <label class="field">传输方式
+            <select id="pk-transport"><option value="">不指定</option>{opts(TRANSPORT_KEYS).map((o) => <option value={o.k}>{o.l}</option>)}</select>
+          </label>
+          <label class="field">安全层 / 流控
+            <select id="pk-security"><option value="">不指定</option>{opts(SECURITY_KEYS).map((o) => <option value={o.k}>{o.l}</option>)}</select>
+          </label>
+          <label class="field">只看某个客户端（可选）
+            <select id="pk-client"><option value="">全部客户端与核心</option>{clientCatalog.map((c) => <option value={c.id}>{c.name}</option>)}</select>
+          </label>
+        </div>
+      </form>
+      <div id="pk-notes" class="notice info small" aria-live="polite"></div>
+      <div class="table-wrap" style="margin-top:14px">
+        <table>
+          <caption>✓ = 官方文档声明支持（文档层面，非连接测试），点击可打开来源。</caption>
+          <thead id="pk-head"></thead>
+          <tbody id="pk-rows"></tbody>
+        </table>
+      </div>
+      <div class="notice small" style="margin-top:16px">
+        <strong>机场节点能否使用：</strong>客户端文档支持某组参数，只说明它“能读这种配置”。某个机场的节点能否连接，取决于机场实际下发的协议、传输与安全层参数，以及该机场是否允许第三方客户端导入。品牌资料以 <a href="/compatibility/">兼容性查询中心</a> 公布的核查结果为准。
+      </div>
+      <p class="muted small" style="margin-top:14px">相关：<a href="/tools/protocol-identifier/">分享链接协议识别</a> · <a href="/protocols/reality/">REALITY</a> · <a href="/protocols/xtls-vision/">XTLS Vision</a> · <a href="/compare/vmess-vless/">VMess 与 VLESS</a> · <a href="/compare/v2ray-xray/">V2Ray 与 Xray</a></p>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, esc, label, DOC_NOTE } from '../../scripts/tooldata';
+  const { clients, meta } = loadData();
+  const $s = (id: string) => document.getElementById(id) as HTMLSelectElement;
+  const SELF_TRANSPORT = ['hysteria2', 'tuic', 'wireguard'];
+
+  function run() {
+    const proto = $s('pk-proto').value;
+    const selfT = SELF_TRANSPORT.includes(proto);
+    $s('pk-transport').disabled = selfT;
+    $s('pk-security').disabled = selfT;
+    const keys = [proto, ...(selfT ? [] : [$s('pk-transport').value, $s('pk-security').value])].filter(Boolean);
+    const only = $s('pk-client').value;
+    const list = clients.filter((c) => !only || c.id === only);
+
+    const notes: string[] = [];
+    if (selfT) notes.push(`${esc(label(meta, proto))} 使用自己的传输层（Hysteria 2 与 TUIC 基于 QUIC，WireGuard 基于 UDP），不再搭配 WebSocket、gRPC 等 V2Ray 传输方式。`);
+    if (keys.includes('reality') || keys.includes('xtls-vision')) notes.push('REALITY 与 XTLS Vision 由 Xray 项目提出，通常需要 Xray 系核心（Xray Core 或内置 Xray 的客户端）；Mihomo、sing-box 等在各自文档中单独实现。本站收录的 V2Fly V2Ray Core 官方文档条目中没有这两项。');
+    if (keys.includes('xtls-vision') && proto !== 'vless') notes.push('XTLS Vision 是 VLESS 的流控（flow），其他协议不使用它。');
+    if (keys.includes('xtls-vision') && keys.some((k) => ['websocket', 'grpc', 'httpupgrade', 'xhttp'].includes(k))) notes.push('XTLS Vision 一般搭配 TCP（RAW）传输使用，与所选传输方式组合前请查看对应文档。');
+    if (proto === 'vless') notes.push('V2Fly 文档标注 VLESS 已弃用并可能移除；新部署多使用 Xray 系核心。');
+    const ok = clientsWithAll(list, keys);
+    notes.unshift(`在 ${list.length} 个客户端与核心中，<strong>${ok}</strong> 个的官方文档写明支持 ${keys.map((k) => esc(label(meta, k))).join(' + ')}。${DOC_NOTE}。`);
+    document.getElementById('pk-notes')!.innerHTML = notes.join('<br>');
+
+    document.getElementById('pk-head')!.innerHTML = `<tr><th>客户端 / 核心</th><th>系统</th>${keys.map((k) => `<th>${esc(label(meta, k))}</th>`).join('')}<th>版本</th></tr>`;
+    const sorted = [...list].sort((a, b) => keys.filter((k) => b.support[k]).length - keys.filter((k) => a.support[k]).length);
+    document.getElementById('pk-rows')!.innerHTML = sorted.map((c) => `<tr>
+      <td class="nowrap"><a href="${esc(c.page)}">${esc(c.name)}</a>${c.kind === 'core' ? ' <span class="tag">核心</span>' : ''}</td>
+      <td class="small">${esc(c.os.map((o) => meta.osLabels[o] ?? o).join('、') || '—')}</td>
+      ${keys.map((k) => `<td>${c.support[k] ? `<a class="badge ok" href="${esc(c.support[k])}" rel="nofollow noopener noreferrer" target="_blank" title="${esc(DOC_NOTE)}">✓ 文档</a>` : '<span class="muted xs">官方文档未写明</span>'}</td>`).join('')}
+      <td class="mono small nowrap">${esc(c.version ?? '—')}</td></tr>`).join('');
+  }
+  function clientsWithAll(list: typeof clients, keys: string[]) {
+    return list.filter((c) => keys.every((k) => c.support[k])).length;
+  }
+  document.getElementById('pk-form')!.addEventListener('change', run);
+  run();
+</script>

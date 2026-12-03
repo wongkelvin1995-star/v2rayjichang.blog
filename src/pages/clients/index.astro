@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import DocGrid from '../../components/DocGrid.astro';
+import { abs } from '../../utils/site';
+import { clientCatalog, releaseById, supportedKeys, ITEM_LABEL, PROTOCOL_KEYS, SECURITY_KEYS, OS_LABEL, fmtDate, RELEASES_FETCHED_AT } from '../../utils/v2ray';
+const apps = clientCatalog.filter((c) => c.kind !== 'core');
+const schema = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'V2Ray客户端', itemListElement: apps.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: abs(c.page) })) }];
+---
+<BaseLayout title="V2Ray客户端：v2rayN、v2rayNG、Shadowrocket等客户端选择与对比" description="V2Ray客户端中心：对比 v2rayN、v2rayNG、v2flyNG、Clash Verge Rev、v2rayA、OpenClash、Shadowrocket、Stash 的支持系统、内核、官方文档声明的协议与最新版本，并链接官方下载与使用教程。" crumbs={[{ name: '客户端中心', href: '/clients/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">V2Ray Clients</span>
+      <h1>V2Ray客户端中心</h1>
+      <p class="lead muted" style="max-width:860px">客户端是“界面与订阅解析器”，能否连接还取决于机场提供的订阅格式与协议。下表的协议与安全层只列官方文档声明支持的项目（文档层面，非连接测试），版本来自官方接口（核查 {fmtDate(RELEASES_FETCHED_AT)}）。软件只从官方 GitHub 或官方应用商店获取，本站不托管安装包。</p>
+      <div class="table-wrap" style="margin-top:18px">
+        <table>
+          <thead><tr><th scope="col">客户端</th><th scope="col">系统</th><th scope="col">最新版本</th><th scope="col">文档声明的协议</th><th scope="col">安全层</th><th scope="col">页面</th></tr></thead>
+          <tbody>
+            {apps.map((c) => (
+              <tr>
+                <td class="nowrap"><strong>{c.name}</strong></td>
+                <td class="small">{c.os.map((o) => OS_LABEL[o] ?? o).join('、')}</td>
+                <td class="mono nowrap small">{releaseById(c.id)?.version ?? '—'}</td>
+                <td>{supportedKeys(c.id, PROTOCOL_KEYS).map((k) => <span class="tag proto">{ITEM_LABEL[k]}</span>)}</td>
+                <td>{supportedKeys(c.id, SECURITY_KEYS).map((k) => <span class="tag proto">{ITEM_LABEL[k]}</span>)}</td>
+                <td class="nowrap small"><a href={c.page}>介绍</a>{c.guide && <> · <a href={c.guide}>教程</a></>} · <a href={c.download}>下载</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted">空白表示本站没有收录该客户端官方文档对该项的说明，不计为支持。完整矩阵见 <a href="/compatibility/matrix/">兼容矩阵</a>，按需求筛选见 <a href="/tools/client-matcher/">客户端匹配工具</a>。</p>
+      <h2 style="margin-top:32px">客户端专题</h2>
+      <DocGrid section="clients" headingLevel={3} />
+      <h2 style="margin-top:32px">与其他内核的兼容</h2>
+      <DocGrid section="compatibility" />
+      <p class="small" style="margin-top:20px">按系统下载：{['windows', 'android', 'ios', 'macos', 'linux'].map((o) => <a href={`/download/${o}/`} style="margin-right:10px">{OS_LABEL[o]}</a>)}<a href="/download/router/">路由器</a></p>
+    </div>
+  </section>
+</BaseLayout>

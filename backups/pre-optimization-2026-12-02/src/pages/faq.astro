@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FaqList from '../components/FaqList.astro';
+import general from '../data/faq-general.json';
+import { allBrandFaqs } from '../utils/faq';
+const cats = [...new Set(general.map((g) => g.category))];
+const brandFaqs = allBrandFaqs();
+const total = general.length + brandFaqs.reduce((s, x) => s + x.faqs.length, 0);
+const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: general.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<BaseLayout title="V2Ray机场常见问题：240条通用技术与品牌FAQ" description="V2Ray机场FAQ中心：40条V2Ray协议、客户端、订阅、价格与安全通用问答，以及20家机场各10条品牌专属问答，回答第三方订阅、VMess与VLESS支持、v2rayN可用性等问题。" crumbs={[{ name: 'FAQ中心', href: '/faq/' }]} schema={schema}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>V2Ray机场常见问题中心</h1>
+      <p class="muted" style="max-width:860px">共 {total} 条问答：{general.length} 条通用技术问答 + 20 家品牌各 10 条专属问答。品牌答案直接取自资料库字段，不推断未确认的协议支持。</p>
+      <nav class="chip-group" aria-label="FAQ分类" style="margin:14px 0 24px">
+        {cats.map((c) => <a class="chip" href={`#cat-${c}`}>{c}</a>)}
+        <a class="chip" href="#brands">品牌专属FAQ</a>
+      </nav>
+      {cats.map((c) => (
+        <section style="margin-bottom:28px" aria-labelledby={`cat-${c}`}>
+          <h2 id={`cat-${c}`}>{c}</h2>
+          <FaqList items={general.filter((g) => g.category === c)} />
+        </section>
+      ))}
+      <h2 id="brands" style="margin-top:40px">20家机场品牌专属FAQ</h2>
+      <div class="stack">
+        {brandFaqs.map(({ brand, faqs }) => (
+          <details class="card">
+            <summary style="cursor:pointer;font-weight:600">{String(brand.order).padStart(2, '0')} {brand.displayName}（10条）</summary>
+            <div style="margin-top:12px"><FaqList items={faqs} /></div>
+            <p class="small mb0" style="margin-top:10px"><a href={`/brands/${brand.slug}/#faq`}>在{brand.name}资料页查看 →</a></p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

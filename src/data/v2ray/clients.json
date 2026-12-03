@@ -1,0 +1,168 @@
+[
+  {
+    "id": "v2rayn",
+    "name": "v2rayN",
+    "originalName": "v2rayN",
+    "os": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "distribution": "github",
+    "page": "/clients/v2rayn/",
+    "download": "/clients/v2rayn/download/",
+    "guide": "/clients/v2rayn/guide/"
+  },
+  {
+    "id": "v2rayng",
+    "name": "v2rayNG",
+    "originalName": "v2rayNG",
+    "os": [
+      "android"
+    ],
+    "distribution": "github",
+    "page": "/clients/v2rayng/",
+    "download": "/clients/v2rayng/download/",
+    "guide": "/clients/v2rayng/guide/"
+  },
+  {
+    "id": "v2flyng",
+    "name": "v2flyNG",
+    "originalName": "v2flyNG",
+    "os": [
+      "android"
+    ],
+    "distribution": "github",
+    "page": "/download/android/",
+    "download": "/download/android/",
+    "guide": null
+  },
+  {
+    "id": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "originalName": "clash-verge-rev",
+    "os": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "distribution": "github",
+    "page": "/compatibility/clash/",
+    "download": "/download/windows/",
+    "guide": null
+  },
+  {
+    "id": "mihomo",
+    "name": "Mihomo",
+    "originalName": "mihomo (Clash.Meta)",
+    "os": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "distribution": "github",
+    "page": "/compatibility/mihomo/",
+    "download": "/download/linux/",
+    "guide": null,
+    "kind": "core"
+  },
+  {
+    "id": "sing-box",
+    "name": "sing-box",
+    "originalName": "sing-box",
+    "os": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "distribution": "github",
+    "page": "/compatibility/sing-box/",
+    "download": "/download/linux/",
+    "guide": null,
+    "kind": "core"
+  },
+  {
+    "id": "v2raya",
+    "name": "v2rayA",
+    "originalName": "v2rayA",
+    "os": [
+      "linux",
+      "windows",
+      "macos",
+      "openwrt"
+    ],
+    "distribution": "github",
+    "page": "/download/linux/",
+    "download": "/download/linux/",
+    "guide": null
+  },
+  {
+    "id": "v2ray-core",
+    "name": "V2Ray Core",
+    "originalName": "v2ray-core (V2Fly)",
+    "os": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "distribution": "github",
+    "page": "/core/v2ray/",
+    "download": "/download/linux/",
+    "guide": null,
+    "kind": "core"
+  },
+  {
+    "id": "xray-core",
+    "name": "Xray Core",
+    "originalName": "Xray-core",
+    "os": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "distribution": "github",
+    "page": "/core/xray/",
+    "download": "/download/linux/",
+    "guide": null,
+    "kind": "core"
+  },
+  {
+    "id": "openclash",
+    "name": "OpenClash",
+    "originalName": "OpenClash",
+    "os": [
+      "openwrt"
+    ],
+    "distribution": "github",
+    "page": "/download/router/",
+    "download": "/download/router/",
+    "guide": null
+  },
+  {
+    "id": "shadowrocket",
+    "name": "Shadowrocket",
+    "originalName": "Shadowrocket（小火箭）",
+    "os": [
+      "ios"
+    ],
+    "distribution": "appstore",
+    "page": "/clients/shadowrocket/",
+    "download": "/download/ios/",
+    "guide": null
+  },
+  {
+    "id": "stash",
+    "name": "Stash",
+    "originalName": "Stash - Rule Based Proxy",
+    "os": [
+      "ios"
+    ],
+    "distribution": "appstore",
+    "page": "/download/ios/",
+    "download": "/download/ios/",
+    "guide": null
+  }
+]

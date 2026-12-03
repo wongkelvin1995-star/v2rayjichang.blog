@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+const self = '/tools/format-checker/';
+---
+<BaseLayout title="V2Ray订阅格式检测：识别Base64、Clash YAML与sing-box JSON" description="V2Ray订阅格式检测工具：粘贴订阅内容（不是订阅网址），在浏览器本地判断它是Base64订阅、分享链接列表、Clash YAML、sing-box JSON还是单条链接，统计各协议节点数量，并列出官方文档写明支持该格式的客户端。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '订阅格式检测', href: self }]}>
+  <ToolData only={['clients']} />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Subscription Format Checker</span>
+      <h1>V2Ray订阅格式检测</h1>
+      <p class="muted" style="max-width:860px">把订阅<strong>内容</strong>粘贴到下方（例如在浏览器中打开订阅后复制得到的文本、Clash 配置文件或 sing-box 配置文件）。本工具不接受订阅网址，也不会替你下载任何内容。各格式的区别见 <a href="/subscription/formats/">订阅格式说明</a>。</p>
+      <div class="notice small" style="margin:14px 0">
+        <strong>隐私说明：</strong>检测在浏览器本地完成，内容不会上传或保存，结果只显示格式与数量，不显示服务器地址和凭据。订阅内容包含账号凭据，请不要公开发布。
+      </div>
+      <form class="card" id="fc-form" style="margin:16px 0" onsubmit="return false">
+        <label class="field">订阅内容
+          <textarea id="fc-input" rows="10" spellcheck="false" autocomplete="off" placeholder="proxies:&#10;  - name: demo&#10;    type: vless&#10;    server: example.com&#10;    port: 443&#10;    uuid: <your-uuid>"></textarea>
+        </label>
+        <div class="row" style="margin-top:12px">
+          <button class="btn btn-primary btn-sm" type="button" id="fc-run">本地检测</button>
+          <button class="btn btn-sm" type="button" id="fc-clear">清空</button>
+        </div>
+      </form>
+      <div id="fc-out" class="result-box" aria-live="polite"><p class="mb0 muted">粘贴内容后点击“本地检测”。</p></div>
+      <div id="fc-clients" class="grid grid-3" style="margin-top:16px" aria-live="polite"></div>
+      <p class="muted small" style="margin-top:16px">格式支持只说明客户端能读取这种文件结构；里面的协议、传输方式能否使用，还要看客户端与机场配置，可用 <a href="/tools/protocol-checker/">协议兼容性检查</a> 继续对照。机场是否允许第三方导入，见 <a href="/tools/permission-lookup/">第三方订阅权限查询</a>。</p>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, esc, label, DOC_NOTE } from '../../scripts/tooldata';
+  import { parseLink, isShareLink, b64decode } from '../../scripts/sharelink';
+  const { clients, meta } = loadData();
+  const input = document.getElementById('fc-input') as HTMLTextAreaElement;
+
+  const TYPE_KEY: Record<string, string> = { vmess: 'vmess', vless: 'vless', trojan: 'trojan', ss: 'shadowsocks', shadowsocks: 'shadowsocks', hysteria2: 'hysteria2', tuic: 'tuic', wireguard: 'wireguard' };
+  const SKIP_SB = new Set(['direct', 'block', 'dns', 'selector', 'urltest']);
+  interface Result { format: string | null; name: string; counts: Record<string, number>; note?: string }
+
+  const tally = (list: string[]) => list.reduce<Record<string, number>>((m, k) => { m[k] = (m[k] ?? 0) + 1; return m; }, {});
+  const linkKeys = (lines: string[]) => lines.map((l) => { const p = parseLink(l); return p.protocol ?? p.scheme; });
+
+  function detect(text: string): Result {
+    const t = text.trim();
+    if (t.startsWith('{')) {
+      try {
+        const j = JSON.parse(t) as { outbounds?: Record<string, unknown>[] };
+        if (Array.isArray(j.outbounds)) {
+          if (j.outbounds.some((o) => typeof o.type === 'string')) {
+            const ks = j.outbounds.map((o) => String(o.type ?? '')).filter((x) => x && !SKIP_SB.has(x)).map((x) => TYPE_KEY[x] ?? x);
+            return { format: 'sing-box-json', name: 'sing-box JSON 配置', counts: tally(ks) };
+          }
+          if (j.outbounds.some((o) => typeof o.protocol === 'string')) {
+            const ks = j.outbounds.map((o) => String(o.protocol ?? '')).filter((x) => x && !['freedom', 'blackhole', 'dns'].includes(x)).map((x) => TYPE_KEY[x] ?? x);
+            return { format: null, name: 'V2Ray / Xray 核心 JSON 配置', counts: tally(ks), note: '这是核心配置文件（outbounds 使用 protocol 字段），不是订阅格式；通常由客户端生成，不需要手动导入。' };
+          }
+        }
+        return { format: null, name: 'JSON（未找到 outbounds）', counts: {} };
+      } catch {
+        return { format: null, name: 'JSON 结构不完整', counts: {}, note: '内容以 { 开头但无法解析，可能复制不完整。' };
+      }
+    }
+    const lines = t.split(/\r?\n/);
+    const pi = lines.findIndex((l) => /^proxies:\s*(#.*)?$/.test(l) || /^proxies:\s*\[/.test(l));
+    if (pi >= 0) {
+      const block: string[] = [];
+      for (let i = pi + 1; i < lines.length; i++) { if (/^\S/.test(lines[i]) && !/^-/.test(lines[i])) break; block.push(lines[i]); }
+      const types = [...block.join('\n').matchAll(/\btype:\s*["']?([\w-]+)/g)].map((m) => TYPE_KEY[m[1].toLowerCase()] ?? m[1].toLowerCase());
+      return { format: 'clash-yaml', name: 'Clash YAML 配置', counts: tally(types), note: /^proxy-providers:/m.test(t) ? '同时包含 proxy-providers，远程节点不会被统计。' : undefined };
+    }
+    const nonEmpty = lines.map((l) => l.trim()).filter(Boolean);
+    if (nonEmpty.length && nonEmpty.every(isShareLink)) {
+      return nonEmpty.length === 1
+        ? { format: 'share-link', name: '单条分享链接', counts: tally(linkKeys(nonEmpty)) }
+        : { format: 'share-link', name: '明文分享链接列表', counts: tally(linkKeys(nonEmpty)) };
+    }
+    const dec = b64decode(t);
+    if (dec) {
+      const dl = dec.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      const links = dl.filter(isShareLink);
+      if (links.length && links.length >= dl.length * 0.5) {
+        return { format: 'base64-subscription', name: 'Base64 订阅（解码后为分享链接列表）', counts: tally(linkKeys(links)), note: dl.length > links.length ? `解码后有 ${dl.length - links.length} 行不是分享链接（可能是公告或剩余流量信息）。` : undefined };
+      }
+    }
+    if (nonEmpty.some(isShareLink)) {
+      const links = nonEmpty.filter(isShareLink);
+      return { format: 'share-link', name: '分享链接列表（夹杂其他文字）', counts: tally(linkKeys(links)), note: `${nonEmpty.length - links.length} 行不是分享链接，已忽略。` };
+    }
+    return { format: null, name: '无法识别', counts: {}, note: '没有找到 Base64 订阅、分享链接、Clash 的 proxies: 或 sing-box 的 outbounds 结构。如果你粘贴的是网址，请先在浏览器中打开并复制内容。' };
+  }
+
+  function run() {
+    const out = document.getElementById('fc-out')!;
+    const box = document.getElementById('fc-clients')!;
+    if (!input.value.trim()) { out.innerHTML = '<p class="mb0 muted">没有输入内容。</p>'; box.innerHTML = ''; return; }
+    const r = detect(input.value);
+    const total = Object.values(r.counts).reduce((s, n) => s + n, 0);
+    out.innerHTML = `<div class="muted small">检测结果</div><div class="big">${esc(r.name)}</div>`
+      + (total ? `<p class="mb0" style="margin-top:8px">节点 ${total} 个：${Object.entries(r.counts).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="tag proto">${esc(label(meta, k))} × ${n}</span>`).join(' ')}</p>` : '')
+      + (r.note ? `<p class="small mb0" style="margin-top:8px">${esc(r.note)}</p>` : '');
+    if (!r.format) { box.innerHTML = ''; return; }
+    if (r.format === 'base64-subscription') {
+      box.innerHTML = `<div class="card"><p class="mb0">本站收录的客户端官方文档都没有把“Base64 订阅”作为单独格式写明。它是社区约定：把分享链接逐行排列后整体做 Base64 编码，许多客户端的订阅功能按这一约定读取。说明见 <a href="/subscription/formats/">订阅格式说明</a>。</p></div>`;
+      return;
+    }
+    const hits = clients.filter((c) => c.support[r.format!]);
+    box.innerHTML = hits.length
+      ? hits.map((c) => `<div class="card"><strong><a href="${esc(c.page)}">${esc(c.name)}</a></strong><p class="xs muted mb0" style="margin-top:6px">${DOC_NOTE}：<a href="${esc(c.support[r.format!])}" rel="nofollow noopener noreferrer" target="_blank">${esc(label(meta, r.format!))}</a></p><p class="small mb0" style="margin-top:8px"><a href="${esc(c.download)}">下载页</a></p></div>`).join('')
+      : '<div class="card"><p class="mb0 muted">收录的客户端官方文档中没有写明这一格式。</p></div>';
+  }
+
+  document.getElementById('fc-run')!.addEventListener('click', run);
+  document.getElementById('fc-clear')!.addEventListener('click', () => { input.value = ''; run(); });
+</script>

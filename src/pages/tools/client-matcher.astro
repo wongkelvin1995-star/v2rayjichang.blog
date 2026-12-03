@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+import { OS_LABEL, ITEM_LABEL, PROTOCOL_KEYS, TRANSPORT_KEYS, SECURITY_KEYS, FORMAT_KEYS, RELEASES_FETCHED_AT, fmtDate } from '../../utils/v2ray';
+const self = '/tools/client-matcher/';
+const opts = (keys: string[]) => keys.map((k) => ({ k, l: ITEM_LABEL[k] ?? k }));
+---
+<BaseLayout title="V2Ray客户端匹配：按系统、协议与订阅格式筛选客户端" description="V2Ray客户端匹配工具：选择操作系统、协议、传输方式、安全层与配置格式，列出官方文档声明支持这些项目的客户端，附官方文档来源、当前版本与下载页。结果为文档层面，不代表连接测试。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: 'V2Ray客户端匹配', href: self }]}>
+  <ToolData />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Client Matcher</span>
+      <h1>V2Ray客户端匹配工具</h1>
+      <p class="muted" style="max-width:860px">按你的系统和节点参数筛选客户端。匹配依据只有一个：该客户端（或它内置核心）的<strong>官方 README、Wiki、文档或应用商店说明</strong>中写明支持所选项目，每一项都附来源链接。这是文档层面的对照，不是连接测试；机场节点能否使用还取决于机场下发的配置。版本信息核查日期 {fmtDate(RELEASES_FETCHED_AT)}。</p>
+      <form class="card" id="cm-form" style="margin:16px 0" onsubmit="return false">
+        <div class="form-grid">
+          <label class="field">操作系统
+            <select id="cm-os">{Object.entries(OS_LABEL).map(([k, l]) => <option value={k}>{l}</option>)}</select>
+          </label>
+          <label class="field">协议
+            <select id="cm-proto"><option value="">不限</option>{opts(PROTOCOL_KEYS).map((o) => <option value={o.k} selected={o.k === 'vless'}>{o.l}</option>)}</select>
+          </label>
+          <label class="field">传输方式
+            <select id="cm-transport"><option value="">不限</option>{opts(TRANSPORT_KEYS).map((o) => <option value={o.k}>{o.l}</option>)}</select>
+          </label>
+          <label class="field">安全层 / 流控
+            <select id="cm-security"><option value="">不限</option>{opts(SECURITY_KEYS).map((o) => <option value={o.k}>{o.l}</option>)}</select>
+          </label>
+          <label class="field">配置格式
+            <select id="cm-format"><option value="">不限</option>{opts(FORMAT_KEYS).map((o) => <option value={o.k}>{o.l}</option>)}</select>
+          </label>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <label class="check"><input type="checkbox" id="cm-cores" /> 同时列出命令行核心（V2Ray Core、Xray Core、Mihomo、sing-box）</label>
+        </div>
+      </form>
+      <div id="cm-sum" class="notice info small" aria-live="polite"></div>
+      <div id="cm-out" class="grid grid-3" style="margin-top:16px" aria-live="polite"></div>
+
+      <h2 style="margin-top:32px">机场一侧：第三方订阅权限</h2>
+      <p class="muted" style="max-width:860px">客户端支持某协议，不等于机场允许你把订阅导入该客户端。本站目前只发布了一个品牌的第三方订阅规则：</p>
+      <div id="cm-brand" class="card"></div>
+      <p class="muted small" style="margin-top:10px">其他品牌的协议、客户端与订阅格式资料，以 <a href="/compatibility/">兼容性查询中心</a> 公布的核查结果为准；也可以在 <a href="/tools/permission-lookup/">第三方订阅权限查询</a> 按品牌查看。</p>
+      <p class="muted small">相关：<a href="/tools/protocol-identifier/">分享链接协议识别</a> · <a href="/tools/format-checker/">订阅格式检测</a> · <a href="/tools/client-versions/">客户端版本查询</a> · <a href="/clients/">客户端总览</a></p>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, esc, label, permBadge, clientsSupporting, sourceLinks, DOC_NOTE } from '../../scripts/tooldata';
+  const { brands, clients, meta } = loadData();
+  const val = (id: string) => (document.getElementById(id) as HTMLSelectElement).value;
+
+  function run() {
+    const os = val('cm-os');
+    const keys = ['cm-proto', 'cm-transport', 'cm-security', 'cm-format'].map(val).filter(Boolean);
+    const withCores = (document.getElementById('cm-cores') as HTMLInputElement).checked;
+    const pool = clients.filter((c) => c.os.includes(os) && (withCores || c.kind !== 'core'));
+    const hits = clientsSupporting(pool, keys);
+    const notes: string[] = [];
+    if (keys.includes('reality') || keys.includes('xtls-vision')) notes.push('REALITY 与 XTLS Vision 来自 Xray 项目，客户端需内置 Xray 系核心或在文档中单独实现了它们。XTLS Vision 只用于 VLESS。');
+    if (keys.includes('base64-subscription')) notes.push('目前收录的官方文档都没有单独写明“Base64 订阅”格式；它是社区约定，见 <a href="/subscription/formats/">订阅格式说明</a>。');
+    document.getElementById('cm-sum')!.innerHTML =
+      `${esc(meta.osLabels[os] ?? os)} 上共收录 ${pool.length} 个${withCores ? '客户端与核心' : '客户端'}，其中 <strong>${hits.length}</strong> 个的官方文档写明支持${keys.length ? '：' + keys.map((k) => esc(label(meta, k))).join(' + ') : '所选条件'}。${DOC_NOTE}。` +
+      (notes.length ? '<br>' + notes.join('<br>') : '');
+    document.getElementById('cm-out')!.innerHTML = hits.length
+      ? hits.map((c) => `
+        <div class="card">
+          <div class="row" style="justify-content:space-between;gap:8px"><strong><a href="${esc(c.page)}">${esc(c.name)}</a></strong>${c.kind === 'core' ? '<span class="tag">核心</span>' : '<span class="tag">客户端</span>'}</div>
+          <p class="small mb0" style="margin-top:6px">版本 <span class="mono">${esc(c.version ?? '—')}</span>${c.publishedAt ? ` · 发布 ${esc(c.publishedAt)}` : ''}${c.price ? ` · ${esc(c.price)}` : ''}</p>
+          ${keys.length ? `<p class="xs muted mb0" style="margin-top:6px">文档来源：${sourceLinks(meta, c, keys)}</p>` : ''}
+          <p class="small mb0" style="margin-top:10px"><a href="${esc(c.download)}">下载页</a>${c.guide ? ` · <a href="${esc(c.guide)}">使用教程</a>` : ''}${c.releaseUrl ? ` · <a href="${esc(c.releaseUrl)}" rel="nofollow noopener noreferrer" target="_blank">官方发布页</a>` : ''}</p>
+        </div>`).join('')
+      : `<div class="card"><p class="mb0">收录的客户端中，没有官方文档同时写明这些项目。可以减少条件，或在 <a href="/compatibility/matrix/">客户端兼容矩阵</a> 中逐项查看。</p></div>`;
+  }
+
+  function renderBrand() {
+    const b = brands.find((x) => x.perms.length);
+    const box = document.getElementById('cm-brand')!;
+    if (!b) { box.innerHTML = '<p class="mb0">请查看 <a href="/compatibility/">兼容性查询中心</a>。</p>'; return; }
+    box.innerHTML = `<p class="mb0"><strong><a href="/brands/${esc(b.slug)}/">${esc(b.displayName)}</a></strong></p>
+      <ul class="compat-list" style="margin-top:8px">${b.perms.map((p) => `<li><span>${esc(p.scopeLabel ?? p.scope.join('、'))}</span>${permBadge(meta, p.permission)}</li>`).join('')}</ul>
+      <p class="xs muted mb0" style="margin-top:8px">${esc(b.perms.flatMap((p) => p.conditions).join('；'))}。核查日期 ${esc(b.perms[0].verifiedAt ?? '')}。</p>`;
+  }
+
+  document.getElementById('cm-form')!.addEventListener('change', run);
+  renderBrand();
+  run();
+</script>

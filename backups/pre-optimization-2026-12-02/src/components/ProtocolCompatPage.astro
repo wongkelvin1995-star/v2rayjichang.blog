@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StatusBadge from './StatusBadge.astro';
+import { brands, EVIDENCE_LABEL } from '../utils/site';
+interface Props { proto: 'vmess' | 'vless'; title: string; description: string; h1: string }
+const { proto, title, description, h1 } = Astro.props;
+const label = proto === 'vmess' ? 'VMess' : 'VLESS';
+const withEvidence = brands.filter((b) => b.compat[proto].evidence && b.compat[proto].evidence !== 'none');
+---
+<BaseLayout title={title} description={description} crumbs={[{ name: '兼容性查询', href: '/compatibility/' }, { name: `${label}兼容性`, href: `/compatibility/${proto}/` }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <h1>{h1}</h1>
+      <p class="lead muted" style="max-width:900px"><slot name="intro" /></p>
+      <div class="grid grid-3" style="margin:18px 0">
+        <div class="card"><div class="kicker">资料明确支持{label}</div><div class="mono" style="font-size:30px;font-weight:700">{brands.filter((b) => b.compat[proto].status === 'confirmed_supported').length}</div><p class="muted small mb0">当前资料中没有品牌达到“明确支持”。</p></div>
+        <div class="card"><div class="kicker">有{label}相关记录</div><div class="mono" style="font-size:30px;font-weight:700">{withEvidence.length}</div><p class="muted small mb0">{withEvidence.map((b) => b.name).join('、') || '无'}</p></div>
+        <div class="card"><div class="kicker">无任何{label}记录</div><div class="mono" style="font-size:30px;font-weight:700">{brands.length - withEvidence.length}</div><p class="muted small mb0">资料未出现{label}字样，不代表不使用。</p></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>{label}资料逐家核对（核实 2026-12-01）。证据类型说明资料来源性质：历史样本不等于当前所有套餐可用。</caption>
+          <thead><tr><th>品牌</th><th>{label}状态</th><th>证据类型</th><th>说明</th><th>其他协议记录</th></tr></thead>
+          <tbody>
+            {brands.map((b) => (
+              <tr>
+                <td class="nowrap"><a href={`/brands/${b.slug}/#compat`}>{b.name}</a></td>
+                <td class="nowrap"><StatusBadge status={b.compat[proto].status} /></td>
+                <td class="nowrap">{EVIDENCE_LABEL[b.compat[proto].evidence ?? 'none']}</td>
+                <td>{b.compat[proto].note}</td>
+                <td class="small">{b.compat.otherProtocols ?? '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <slot />
+    </div>
+  </section>
+</BaseLayout>

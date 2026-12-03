@@ -1,0 +1,41 @@
+---
+// 全时段节点延迟测试总览：每家机场的测试时段不同（凌晨 → 晚高峰），按北京时间排序。
+// 数据来自站长提供的测试图（见各品牌资料页 #speedtest）。不同时段、不同网络条件下的结果不能直接横向排名。
+import { brands, type SpeedTest } from '../utils/site';
+interface Props { compact?: boolean; headingLevel?: 2 | 3 }
+const { compact = false, headingLevel = 3 } = Astro.props;
+const rows = brands.flatMap((b) => (b.speedtests ?? []).filter((t): t is SpeedTest & { summary: NonNullable<SpeedTest['summary']> } => t.kind === 'latency_chart' && !t.pending && !!t.summary).map((t) => ({ b, t })))
+  .sort((x, y) => (x.t.window ?? '').localeCompare(y.t.window ?? ''));
+const H = `h${headingLevel}` as 'h2' | 'h3';
+---
+<div class="table-wrap">
+  <table>
+    <caption class="sr-only">各机场节点延迟测试时段总览</caption>
+    <thead><tr><th scope="col">北京时间</th><th scope="col">机场</th><th scope="col">网络时段</th><th scope="col" class="num">节点</th><th scope="col" class="num">响应率</th><th scope="col" class="num">平均延迟</th>{!compact && <th scope="col">适合人群（资料建议）</th>}</tr></thead>
+    <tbody>
+      {rows.map(({ b, t }) => (
+        <tr>
+          <td class="mono nowrap">{t.window}</td>
+          <td class="nowrap"><a href={`/brands/${b.slug}/#speedtest`}>{b.name}</a></td>
+          <td class="small">{t.period?.split(' / ')[0]}</td>
+          <td class="num mono">{t.summary.total}</td>
+          <td class="num mono">{t.summary.rate}%</td>
+          <td class="num mono">{t.summary.avg} ms</td>
+          {!compact && <td class="small">{t.audience}</td>}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="xs muted" style="margin-top:6px">数据：站长提供的节点延迟测试图（中国测试，北京时间；灵动云为 2026-11-29，其余为 2026-11-30 至 12-02 之间）。各家测试时段不同，晚高峰与凌晨的网络负载差别很大，因此这张表<strong>不是排名</strong>；延迟不等于下载速度，也不代表长期在线率。</p>
+{!compact && (
+  <div class="grid grid-3" style="margin-top:14px">
+    {rows.map(({ b, t }) => (
+      <article class="card">
+        <div class="kicker mono">{t.window} · {t.period?.split(' / ')[0]}</div>
+        <H style="font-size:18px;margin:4px 0 6px"><a href={`/brands/${b.slug}/#speedtest`} style="color:inherit">{b.name}</a></H>
+        <p class="small mb0">{t.recommend && <>推荐时段：{t.recommend}。</>}{t.summary.timeoutNodes ? `超时：${t.summary.timeoutNodes}。` : '本次零超时。'}</p>
+      </article>
+    ))}
+  </div>
+)}

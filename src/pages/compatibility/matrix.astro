@@ -1,0 +1,104 @@
+---
+// 兼容矩阵：只渲染已发布的品牌记录与客户端官方文档证据；空白格不计数、不推断。
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PermissionBadge from '../../components/PermissionBadge.astro';
+import { brands, pricing } from '../../utils/site';
+import {
+  publishedPermissions, scopeText, clientCatalog, supportItem, ITEM_LABEL, PROTOCOL_KEYS, TRANSPORT_KEYS, SECURITY_KEYS, FORMAT_KEYS,
+  releaseById, fmtDate, RELEASES_FETCHED_AT, unpublishedCount,
+} from '../../utils/v2ray';
+
+const LAYERS = [
+  { id: 'protocol', name: '代理协议层', keys: PROTOCOL_KEYS },
+  { id: 'transport', name: '传输层', keys: TRANSPORT_KEYS },
+  { id: 'security', name: '安全层（TLS / REALITY / Vision）', keys: SECURITY_KEYS },
+  { id: 'format', name: '配置与订阅格式层', keys: FORMAT_KEYS },
+];
+const clients = clientCatalog;
+const cell = (id: string, key: string) => supportItem(id, key);
+const countFor = (keys: string[]) => clients.reduce((n, c) => n + keys.filter((k) => cell(c.id, k)?.supported === true).length, 0);
+const permBrands = [...new Set(publishedPermissions.map((p) => p.airport_id))].map((slug) => brands.find((b) => b.slug === slug)!).filter(Boolean);
+const title = 'V2Ray兼容矩阵：协议、传输、安全层与客户端支持对照';
+const description = 'V2Ray兼容矩阵按协议层、传输层、安全层、订阅格式分组，列出 v2rayN、v2rayNG、sing-box、mihomo、Shadowrocket 等客户端官方文档声明支持的项目，以及已核查的机场套餐订阅权限。点击单元格查看来源。';
+---
+<BaseLayout title={title} description={description} crumbs={[{ name: '兼容性查询', href: '/compatibility/' }, { name: '兼容矩阵', href: '/compatibility/matrix/' }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Compatibility Matrix</span>
+      <h1>V2Ray兼容矩阵</h1>
+      <p class="lead muted" style="max-width:900px">矩阵分两部分：上半部分是<strong>已核查的机场套餐订阅权限</strong>；下半部分是<strong>客户端官方文档声明支持的协议、传输、安全层与配置格式</strong>（文档层面，不是连接测试）。绿色格表示有可核查来源，点击可查看来源与核查日期；空白格不计入任何统计，也不代表不支持。</p>
+
+      <div class="grid grid-4" style="margin:20px 0">
+        <div class="card"><div class="kicker">已发布的机场权限记录</div><div class="mono stat-num">{publishedPermissions.length}</div><p class="muted small mb0">涉及 {permBrands.length} 家机场</p></div>
+        {LAYERS.slice(0, 3).map((l) => <div class="card"><div class="kicker">{l.name.replace(/（.*）/, '')} · 文档证据</div><div class="mono stat-num">{countFor(l.keys)}</div><p class="muted small mb0">客户端 × 项目 有来源的组合数</p></div>)}
+      </div>
+
+      <h2 id="airports">机场套餐订阅权限（已核查）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">机场</th><th scope="col">套餐范围</th><th scope="col">订阅方式</th><th scope="col">条件</th><th scope="col">核查层级</th><th scope="col">核查日期</th></tr></thead>
+          <tbody>
+            {publishedPermissions.map((p) => (
+              <tr>
+                <td class="nowrap"><a href={`/brands/${p.airport_id}/#clients`}>{p.airport_name}</a></td>
+                <td class="small">{scopeText(p, (pricing[p.airport_id] ?? []).map((x) => x.name))}</td>
+                <td><PermissionBadge permission={p.import_permission!} /></td>
+                <td class="small">{p.conditions.join('；') || '—'}</td>
+                <td class="small">{p.source_label ?? '品牌规则'}</td>
+                <td class="nowrap mono small">{fmtDate(p.verified_at)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted">没有当前品牌资料的记录（内部记录 {unpublishedCount} 条，主要是 2026-12-01 历史资料）不出现在矩阵中，也不计入统计与推荐。订阅权限只说明能否导入第三方客户端，不代表客户端已做连接测试。各品牌资料见 <a href="/airports/">机场资料库</a>。</p>
+
+      <h2 id="clients" style="margin-top:34px">客户端支持矩阵（官方文档层面）</h2>
+      <div class="matrix-detail notice info small" id="mx-detail" aria-live="polite">点击绿色单元格查看该项的官方来源。</div>
+      {LAYERS.map((l) => (
+        <>
+          <h3 style="margin-top:22px" id={`layer-${l.id}`}>{l.name}</h3>
+          <div class="table-wrap">
+            <table class="matrix">
+              <thead><tr><th scope="col">客户端 / 核心</th>{l.keys.map((k) => <th scope="col" class="nowrap">{ITEM_LABEL[k] ?? k}</th>)}</tr></thead>
+              <tbody>
+                {clients.map((c) => (
+                  <tr>
+                    <th scope="row" class="nowrap"><a href={c.page}>{c.name}</a> <span class="muted mono xs">{releaseById(c.id)?.version ?? ''}</span></th>
+                    {l.keys.map((k) => {
+                      const it = cell(c.id, k);
+                      if (it?.supported === true) return <td class="mx-yes"><button type="button" class="mx-btn" data-detail={JSON.stringify({ c: c.name, k: ITEM_LABEL[k] ?? k, src: it.source, note: it.note ?? '', min: it.minVersion ?? '' })} aria-label={`${c.name} ${ITEM_LABEL[k] ?? k}：官方文档声明支持，查看来源`}>✓</button></td>;
+                      if (it?.supported === false) return <td class="mx-no" title="官方文档明确不支持">✕</td>;
+                      return <td class="mx-empty"></td>;
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      ))}
+      <div class="row small" style="margin-top:14px;gap:16px">
+        <span><span class="mx-swatch yes"></span> 官方文档声明支持（可点击查看来源）</span>
+        <span><span class="mx-swatch no"></span> 官方文档明确不支持</span>
+        <span><span class="mx-swatch empty"></span> 本站未发布记录，不计入统计</span>
+      </div>
+      <p class="small muted" style="margin-top:10px">客户端版本来自 GitHub / App Store 官方接口，核查日期 {fmtDate(RELEASES_FETCHED_AT)}。REALITY 与 XTLS Vision 需要 Xray 系核心，见 <a href="/compare/v2ray-xray/">V2Ray 与 Xray 区别</a>；判断规则见 <a href="/methodology/">核查方法</a>。</p>
+      <div class="grid grid-3" style="margin-top:24px">
+        <a class="card link-card" href="/compatibility/"><h3>兼容性查询中心</h3><p class="muted small mb0">按机场、套餐、系统、协议、客户端逐级查询。</p></a>
+        <a class="card link-card" href="/tools/protocol-checker/"><h3>协议兼容性检查</h3><p class="muted small mb0">选择协议、传输与安全层，查看哪些客户端文档声明支持。</p></a>
+        <a class="card link-card" href="/subscription/formats/"><h3>订阅格式说明</h3><p class="muted small mb0">分享链接、Clash YAML、sing-box JSON 的区别。</p></a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  const box = document.getElementById('mx-detail')!;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  document.querySelectorAll<HTMLButtonElement>('.mx-btn').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.mx-btn[aria-pressed="true"]').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    const d = JSON.parse(b.dataset.detail!);
+    box.innerHTML = `<strong>${esc(d.c)} · ${esc(d.k)}</strong>：官方文档声明支持（文档层面，非连接测试）${d.min ? `，最低版本 ${esc(d.min)}` : ''}。${d.note ? esc(d.note) + '。' : ''}来源：<a href="${esc(d.src)}" target="_blank" rel="nofollow noopener">${esc(d.src)}</a>`;
+  }));
+</script>

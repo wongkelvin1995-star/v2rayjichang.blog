@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Matrix from '../../components/ProtocolCompatibilityMatrix.astro';
+import FaqList from '../../components/FaqList.astro';
+import { brands, STATUS_META, type CompatStatus } from '../../utils/site';
+const count = (s: CompatStatus) => brands.filter((b) => b.compat.v2ray.status === s);
+const faq = [
+  { q: '为什么没有品牌被标为“资料明确支持V2Ray”？', a: '现有资料中，各品牌的VLESS多为历史后台样本或宣传，v2rayN等客户端多来自公开教程，且订阅需按账户或套餐开放，都不足以认定“明确支持”。本站宁可标为条件支持或待确认，也不夸大。' },
+  { q: '支持Clash是否等于支持V2Ray？', a: '不等于。Clash使用YAML配置，V2Ray系客户端常用分享链接或JSON配置，二者订阅格式和内核不同。例如光速云有Clash/Shadowrocket导入记录，但没有v2rayN资料，本站将其V2Ray兼容性标为待确认。' },
+  { q: '“待确认”是不是代表不支持？', a: '不是。“待确认”表示尚无充分资料确认，可能支持也可能不支持，购买前应向服务商客服确认订阅格式与可用客户端。' },
+];
+---
+<BaseLayout title="V2Ray机场兼容性查询：20家协议、客户端与订阅矩阵" description="V2Ray机场兼容性查询：按真实资料筛选20家机场的V2Ray、VMess、VLESS、v2rayN、v2rayNG、Clash、Shadowrocket与第三方订阅状态，区分明确支持、条件支持、官方客户端与待确认。" crumbs={[{ name: '兼容性查询', href: '/compatibility/' }]} schema={[{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]}>
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Protocol Compatibility Matrix</span>
+      <h1>V2Ray机场兼容性查询</h1>
+      <p class="lead muted" style="max-width:900px">协议、客户端、订阅格式三个层面独立判断，所有状态取自品牌资料库（核实 2026-12-01），不随机生成、不按品牌名推断。可按任一字段和状态筛选，也可以把筛选结果分享给他人（URL参数 <code>?col=v2ray&status=conditional_supported</code>）。</p>
+      <div class="grid grid-4" style="margin:20px 0">
+        {(['confirmed_supported', 'conditional_supported', 'official_client_only', 'unconfirmed'] as CompatStatus[]).map((s) => (
+          <a class="card link-card" href={`/compatibility/?col=v2ray&status=${s}#matrix`}>
+            <div class="kicker">V2Ray · {STATUS_META[s].label}</div>
+            <div class="mono" style="font-size:30px;font-weight:700">{count(s).length}<span class="muted" style="font-size:14px"> 家</span></div>
+            <p class="muted small mb0">{count(s).length ? count(s).map((b) => b.name).join('、') : '当前资料中暂无品牌'}</p>
+          </a>
+        ))}
+      </div>
+      <Matrix filterable id="matrix" />
+      <div class="grid grid-2" style="margin-top:28px">
+        <a class="card link-card" href="/compatibility/vmess/"><h2 style="font-size:20px">VMess兼容性专页</h2><p class="muted small mb0">20家机场VMess资料逐一核对，以及VMess机场怎么选。</p></a>
+        <a class="card link-card" href="/compatibility/vless/"><h2 style="font-size:20px">VLESS兼容性专页</h2><p class="muted small mb0">区分历史样本、品牌宣传、公开教程与第三方记录。</p></a>
+      </div>
+      <h2 style="margin-top:36px">兼容性判断常见问题</h2>
+      <FaqList items={faq} />
+    </div>
+  </section>
+</BaseLayout>

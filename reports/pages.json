@@ -1,0 +1,1145 @@
+[
+  {
+    "path": "/404.html",
+    "title": "页面不存在（404） | V2RAY机场推荐",
+    "description": "您访问的页面不存在或已移动。可以返回V2RAY机场推荐首页、使用全站搜索，或浏览20家品牌大全、V2Ray协议百科与客户端中心。",
+    "canonical": "https://v2rayjichang.blog/404/",
+    "robots": "noindex, follow",
+    "lastmod": "2026-12-03",
+    "h1": "页面不存在"
+  },
+  {
+    "path": "/about/",
+    "title": "关于本站与作者：V2RAY机场推荐的定位和编辑原则 | V2RAY机场推荐",
+    "description": "关于V2RAY机场推荐：独立的V2Ray网络协议知识与机场选购博客，介绍作者凯文、网站定位、内容编辑标准、资料来源与技术文档参考，并声明本站不是V2Ray或V2Fly官方网站。",
+    "canonical": "https://v2rayjichang.blog/about/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "关于本站"
+  },
+  {
+    "path": "/account/",
+    "title": "个人中心：收藏、阅读记录与对比记录（本机保存） | V2RAY机场推荐",
+    "description": "V2RAY机场推荐个人中心：管理收藏的品牌与文章、最近阅读记录、品牌对比记录与主题设置，所有数据仅保存在当前浏览器本地，可随时清除，无账号登录。",
+    "canonical": "https://v2rayjichang.blog/account/",
+    "robots": "noindex, follow",
+    "lastmod": "2026-12-03",
+    "h1": "个人中心"
+  },
+  {
+    "path": "/airports/budget/",
+    "title": "便宜V2Ray机场：低价月付与年付套餐汇总 | V2RAY机场推荐",
+    "description": "便宜V2Ray机场汇总：按历史公开档案列出20家机场中最低的月付与年付套餐、每GB成本与优惠码，标注历史限时价与一次付清规则，帮助低预算用户选择。",
+    "canonical": "https://v2rayjichang.blog/airports/budget/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "便宜V2Ray机场"
+  },
+  {
+    "path": "/airports/dedicated/",
+    "title": "V2Ray专线机场是什么：IPLC、IEPL与中转、直连的区别 | V2RAY机场推荐",
+    "description": "V2Ray专线机场通常指宣称使用 IPLC 或 IEPL 跨境专线的服务商。本文解释专线、中转、BGP 入口与直连线路的区别，各自的优缺点，以及面对服务商的专线宣传时可以如何核对，避免只凭节点名称下判断。",
+    "canonical": "https://v2rayjichang.blog/airports/dedicated/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray专线机场：专线与中转线路的区别和判断方法"
+  },
+  {
+    "path": "/airports/",
+    "title": "V2Ray机场：20家机场资料库、套餐价格与优惠码 | V2RAY机场推荐",
+    "description": "V2Ray机场资料库：收录20家机场的套餐价格、计费周期、优惠码、已核查的第三方订阅规则与客户端下载入口，按站方展示顺序排列，每家附独立资料页与来源说明。",
+    "canonical": "https://v2rayjichang.blog/airports/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场资料库 · 20家"
+  },
+  {
+    "path": "/articles/",
+    "title": "V2Ray技术文章：协议、客户端与机场选购原创专题 | V2RAY机场推荐",
+    "description": "V2Ray原创技术文章：40篇专题覆盖V2Ray核心知识、20家机场客户端与订阅政策、v2rayN与v2rayNG、Clash与Shadowrocket兼容性、套餐成本与网络质量判断。",
+    "canonical": "https://v2rayjichang.blog/articles/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray原创技术文章"
+  },
+  {
+    "path": "/articles/monthly-cost-calculation/",
+    "title": "如何计算机场套餐的实际月均成本：年付折月、按量包与优惠码 | V2RAY机场推荐",
+    "description": "机场套餐的标价不等于实际成本。本文给出月均成本、每 GB 成本和实际使用成本三个公式，用灵动云、微风网络、星岛梦的历史公开档案价格演示年付折月、一次性流量包和优惠码的正确算法。",
+    "canonical": "https://v2rayjichang.blog/articles/monthly-cost-calculation/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "如何计算机场套餐的实际月均成本"
+  },
+  {
+    "path": "/articles/protocol-client-subscription/",
+    "title": "V2Ray第三方客户端兼容性完整指南：协议、传输、客户端、订阅格式与套餐权限 | V2RAY机场推荐",
+    "description": "V2Ray第三方客户端兼容性要分五层判断：协议、传输与安全层、客户端内核、订阅格式和套餐权限。本文逐层说明判断依据，区分文档层面兼容与实际连接，并给出导入失败时的分层排查顺序。",
+    "canonical": "https://v2rayjichang.blog/articles/protocol-client-subscription/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray第三方客户端兼容性完整指南"
+  },
+  {
+    "path": "/articles/v2ray-airport-hidden-limits/",
+    "title": "V2Ray机场流量倍率介绍：倍率怎么计算、在哪里看、如何控制消耗 | V2RAY机场推荐",
+    "description": "V2Ray机场流量倍率决定节点实际扣除多少套餐流量。本文解释倍率的计算方式、常见标注位置、高倍率与低倍率节点的使用策略，并说明设备数、优惠码排除档位、历史限时价等容易被忽略的套餐限制。",
+    "canonical": "https://v2rayjichang.blog/articles/v2ray-airport-hidden-limits/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray机场流量倍率介绍"
+  },
+  {
+    "path": "/articles/v2ray-airport-vs-regular/",
+    "title": "V2Ray机场与普通机场服务有什么区别 | V2RAY机场推荐",
+    "description": "V2Ray机场与普通机场的差别不在线路，而在协议、订阅格式、客户端开放程度和套餐权限。本文从四个维度对比两者，说明为什么只支持Clash不能算V2Ray机场，以及如何按自己的客户端做选择。",
+    "canonical": "https://v2rayjichang.blog/articles/v2ray-airport-vs-regular/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray机场与普通机场服务有什么区别"
+  },
+  {
+    "path": "/articles/verify-v2ray-client-support/",
+    "title": "如何判断机场是否真正支持V2Ray客户端 | V2RAY机场推荐",
+    "description": "宣传页写“支持V2Ray”不代表你的v2rayN或v2rayNG一定能导入。本文给出证据分级方法、付款前向客服提问的模板，以及拿到订阅后的三步自检，帮你在购买前后判断真实兼容性。",
+    "canonical": "https://v2rayjichang.blog/articles/verify-v2ray-client-support/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "如何判断机场是否真正支持V2Ray客户端"
+  },
+  {
+    "path": "/articles/why-official-client-only/",
+    "title": "机场第三方订阅权限与套餐限制：为什么部分机场仅提供官方客户端 | V2RAY机场推荐",
+    "description": "第三方订阅权限往往按套餐区分，部分机场只提供官方客户端。本文说明官方客户端模式的常见动因、对V2Ray用户的实际影响、灵动云按套餐开放第三方订阅的规则，以及购买前如何确认自己套餐的权限。",
+    "canonical": "https://v2rayjichang.blog/articles/why-official-client-only/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "机场第三方订阅权限与套餐限制"
+  },
+  {
+    "path": "/brands/breezenet/",
+    "title": "微风网络机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "微风网络机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS协议，最低月付¥25，优惠码weifeng90（9折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/breezenet/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "微风网络机场资料"
+  },
+  {
+    "path": "/brands/civet/",
+    "title": "灵猫网络机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "灵猫网络机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS/Shadowsocks协议，最低月付¥25，优惠码lingmao（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/civet/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "灵猫网络机场资料"
+  },
+  {
+    "path": "/brands/dalaoyun/",
+    "title": "大佬云机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "大佬云机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国、韩国节点，VLESS协议，最低月付¥19.99，优惠码dly888（7折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/dalaoyun/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "大佬云机场资料"
+  },
+  {
+    "path": "/brands/firefly/",
+    "title": "Firefly机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "Firefly机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS协议，最低月付¥25，优惠码firefly（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/firefly/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "Firefly机场资料"
+  },
+  {
+    "path": "/brands/flashleap/",
+    "title": "闪跃机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "闪跃 FlashLeap机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS协议，最低月付¥24，优惠码shanyue（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/flashleap/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "闪跃 FlashLeap机场资料"
+  },
+  {
+    "path": "/brands/flycat/",
+    "title": "飞猫云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "description": "飞猫云机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国、韩国、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等节点，VLESS/Shadowsocks协议，最低月付¥25，优惠码flycat888（8折）；订阅规则：支持第三方客户端，附节点延迟测试图。",
+    "canonical": "https://v2rayjichang.blog/brands/flycat/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "飞猫云机场资料"
+  },
+  {
+    "path": "/brands/flyv/",
+    "title": "FLYV机场怎么样：Shadowsocks协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "description": "FLYV（飞V）机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，Shadowsocks协议，最低月付¥25，优惠码fly20（8折）；订阅规则：使用官方客户端，附节点延迟测试图。",
+    "canonical": "https://v2rayjichang.blog/brands/flyv/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "FLYV（飞V）机场资料"
+  },
+  {
+    "path": "/brands/globalcloud/",
+    "title": "全球云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "全球云机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS/Shadowsocks协议，最低月付¥20，优惠码qq88（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/globalcloud/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "全球云机场资料"
+  },
+  {
+    "path": "/brands/invisible/",
+    "title": "隐形人机场怎么样：VLESS协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "description": "隐形人机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS协议，最低月付¥24，优惠码yxr888（8折）；订阅规则：使用官方客户端，附节点延迟测试图。",
+    "canonical": "https://v2rayjichang.blog/brands/invisible/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "隐形人机场资料"
+  },
+  {
+    "path": "/brands/kuajie/",
+    "title": "跨界云机场怎么样：VLESS/Trojan等协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "跨界云机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS/Trojan/Shadowsocks协议，最低月付¥20，优惠码kuajie（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/kuajie/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "跨界云机场资料"
+  },
+  {
+    "path": "/brands/laddercloud/",
+    "title": "梯子云机场怎么样：VLESS协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "description": "梯子云机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS协议，最低月付¥25，优惠码tzy888（8折）；订阅规则：支持第三方客户端，附节点延迟测试图。",
+    "canonical": "https://v2rayjichang.blog/brands/laddercloud/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "梯子云机场资料"
+  },
+  {
+    "path": "/brands/lightspeed/",
+    "title": "光速云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "光速云 LightSpeed机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS/Shadowsocks协议，最低月付¥23，优惠码AMM（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/lightspeed/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "光速云 LightSpeed机场资料"
+  },
+  {
+    "path": "/brands/lingdongyun/",
+    "title": "灵动云机场怎么样：Shadowsocks协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "description": "灵动云机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，Shadowsocks协议，最低月付¥20，优惠码ld888（8折）；订阅规则：破晓、凌霄可申请第三方订阅，拂风、驭浪、穿云（IPLC 专线） 等 7 个套餐使用官方客户端，附节点延迟测试图。",
+    "canonical": "https://v2rayjichang.blog/brands/lingdongyun/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "灵动云机场资料"
+  },
+  {
+    "path": "/brands/sogo/",
+    "title": "Sogo云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "Sogo云机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS/Shadowsocks协议，最低月付¥25，优惠码SOGO10000（9折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/sogo/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "Sogo云机场资料"
+  },
+  {
+    "path": "/brands/stardream/",
+    "title": "星岛梦机场怎么样：Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "星岛梦 StarDream机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，Shadowsocks协议，最低月付¥25，优惠码nmw888（9折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/stardream/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "星岛梦 StarDream机场资料"
+  },
+  {
+    "path": "/brands/twilight/",
+    "title": "暮光加速机场怎么样：VLESS协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
+    "description": "暮光加速机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS协议，最低月付¥20，优惠码mm88（8折）；订阅规则：使用官方客户端，附节点延迟测试图。",
+    "canonical": "https://v2rayjichang.blog/brands/twilight/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "暮光加速机场资料"
+  },
+  {
+    "path": "/brands/u1s1/",
+    "title": "U1S1机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "U1S1（有一说一）机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国、欧洲（英国、德国、法国）节点，VLESS/Shadowsocks协议，最低月付¥20，优惠码U1S1（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/u1s1/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "U1S1（有一说一）机场资料"
+  },
+  {
+    "path": "/brands/v2yun/",
+    "title": "唯兔云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "唯兔云（V2云）机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国、马来西亚、欧洲节点，VLESS/Shadowsocks协议，最低月付¥19.9，优惠码rabbit（9折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/v2yun/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "唯兔云（V2云）机场资料"
+  },
+  {
+    "path": "/brands/wavenet/",
+    "title": "浪网机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "浪网机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS协议，最低月付¥30，优惠码lw888（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/wavenet/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "浪网机场资料"
+  },
+  {
+    "path": "/brands/worryfree/",
+    "title": "无忧连接机场怎么样：VLESS/Trojan等协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
+    "description": "无忧连接机场资料（2026-12-03）：香港、台湾、日本、新加坡、美国节点，VLESS/Trojan/Hysteria 2协议，最低月付¥19，优惠码wuyou666（8折）；订阅规则：使用官方客户端。",
+    "canonical": "https://v2rayjichang.blog/brands/worryfree/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "无忧连接机场资料"
+  },
+  {
+    "path": "/clients/",
+    "title": "V2Ray客户端：v2rayN、v2rayNG、Shadowrocket等客户端选择与对比 | V2RAY机场推荐",
+    "description": "V2Ray客户端中心：对比 v2rayN、v2rayNG、v2flyNG、Clash Verge Rev、v2rayA、OpenClash、Shadowrocket、Stash 的支持系统、内核、官方文档声明的协议与最新版本，并链接官方下载与使用教程。",
+    "canonical": "https://v2rayjichang.blog/clients/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray客户端中心"
+  },
+  {
+    "path": "/clients/shadowrocket/",
+    "title": "V2Ray小火箭是什么：Shadowrocket 开发者、价格与协议说明 | V2RAY机场推荐",
+    "description": "V2Ray小火箭通常指 iOS 付费应用 Shadowrocket，由 Shadow Launch Technology Limited 在 App Store 发布。本文依据商店页面整理价格、系统要求、地区差异与官方描述中的功能，并说明它和 V2Ray 的真实关系。",
+    "canonical": "https://v2rayjichang.blog/clients/shadowrocket/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray小火箭：Shadowrocket 的商店信息与功能边界"
+  },
+  {
+    "path": "/clients/v2rayn/download/",
+    "title": "V2RayN下载：官方 GitHub 渠道与安装包选择指南 | V2RAY机场推荐",
+    "description": "V2RayN下载只认 2dust/v2rayN 的 GitHub Releases。本文按 Windows、macOS、Linux 和 CPU 架构说明该选哪个安装包，并讲解 GPG 签名校验方法与识别仿冒下载站的要点。核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/clients/v2rayn/download/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2RayN下载：从官方 Releases 选对安装包"
+  },
+  {
+    "path": "/clients/v2rayn/guide/",
+    "title": "V2RayN使用教程：添加订阅、选择节点与系统代理设置 | V2RAY机场推荐",
+    "description": "V2RayN使用教程：从首次运行、添加与更新订阅、选择节点，到系统代理四种选项、路由与 TUN 模式，再到“运行 core 失败”等常见错误的排查。界面名称依据官方 Wiki 整理，示例全部使用占位符。",
+    "canonical": "https://v2rayjichang.blog/clients/v2rayn/guide/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2RayN使用教程：从导入订阅到开启代理"
+  },
+  {
+    "path": "/clients/v2rayn/",
+    "title": "V2RayN 是什么：开发者、支持平台、内核与协议说明 | V2RAY机场推荐",
+    "description": "V2RayN（v2rayN）是 2dust 维护的开源桌面图形客户端，面向 Windows、Linux、macOS，支持 Xray、sing-box 等内核。本文按官方 README 与 Wiki 整理平台、内核、协议与许可证信息，核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/clients/v2rayn/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2RayN 客户端是什么：平台、内核与协议全览"
+  },
+  {
+    "path": "/clients/v2rayng/download/",
+    "title": "V2RayNG下载：官方 APK 渠道与 CPU 架构选择方法 | V2RAY机场推荐",
+    "description": "V2RayNG下载请认准 2dust/v2rayNG 的 GitHub Releases。本文按官方 Wiki 讲解 arm64-v8a、armeabi-v7a、x86、universal 与 fdroid 版 APK 的区别，如何查看手机架构，以及用 SHA-256 和 GPG 校验安装包。",
+    "canonical": "https://v2rayjichang.blog/clients/v2rayng/download/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2RayNG下载：选对 APK 架构并完成校验"
+  },
+  {
+    "path": "/clients/v2rayng/guide/",
+    "title": "V2RayNG使用教程：安卓导入订阅、测速选点与连接设置 | V2RAY机场推荐",
+    "description": "V2RayNG使用教程：安装后如何添加订阅分组、更新订阅、测试并选择节点、开启 VPN 连接，如何使用 Proxy only 模式与路由规则，以及断线、无节点、连不上等常见问题的排查思路。示例均为占位符。",
+    "canonical": "https://v2rayjichang.blog/clients/v2rayng/guide/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2RayNG使用教程：安卓端从订阅到连接"
+  },
+  {
+    "path": "/clients/v2rayng/",
+    "title": "V2RayNG 是什么：Android 客户端的内核、协议与工作模式 | V2RAY机场推荐",
+    "description": "V2RayNG（v2rayNG）是 2dust 维护的开源 Android 客户端，支持 Xray core 与 v2fly core。本文依据官方 README 与 Wiki 介绍其系统要求、内核来源、VPN 与仅代理两种模式，以及相关项目 v2flyNG。",
+    "canonical": "https://v2rayjichang.blog/clients/v2rayng/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2RayNG 客户端是什么：Android 端内核与模式说明"
+  },
+  {
+    "path": "/compare/",
+    "title": "V2Ray机场对比工具：2至4家品牌价格、套餐与订阅权限比较 | V2RAY机场推荐",
+    "description": "V2Ray机场多品牌对比工具：任选2至4家机场，并排比较最低月付、年付折月、套餐档位、优惠码、线路与地区说明，以及本站已发布的第三方订阅权限，价格数据与品牌资料页统一。",
+    "canonical": "https://v2rayjichang.blog/compare/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场多品牌对比工具"
+  },
+  {
+    "path": "/compare/v2ray-clash/",
+    "title": "V2Ray和Clash区别：代理核心、规则引擎与配置格式对比 | V2RAY机场推荐",
+    "description": "V2Ray和Clash区别在于技术体系不同：V2Ray 系以 v2ray-core、Xray-core 为代理核心，Clash 系以规则引擎和 YAML 配置为中心，原 Clash 仓库已无法访问，mihomo 延续了这一体系。本页对比两者的定位、配置格式、分流方式和项目现状。",
+    "canonical": "https://v2rayjichang.blog/compare/v2ray-clash/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray和Clash区别：两套代理技术体系对比"
+  },
+  {
+    "path": "/compare/v2ray-xray/",
+    "title": "V2Ray和Xray区别：项目来源、协议功能与配置兼容对比 | V2RAY机场推荐",
+    "description": "V2Ray和Xray区别不在名字新旧，而是两个独立维护的代理核心。本页依据 v2fly/v2ray-core 与 XTLS/Xray-core 官方仓库和文档，对比项目来源、协议与安全层、传输方式、配置兼容和版本体系，并说明如何按节点功能选择核心。",
+    "canonical": "https://v2rayjichang.blog/compare/v2ray-xray/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray和Xray区别：两个代理核心的来源与能力"
+  },
+  {
+    "path": "/compare/vmess-vless/",
+    "title": "VMess和VLESS区别：加密方式、认证机制与核心支持怎么选 | V2RAY机场推荐",
+    "description": "VMess和VLESS区别在哪里、该怎么选择？本页依据 V2Fly 与 Xray 官方文档，从协议内加密、认证与时间同步、安全层依赖、回落和流控、两个核心的维护状态逐项对比，并给出按节点和客户端判断的选择步骤。",
+    "canonical": "https://v2rayjichang.blog/compare/vmess-vless/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "VMess和VLESS区别：从设计取向到选择方法"
+  },
+  {
+    "path": "/compatibility/clash/",
+    "title": "V2Ray Clash兼容：V2Ray节点在Clash客户端中能否表达 | V2RAY机场推荐",
+    "description": "V2Ray Clash兼容要分协议、传输、安全层和订阅格式四层判断。本页依据 mihomo 官方文档，整理 VMess、VLESS、Trojan 在 Clash 系 YAML 中可写的传输与字段，说明订阅转换的做法与风险，并区分文档层面兼容和实际连接成功。",
+    "canonical": "https://v2rayjichang.blog/compatibility/clash/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray Clash兼容：V2Ray 节点放进 Clash 客户端"
+  },
+  {
+    "path": "/compatibility/",
+    "title": "V2Ray兼容性查询：机场套餐、系统、协议与客户端逐级核对 | V2RAY机场推荐",
+    "description": "V2Ray兼容性查询中心：按机场、套餐、操作系统、代理协议与客户端逐级核对订阅权限与客户端支持。只采用已核查的品牌规则与客户端官方文档，不按品牌名推断，不上传任何订阅信息。",
+    "canonical": "https://v2rayjichang.blog/compatibility/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray兼容性查询中心"
+  },
+  {
+    "path": "/compatibility/matrix/",
+    "title": "V2Ray兼容矩阵：协议、传输、安全层与客户端支持对照 | V2RAY机场推荐",
+    "description": "V2Ray兼容矩阵按协议层、传输层、安全层、订阅格式分组，列出 v2rayN、v2rayNG、sing-box、mihomo、Shadowrocket 等客户端官方文档声明支持的项目，以及已核查的机场套餐订阅权限。点击单元格查看来源。",
+    "canonical": "https://v2rayjichang.blog/compatibility/matrix/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray兼容矩阵"
+  },
+  {
+    "path": "/compatibility/mihomo/",
+    "title": "V2Ray Mihomo兼容：VMess与VLESS字段在mihomo中的映射 | V2RAY机场推荐",
+    "description": "V2Ray Mihomo兼容的字段级对照：依据 mihomo 官方文档，把 V2Ray 与 Xray 配置中的加密、alterId、flow、VLESS Encryption、传输和 REALITY 参数逐项映射到 YAML，并说明 UDP 编码与内核版本差异。",
+    "canonical": "https://v2rayjichang.blog/compatibility/mihomo/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray Mihomo兼容：字段映射与版本差异"
+  },
+  {
+    "path": "/compatibility/sing-box/",
+    "title": "V2Ray sing-box兼容：协议、传输与REALITY字段对照 | V2RAY机场推荐",
+    "description": "V2Ray sing-box兼容怎么判断？本页依据 sing-box 官方配置文档，对照 VMess、VLESS、Trojan 出站字段，说明其 V2Ray Transport 覆盖哪些传输、与 Xray 的细节差异、REALITY 与 uTLS 限制，并区分文档兼容与实际连接。",
+    "canonical": "https://v2rayjichang.blog/compatibility/sing-box/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray sing-box兼容：V2Ray 节点在 sing-box 中的写法与限制"
+  },
+  {
+    "path": "/contact/",
+    "title": "联系与纠错：提交价格、政策或链接错误 | V2RAY机场推荐",
+    "description": "联系V2RAY机场推荐并提交资料纠错：说明如何反馈价格、兼容性政策、优惠码或推广链接错误，需要提供的信息，以及提交前遮挡订阅链接与UUID等敏感信息的要求。",
+    "canonical": "https://v2rayjichang.blog/contact/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "联系与纠错"
+  },
+  {
+    "path": "/core/v2fly/",
+    "title": "V2Fly是什么：V2Ray 社区组织、官方文档与维护方式 | V2RAY机场推荐",
+    "description": "V2Fly 是维护 v2ray-core 的开源社区。本文介绍 V2Fly 组织的由来、GitHub 仓库分工、官方文档站栏目、翻译与参与方式、发布与校验流程，帮助读者分清 V2Fly、V2Ray 与第三方客户端的关系。",
+    "canonical": "https://v2rayjichang.blog/core/v2fly/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Fly：V2Ray 的社区组织与维护体系"
+  },
+  {
+    "path": "/core/v2ray/",
+    "title": "V2Ray Core是什么：v2ray-core 版本、平台、配置与运行 | V2RAY机场推荐",
+    "description": "V2Ray Core 核心软件说明：v2fly/v2ray-core 的发布方式、支持平台与安装包命名、官方安装途径、V4 与 V5 配置格式、v2ray run 运行命令以及 .dgst 校验方法，版本数据核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/core/v2ray/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray Core：v2ray-core 核心软件详解"
+  },
+  {
+    "path": "/core/xray/",
+    "title": "Xray Core是什么：Project X 核心的功能、安装与运行 | V2RAY机场推荐",
+    "description": "Xray Core 百科：介绍 Project X 维护的 Xray-core 的来源、VLESS/XTLS/REALITY/XHTTP 等自有设计、官方安装途径、xray run 命令与版本信息（核查日期 2026-12-02），并说明与 V2Ray 生态的关系。",
+    "canonical": "https://v2rayjichang.blog/core/xray/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "Xray Core：Project X 的代理核心"
+  },
+  {
+    "path": "/deals/",
+    "title": "V2Ray机场优惠码中心：20家优惠码、折扣与适用范围 | V2RAY机场推荐",
+    "description": "V2Ray机场优惠码与折扣中心：汇总20家机场优惠码，19家为用户确认的8折，星岛梦折扣比例未确认；逐一说明适用套餐范围、不适用档位与一键复制。",
+    "canonical": "https://v2rayjichang.blog/deals/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场优惠码中心"
+  },
+  {
+    "path": "/disclosure/",
+    "title": "推广关系声明：商业链接、佣金与编辑独立性说明 | V2RAY机场推荐",
+    "description": "V2RAY机场推荐的商业推广关系声明：说明本站推广链接的使用方式、rel=sponsored标注、佣金关系、编辑推荐顺序的来源，以及暂停的推广入口与资料来源说明。",
+    "canonical": "https://v2rayjichang.blog/disclosure/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "推广关系声明"
+  },
+  {
+    "path": "/download/android/",
+    "title": "V2Ray Android 下载：v2rayNG 与 v2flyNG APK | V2RAY机场推荐",
+    "description": "V2Ray Android 下载指南：v2rayNG 与 v2flyNG 的维护者、内核、APK 架构、许可证、PGP 签名校验与常见安装问题，只使用官方 GitHub Releases，核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/download/android/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray Android 客户端下载与 APK 选择"
+  },
+  {
+    "path": "/download/",
+    "title": "V2Ray下载：Windows、Android、iOS、macOS、Linux客户端官方下载 | V2RAY机场推荐",
+    "description": "V2Ray客户端下载中心：v2rayN、v2rayNG、Clash Verge Rev、sing-box、v2rayA、Shadowrocket 等客户端的最新稳定版本、发布日期、支持架构与官方下载入口，版本数据核查于 2026-12-02，不托管安装包。",
+    "canonical": "https://v2rayjichang.blog/download/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray客户端下载中心"
+  },
+  {
+    "path": "/download/ios/",
+    "title": "V2Ray iOS 客户端：Shadowrocket 与 Stash 下载说明 | V2RAY机场推荐",
+    "description": "V2Ray iOS 下载说明：iPhone 没有 v2rayN、v2rayNG，常用的是 App Store 付费应用 Shadowrocket 与 Stash。本文整理开发者、系统要求、协议说明、Apple 账户地区规则与常见问题，核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/download/ios/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray iOS 客户端下载与 iPhone 兼容代理客户端选择"
+  },
+  {
+    "path": "/download/linux/",
+    "title": "V2Ray Linux 下载：v2rayN、v2rayA 与内核安装 | V2RAY机场推荐",
+    "description": "V2Ray Linux 安装说明：v2rayN、v2rayA 两款图形客户端与 v2ray-core、Xray-core 内核的官方安装方式、架构、许可证、签名与 SHA-256 校验和常见问题，只采用官方文档记载的方法，核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/download/linux/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray Linux 客户端与内核下载安装说明"
+  },
+  {
+    "path": "/download/macos/",
+    "title": "V2Ray macOS 下载：v2rayN 与 Clash Verge Rev | V2RAY机场推荐",
+    "description": "V2Ray macOS 下载与安装说明：v2rayN、Clash Verge Rev 的 Apple 芯片与 Intel 安装包、系统要求、许可证、GPG 校验、“已损坏”提示等常见问题，只指向官方 GitHub Releases，核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/download/macos/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray macOS 客户端下载与安装说明"
+  },
+  {
+    "path": "/download/router/",
+    "title": "V2Ray路由器插件下载：OpenClash 与 v2rayA 的官方安装要求 | V2RAY机场推荐",
+    "description": "V2Ray路由器方案说明：OpenWrt 上的 OpenClash 插件与 v2rayA 的官方依赖、安装包、许可证、校验方式和风险提示，只引用官方 README 中写明的要求，不推断硬件门槛，核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/download/router/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray路由器方案：OpenClash 与 v2rayA 下载说明"
+  },
+  {
+    "path": "/download/windows/",
+    "title": "V2Ray Windows下载：v2rayN 与 Clash Verge Rev | V2RAY机场推荐",
+    "description": "V2Ray Windows 下载指南：v2rayN 与 Clash Verge Rev 的开发者、内核、安装包架构、许可证、GPG 校验方法和常见安装问题，只指向官方 GitHub Releases，核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/download/windows/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray Windows 客户端下载与安装核对"
+  },
+  {
+    "path": "/faq/",
+    "title": "V2Ray常见问题：60条协议、客户端、订阅与机场FAQ | V2RAY机场推荐",
+    "description": "V2Ray常见问题：60条通用问答，分为 V2Ray基础、协议与传输、客户端与下载、兼容性与订阅、机场套餐与价格、网络安全与排障六类，每条附适用范围、依据与延伸阅读。",
+    "canonical": "https://v2rayjichang.blog/faq/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray常见问题"
+  },
+  {
+    "path": "/github/",
+    "title": "V2Ray GitHub项目地图：核心、客户端与规则库官方仓库 | V2RAY机场推荐",
+    "description": "V2Ray GitHub 开源项目一览：v2ray-core、Xray-core、v2rayN、v2rayNG、v2rayA、mihomo、sing-box、Clash Verge Rev、OpenClash 等官方仓库，以及如何阅读 Releases、区分预发布版、校验哈希和识别仿冒仓库。",
+    "canonical": "https://v2rayjichang.blog/github/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray GitHub：开源项目地图与官方仓库识别"
+  },
+  {
+    "path": "/guides/beginner/",
+    "title": "V2Ray机场新手指南：订阅、协议、客户端与第一次购买的基本概念 | V2RAY机场推荐",
+    "description": "面向第一次接触V2Ray机场的读者，解释订阅是什么、协议与客户端的区别、如何阅读套餐流量与周期，以及为什么第一次购买建议先选择短周期验证。",
+    "canonical": "https://v2rayjichang.blog/guides/beginner/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray机场新手指南"
+  },
+  {
+    "path": "/guides/budget/",
+    "title": "V2Ray机场预算指南：便宜年包、学生套餐与大流量档怎么选 | V2RAY机场推荐",
+    "description": "用历史公开档案价格梳理便宜V2Ray机场、平价与高性价比V2Ray机场、学生套餐和大流量档的预算区间，并提醒低价不等于客户端兼容，限时价以结算页为准。",
+    "canonical": "https://v2rayjichang.blog/guides/budget/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray机场预算指南"
+  },
+  {
+    "path": "/guides/choose-airport/",
+    "title": "V2Ray机场怎么选：2026 年选购与评价标准的七步框架 | V2RAY机场推荐",
+    "description": "V2Ray机场怎么选？本文给出 2026 年可直接照做的七步决策框架：先定客户端与协议，再确认第三方订阅权限、流量与周期、每 GB 价格、线路说明、退款条款，最后用短周期试用验证，并说明本站品牌顺序是编辑展示顺序而非速度排名。",
+    "canonical": "https://v2rayjichang.blog/guides/choose-airport/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray机场怎么选：七步选购与评价标准"
+  },
+  {
+    "path": "/guides/import/",
+    "title": "V2Ray机场怎么导入：订阅与节点导入各客户端的通用步骤 | V2RAY机场推荐",
+    "description": "V2Ray机场怎么导入订阅或节点：先确认套餐是否开放第三方订阅、拿到对应格式，再按 v2rayN、v2rayNG、Shadowrocket、Clash Verge Rev、sing-box 客户端的方式导入，包括二维码导入、更新订阅与导入后检查。",
+    "canonical": "https://v2rayjichang.blog/guides/import/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray机场怎么导入：从确认权限到更新订阅"
+  },
+  {
+    "path": "/guides/",
+    "title": "V2Ray教程：机场选择、购买、订阅导入与TUN模式 | V2RAY机场推荐",
+    "description": "V2Ray教程合集：机场怎么选、购买流程、订阅导入、TUN 模式、新手入门、网络质量与预算判断，以及故障排查与安全使用指南。",
+    "canonical": "https://v2rayjichang.blog/guides/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray教程与使用指南"
+  },
+  {
+    "path": "/guides/network/",
+    "title": "V2Ray机场网络质量判断：线路、延迟、测速报告与连接排查 | V2RAY机场推荐",
+    "description": "如何判断V2Ray机场网络质量与稳定性：IPLC、IEPL、BGP宣传的含义与核实思路，第三方测速报告该看哪些要素，以及客户端连接异常、订阅更新失败的通用排查步骤。",
+    "canonical": "https://v2rayjichang.blog/guides/network/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray机场网络质量判断"
+  },
+  {
+    "path": "/guides/purchase/",
+    "title": "V2Ray机场购买流程：注册、选套餐、优惠码与付款安全 | V2RAY机场推荐",
+    "description": "V2Ray机场购买的完整流程：注册账户、选择套餐与周期、在结算页使用优惠码、付款时的安全注意事项，以及购买后如何获取订阅、导入客户端和处理退款问题，帮助第一次购买的用户少走弯路。",
+    "canonical": "https://v2rayjichang.blog/guides/purchase/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray机场购买指南：从注册到导入订阅"
+  },
+  {
+    "path": "/guides/tun/",
+    "title": "V2Ray TUN模式详解：虚拟网卡原理、客户端支持与权限 | V2RAY机场推荐",
+    "description": "V2Ray TUN模式通过虚拟网卡在网络层接管设备流量，可覆盖不读取系统代理的程序和 UDP。本文依据 Xray、sing-box、mihomo 官方文档和 Android VpnService 说明，讲解 TUN 原理、各平台客户端支持、权限要求、DNS 与回环等常见坑。",
+    "canonical": "https://v2rayjichang.blog/guides/tun/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray TUN模式：虚拟网卡原理、客户端与常见坑"
+  },
+  {
+    "path": "/",
+    "title": "V2Ray机场推荐（2026）：20家机场资料、客户端下载与兼容性查询",
+    "description": "V2Ray机场推荐（2026）：20家机场的套餐价格、优惠码、节点协议、订阅规则与全时段节点延迟测试，附 V2Ray、VLESS、REALITY 协议百科和 v2rayN、v2rayNG 官方下载。",
+    "canonical": "https://v2rayjichang.blog/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场推荐（2026）"
+  },
+  {
+    "path": "/methodology/",
+    "title": "核查方法：编辑顺序、三级兼容性核查与价格口径 | V2RAY机场推荐",
+    "description": "V2RAY机场推荐的核查方法：说明20家品牌展示顺序来源、协议与客户端兼容性的三级核查（服务商资料、客户端官方文档、实际连接测试）、发布规则、价格与年付折月口径。",
+    "canonical": "https://v2rayjichang.blog/methodology/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "推荐标准与核查方法"
+  },
+  {
+    "path": "/nodes/",
+    "title": "V2Ray节点是什么：节点命名、配置字段与倍率读法详解 | V2RAY机场推荐",
+    "description": "V2Ray节点是一组可被客户端识别的服务器连接参数。本文逐项说明 address、port、id、加密、传输方式、path、host、sni、alpn、fingerprint、flow 与 REALITY 公钥、shortId，并介绍倍率和节点列表的读法。",
+    "canonical": "https://v2rayjichang.blog/nodes/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray节点详解：从节点名称到每一个配置字段"
+  },
+  {
+    "path": "/pricing/annual/",
+    "title": "V2Ray机场年付价格：年付套餐、折月成本与一次付清说明 | V2RAY机场推荐",
+    "description": "V2Ray机场年付套餐比较：列出20家机场全部年付套餐的年付总价、年付折月与每GB成本，说明年付需一次付清、不能按折月价按月购买，并对比月付连续12个月的成本。",
+    "canonical": "https://v2rayjichang.blog/pricing/annual/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场年付套餐比较"
+  },
+  {
+    "path": "/pricing/",
+    "title": "V2Ray机场价格对比：20家套餐月付、年付与流量 | V2RAY机场推荐",
+    "description": "V2Ray机场价格中心：汇总20家机场套餐的最低记录月付、年付与年付折月，按流量档位比较每GB成本，并标注历史限时价与一次性总量包，价格均为历史公开档案标价。",
+    "canonical": "https://v2rayjichang.blog/pricing/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场套餐价格中心"
+  },
+  {
+    "path": "/pricing/monthly/",
+    "title": "V2Ray机场月付价格：20家月付套餐与流量排序比较 | V2RAY机场推荐",
+    "description": "V2Ray机场月付套餐比较：汇总20家机场全部月付周期套餐的月付价格、每月流量与每GB成本，可按价格、流量排序，并标注历史限时价。",
+    "canonical": "https://v2rayjichang.blog/pricing/monthly/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场月付套餐比较"
+  },
+  {
+    "path": "/pricing/pay-as-you-go/",
+    "title": "按量付费V2Ray机场：一次性流量包价格与每GB成本 | V2RAY机场推荐",
+    "description": "按量付费V2Ray机场：汇总16家机场的一次性流量包价格、总流量与每GB成本，说明按量包与月付套餐的区别、适用人群与购买前注意事项。",
+    "canonical": "https://v2rayjichang.blog/pricing/pay-as-you-go/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "按量付费V2Ray机场"
+  },
+  {
+    "path": "/pricing/value/",
+    "title": "V2Ray机场性价比：每GB成本与年付节省比例对比 | V2RAY机场推荐",
+    "description": "V2Ray机场性价比对比：按历史公开档案计算20家机场月付套餐的每GB成本、年付折月每GB成本与年付相对月付的节省比例，可排序，标注历史限时价。",
+    "canonical": "https://v2rayjichang.blog/pricing/value/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场性价比对比"
+  },
+  {
+    "path": "/privacy/",
+    "title": "隐私政策：本地存储、Cookie与外部链接说明 | V2RAY机场推荐",
+    "description": "V2RAY机场推荐隐私政策：本站不设账号系统、不收集个人信息，收藏、阅读记录、对比记录与主题设置仅保存在浏览器本地存储，可随时在个人中心清除；说明外部链接与服务器日志。",
+    "canonical": "https://v2rayjichang.blog/privacy/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "隐私政策"
+  },
+  {
+    "path": "/protocols/dns/",
+    "title": "V2Ray DNS解析机制：内置DNS、FakeDNS与DNS泄漏原理 | V2RAY机场推荐",
+    "description": "V2Ray DNS 是 V2Ray / Xray 核心内置的域名解析模块，用来为路由匹配和出站连接提供 IP。本文依据 V2Fly 与 Xray 官方文档，讲解 servers、hosts、queryStrategy、回退查询、FakeDNS 的工作方式，以及 DNS 泄漏是怎么产生的。",
+    "canonical": "https://v2rayjichang.blog/protocols/dns/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray DNS：内置DNS模块、FakeDNS与DNS泄漏"
+  },
+  {
+    "path": "/protocols/geoip/",
+    "title": "GeoIP分流原理：geoip.dat数据来源、规则写法与局限 | V2RAY机场推荐",
+    "description": "GeoIP分流是按目标 IP 所属国家或地区决定走代理还是直连的路由方式。本文依据 V2Fly、Xray 官方文档和 v2fly/geoip 项目，讲解 geoip.dat 的数据来源、geoip:cn 等规则写法、domainStrategy 的影响与常见局限。",
+    "canonical": "https://v2rayjichang.blog/protocols/geoip/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "GeoIP分流：按IP归属地决定直连或代理"
+  },
+  {
+    "path": "/protocols/geosite/",
+    "title": "GeoSite分流原理：geosite.dat域名列表、分类与属性写法 | V2RAY机场推荐",
+    "description": "GeoSite分流是按目标域名所属类别决定直连或代理的路由方式。本文依据 v2fly/domain-list-community 与 V2Fly、Xray 路由文档，讲解 geosite.dat 的生成方式、geosite:cn 等分类、@属性过滤、规则前缀与常见局限。",
+    "canonical": "https://v2rayjichang.blog/protocols/geosite/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "GeoSite分流：按域名类别决定直连或代理"
+  },
+  {
+    "path": "/protocols/grpc/",
+    "title": "gRPC传输详解：基于HTTP/2的V2Ray与Xray传输方式 | V2RAY机场推荐",
+    "description": "gRPC传输把代理流量承载在 HTTP/2 之上，并带有连接复用能力。本页依据 V2Fly 与 Xray 文档，讲解 serviceName、multiMode、健康检查等字段，Nginx 与 Caddy 反向代理路径，以及与 WebSocket、XHTTP 的区别。",
+    "canonical": "https://v2rayjichang.blog/protocols/grpc/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "gRPC传输：HTTP/2 上的代理通道"
+  },
+  {
+    "path": "/protocols/",
+    "title": "V2Ray协议：VMess、VLESS、Trojan、REALITY与传输层百科 | V2RAY机场推荐",
+    "description": "V2Ray协议百科：按代理核心、代理协议、传输方式、安全层与客户端五个层次，讲解 VMess、VLESS、Trojan、Shadowsocks、REALITY、XTLS Vision、WebSocket、gRPC、XHTTP 与 TLS，并提供协议对比。",
+    "canonical": "https://v2rayjichang.blog/protocols/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray协议百科"
+  },
+  {
+    "path": "/protocols/reality/",
+    "title": "REALITY技术详解：Xray传输安全层的原理与配置要点 | V2RAY机场推荐",
+    "description": "REALITY技术是 Xray 提供的传输安全方案，通过借用目标网站的 TLS 外观完成握手伪装，服务端无需自备域名证书。本页依据 XTLS/REALITY 仓库与 Project X 文档，说明其原理、关键参数、可用传输、客户端支持和安全注意事项。",
+    "canonical": "https://v2rayjichang.blog/protocols/reality/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "REALITY技术：原理、参数与使用限制"
+  },
+  {
+    "path": "/protocols/shadowsocks/",
+    "title": "Shadowsocks协议详解：AEAD加密、SS2022与V2Ray实现 | V2RAY机场推荐",
+    "description": "Shadowsocks协议是独立的开源加密代理协议，也被 V2Ray、Xray、sing-box 等核心实现。本页依据 Shadowsocks 官方文档与各核心文档，讲解 AEAD 加密结构、Shadowsocks 2022（SIP022）的改进、加密方式支持差异和使用注意事项。",
+    "canonical": "https://v2rayjichang.blog/protocols/shadowsocks/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "Shadowsocks协议：AEAD原理、2022版本与核心支持"
+  },
+  {
+    "path": "/protocols/system-proxy/",
+    "title": "系统代理是什么：工作机制、PAC与规则代理、TUN的区别 | V2RAY机场推荐",
+    "description": "系统代理是操作系统提供给应用读取的代理设置，V2Ray 类客户端借它把浏览器等流量送进核心。本文讲解系统代理的工作机制、v2rayN 的四种系统代理选项、PAC 模式，以及系统代理与规则代理（路由分流）、TUN 模式的区别。",
+    "canonical": "https://v2rayjichang.blog/protocols/system-proxy/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "系统代理：工作机制及与规则代理、TUN的区别"
+  },
+  {
+    "path": "/protocols/tcp-udp/",
+    "title": "TCP与UDP的区别：传输层基础与V2Ray中的UDP转发 | V2RAY机场推荐",
+    "description": "TCP与UDP是代理流量最底层的两种传输层协议。本页依据 RFC 9293、RFC 768 与 V2Fly、Xray 文档，讲清两者在连接、可靠性、头部开销上的差异，以及 V2Ray 中 UDP 转发、FullCone 映射和基于 UDP 的传输方式。",
+    "canonical": "https://v2rayjichang.blog/protocols/tcp-udp/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "TCP与UDP：代理流量的传输层基础"
+  },
+  {
+    "path": "/protocols/tls/",
+    "title": "TLS安全机制详解：TLS 1.3握手、证书校验与代理配置 | V2RAY机场推荐",
+    "description": "TLS安全机制是 HTTPS 与 VLESS、Trojan 等代理协议依赖的加密层。本页依据 RFC 8446 与 V2Fly、Xray 文档，讲解 TLS 1.3 握手、证书与 SNI、tlsSettings 关键字段、allowInsecure 的风险、指纹与 ECH 选项，以及 REALITY 的定位。",
+    "canonical": "https://v2rayjichang.blog/protocols/tls/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "TLS安全机制：握手、证书与代理中的配置"
+  },
+  {
+    "path": "/protocols/trojan/",
+    "title": "Trojan协议原理：TLS伪装设计、回落机制与配置要点 | V2RAY机场推荐",
+    "description": "Trojan协议是依托 TLS 的代理协议，设计目标是让代理连接在外部看来接近普通 HTTPS。本页依据 Trojan 协议文档以及 V2Fly、Xray、sing-box 官方文档，讲解认证格式、回落机制、配置字段、安全注意事项和与其他协议的差异。",
+    "canonical": "https://v2rayjichang.blog/protocols/trojan/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "Trojan协议：原理、回落机制与使用要点"
+  },
+  {
+    "path": "/protocols/vless/",
+    "title": "VLESS协议详解：原理、安全层要求与V2Fly/Xray现状 | V2RAY机场推荐",
+    "description": "VLESS协议是不自带载荷加密的轻量代理协议，需要依靠 TLS、REALITY 或 VLESS Encryption。本页对照 V2Fly 与 Xray 官方文档，说明 VLESS 的工作原理、flow 流控、回落机制、两个项目中的不同状态和使用注意事项。",
+    "canonical": "https://v2rayjichang.blog/protocols/vless/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "VLESS协议：原理、使用条件与两大核心中的状态"
+  },
+  {
+    "path": "/protocols/vmess/",
+    "title": "VMess协议详解：AEAD认证、alterId变化与配置要点 | V2RAY机场推荐",
+    "description": "VMess协议是 V2Ray 项目的原生加密代理协议。本页依据 V2Fly 与 Xray 官方文档，说明 VMess 的认证方式、AEAD 与 MD5 认证的版本变化、加密选项、时间同步要求、安全注意事项和客户端适配情况。",
+    "canonical": "https://v2rayjichang.blog/protocols/vmess/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "VMess协议：原理、AEAD版本变化与使用要点"
+  },
+  {
+    "path": "/protocols/websocket/",
+    "title": "WebSocket传输详解：RFC 6455握手与V2Ray ws配置要点 | V2RAY机场推荐",
+    "description": "WebSocket传输是 V2Ray 与 Xray 常见的传输方式之一。本页依据 RFC 6455 与 V2Fly、Xray 文档，说明握手过程、它在代理分层中的位置、path、headers、早期数据等字段，以及与 TLS、反向代理、HTTPUpgrade 搭配时的注意点。",
+    "canonical": "https://v2rayjichang.blog/protocols/websocket/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "WebSocket传输：原理、配置与限制"
+  },
+  {
+    "path": "/protocols/xhttp/",
+    "title": "XHTTP传输详解：从SplitHTTP演进的Xray传输方式 | V2RAY机场推荐",
+    "description": "XHTTP传输是 Xray 基于 HTTP 的传输方式，由 SplitHTTP 升级而来，支持上下行分离与 packet-up、stream-up、stream-one 等模式。本页依据 Xray 版本说明与官方讨论帖，讲清发展脉络、工作原理、XMUX、extra 字段，并简述 HTTPUpgrade。",
+    "canonical": "https://v2rayjichang.blog/protocols/xhttp/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "XHTTP传输：Xray 的 HTTP 分离式传输"
+  },
+  {
+    "path": "/protocols/xtls-vision/",
+    "title": "XTLS Vision详解：xtls-rprx-vision流控的原理与使用条件 | V2RAY机场推荐",
+    "description": "XTLS Vision 是 Xray 为 VLESS 提供的流控模式，配置值为 xtls-rprx-vision。本页依据 Project X 文档、Xray-core 发布说明与官方讨论帖，说明它要解决的 TLS in TLS 问题、填充与直接拷贝机制、使用条件、客户端支持和注意事项。",
+    "canonical": "https://v2rayjichang.blog/protocols/xtls-vision/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "XTLS Vision：xtls-rprx-vision 流控原理与使用条件"
+  },
+  {
+    "path": "/ranking/",
+    "title": "V2Ray机场排行榜：20家编辑推荐顺序与选购理由 | V2RAY机场推荐",
+    "description": "V2Ray机场编辑推荐榜：20家机场按编辑顺序排列，灵动云为第一旗舰推荐。逐家列出推荐理由、最低价格、优惠码与已核查的订阅规则，并说明此顺序不是测速或兼容性排名。",
+    "canonical": "https://v2rayjichang.blog/ranking/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场编辑推荐榜"
+  },
+  {
+    "path": "/security/",
+    "title": "网络隐私与安全：V2Ray 代理使用中的风险边界与防护清单 | V2RAY机场推荐",
+    "description": "从网络隐私与安全的角度解释 V2Ray 类代理工具能保护什么、不能保护什么：节点运营方可见的信息、TLS 的作用范围、订阅凭证保管、客户端来源与账户付款防护，并给出可执行的安全清单。",
+    "canonical": "https://v2rayjichang.blog/security/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "网络隐私与安全：使用 V2Ray 代理前要知道的风险边界"
+  },
+  {
+    "path": "/security/nodes/",
+    "title": "V2Ray节点安全性：节点运营方能看到什么、TLS 保护到哪里 | V2RAY机场推荐",
+    "description": "解释 V2Ray节点安全性的真实边界：节点运营方能看到目标域名、时间与流量，HTTPS 内容对其不可读；TLS 与 SNI 的作用范围、服务商日志与信任问题，以及免费节点的主要风险。",
+    "canonical": "https://v2rayjichang.blog/security/nodes/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray节点安全性：运营方可见与不可见的信息"
+  },
+  {
+    "path": "/security/subscription/",
+    "title": "V2Ray订阅安全：订阅链接泄露途径、转换器风险与重置方法 | V2RAY机场推荐",
+    "description": "V2Ray订阅安全的关键在于把订阅链接当作账户凭证：它包含哪些敏感信息、常见泄露途径、共享与在线订阅转换器的风险，以及发现泄露后如何重置订阅并在自己的设备上重新导入。",
+    "canonical": "https://v2rayjichang.blog/security/subscription/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray订阅安全：把订阅链接当作密码保管"
+  },
+  {
+    "path": "/speedtest/",
+    "title": "V2Ray机场测速：6家机场全时段节点延迟与测速方法 | V2RAY机场推荐",
+    "description": "V2Ray机场测速：站长提供的 6 家机场节点延迟测试图，从凌晨 01:00 到晚高峰 21:00 按时段整理，并说明 TCP 延迟、真连接与吞吐量测试的区别，以及延迟数字不能说明什么。",
+    "canonical": "https://v2rayjichang.blog/speedtest/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场测速：如何正确测延迟、速度与稳定性"
+  },
+  {
+    "path": "/subscription/formats/",
+    "title": "V2Ray订阅链接格式详解：分享链接、YAML 与 JSON 逐字段说明 | V2RAY机场推荐",
+    "description": "逐字段解释 V2Ray订阅链接格式：Base64 链接列表、vmess:// 的 Base64 JSON、vless:// 提案、ss:// 的 SIP002、trojan:// 约定，以及 mihomo YAML 与 sing-box JSON 结构，并标明哪些属于社区约定。",
+    "canonical": "https://v2rayjichang.blog/subscription/formats/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray订阅链接格式：分享链接与配置文件逐字段说明"
+  },
+  {
+    "path": "/subscription/",
+    "title": "V2Ray订阅是什么：订阅链接、更新机制与套餐权限详解 | V2RAY机场推荐",
+    "description": "V2Ray订阅是服务商分发节点配置的 HTTPS 地址。本文说明订阅的定义、更新机制、按客户端返回不同内容的原理、第三方订阅与官方客户端的区别、套餐权限，以及订阅格式与协议、客户端为何不能互相推断。",
+    "canonical": "https://v2rayjichang.blog/subscription/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray订阅：订阅链接与配置分发机制"
+  },
+  {
+    "path": "/tools/client-matcher/",
+    "title": "V2Ray客户端匹配：按系统、协议与订阅格式筛选客户端 | V2RAY机场推荐",
+    "description": "V2Ray客户端匹配工具：选择操作系统、协议、传输方式、安全层与配置格式，列出官方文档声明支持这些项目的客户端，附官方文档来源、当前版本与下载页。结果为文档层面，不代表连接测试。",
+    "canonical": "https://v2rayjichang.blog/tools/client-matcher/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray客户端匹配工具"
+  },
+  {
+    "path": "/tools/client-versions/",
+    "title": "V2Ray客户端版本查询：v2rayN、v2rayNG与核心最新版本 | V2RAY机场推荐",
+    "description": "V2Ray客户端版本查询：汇总v2rayN、v2rayNG、Clash Verge Rev、sing-box、Xray Core等客户端与核心的最新正式版本号、发布日期、支持系统、安装包架构、许可证与官方发布页，数据核查日期 2026-12-02。",
+    "canonical": "https://v2rayjichang.blog/tools/client-versions/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray客户端版本查询"
+  },
+  {
+    "path": "/tools/format-checker/",
+    "title": "V2Ray订阅格式检测：识别Base64、Clash YAML与sing-box JSON | V2RAY机场推荐",
+    "description": "V2Ray订阅格式检测工具：粘贴订阅内容（不是订阅网址），在浏览器本地判断它是Base64订阅、分享链接列表、Clash YAML、sing-box JSON还是单条链接，统计各协议节点数量，并列出官方文档写明支持该格式的客户端。",
+    "canonical": "https://v2rayjichang.blog/tools/format-checker/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray订阅格式检测"
+  },
+  {
+    "path": "/tools/",
+    "title": "V2Ray工具：客户端匹配、协议识别、订阅格式检测与流量计算 | V2RAY机场推荐",
+    "description": "V2Ray实用工具合集：客户端匹配、分享链接协议识别、订阅格式检测、协议兼容性检查、客户端版本查询、流量与套餐计算、第三方订阅权限查询与多品牌对比，全部在浏览器本地运行，不上传输入内容。",
+    "canonical": "https://v2rayjichang.blog/tools/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray实用工具"
+  },
+  {
+    "path": "/tools/permission-lookup/",
+    "title": "机场第三方订阅权限查询：按品牌查看订阅导入规则 | V2RAY机场推荐",
+    "description": "机场第三方订阅权限查询工具：选择品牌，查看本站已发布的第三方订阅导入规则，包括适用套餐、条件、是否需要联系客服与核查日期；没有发布记录的品牌以品牌账户中心与客服说明为准。",
+    "canonical": "https://v2rayjichang.blog/tools/permission-lookup/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "第三方订阅权限查询"
+  },
+  {
+    "path": "/tools/pricing-calculator/",
+    "title": "V2Ray套餐计算器：按预算与流量对比机场套餐总成本 | V2RAY机场推荐",
+    "description": "V2Ray套餐计算与对比工具：输入每月预算、流量需求、付费周期和使用月数，计算20家机场套餐的折合月成本、使用期总成本与每GB价格，可勾选最多4个套餐并排对比；优惠码只对已确认折扣的品牌计算。",
+    "canonical": "https://v2rayjichang.blog/tools/pricing-calculator/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray套餐计算与对比"
+  },
+  {
+    "path": "/tools/protocol-checker/",
+    "title": "V2Ray协议兼容性检查：协议、传输与TLS/REALITY客户端对照 | V2RAY机场推荐",
+    "description": "V2Ray协议兼容性检查工具：选择VMess、VLESS、Trojan、Shadowsocks等协议，再选WebSocket、gRPC、XHTTP等传输方式与TLS、REALITY、XTLS Vision，逐个客户端查看官方文档是否写明支持，附文档来源。结果为文档层面，非连接测试。",
+    "canonical": "https://v2rayjichang.blog/tools/protocol-checker/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray协议兼容性检查"
+  },
+  {
+    "path": "/tools/protocol-identifier/",
+    "title": "V2Ray分享链接协议识别：本地解析vmess、vless与trojan链接 | V2RAY机场推荐",
+    "description": "V2Ray分享链接协议识别工具：粘贴vmess、vless、trojan、ss、hysteria2、tuic链接，在浏览器本地解析协议、传输方式、TLS或REALITY、流控、端口与SNI，敏感字段自动打码，并列出官方文档声明支持的客户端。",
+    "canonical": "https://v2rayjichang.blog/tools/protocol-identifier/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray分享链接协议识别"
+  },
+  {
+    "path": "/tools/traffic-calculator/",
+    "title": "V2Ray流量计算器：估算每月流量并比较每GB价格 | V2RAY机场推荐",
+    "description": "V2Ray机场流量计算器：按每天看视频、通话、浏览与游戏时长估算每日与每月流量，并按20家机场的公开套餐标价计算每GB成本（月付与年付折月），历史限时价单独标注。",
+    "canonical": "https://v2rayjichang.blog/tools/traffic-calculator/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray机场流量计算器"
+  },
+  {
+    "path": "/troubleshooting/connection/",
+    "title": "V2Ray无法连接怎么办：节点连接异常的分步排查 | V2RAY机场推荐",
+    "description": "V2Ray无法连接时，按系统时间、节点参数、核心与协议匹配、本地网络、服务端状态的顺序逐项检查；说明 VMess 90 秒时间误差要求，以及联系服务商时如何提供脱敏信息。",
+    "canonical": "https://v2rayjichang.blog/troubleshooting/connection/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray无法连接：节点连接异常排查步骤"
+  },
+  {
+    "path": "/troubleshooting/core/",
+    "title": "V2Ray核心启动失败：端口占用、配置错误与核心不匹配排查 | V2RAY机场推荐",
+    "description": "V2Ray核心启动失败的排查方法：依次检查端口占用、配置解析错误、geoip.dat 与 geosite.dat 缺失、目录权限，以及节点功能与核心类型不匹配，并说明如何整理日志向服务商或项目求助。",
+    "canonical": "https://v2rayjichang.blog/troubleshooting/core/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray核心启动失败的原因与处理办法"
+  },
+  {
+    "path": "/troubleshooting/dns/",
+    "title": "V2Ray DNS错误：解析失败、解析污染与 IPv6 问题排查 | V2RAY机场推荐",
+    "description": "V2Ray DNS错误的排查方法：区分系统 DNS 与核心内置 DNS，按 DNS 服务器可达性、查询策略与 IPv6、分流规则、TUN 模式与 FakeDNS 的顺序检查，并说明反馈问题时需要的脱敏信息。",
+    "canonical": "https://v2rayjichang.blog/troubleshooting/dns/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray DNS错误：域名解析问题的排查与修复"
+  },
+  {
+    "path": "/troubleshooting/",
+    "title": "V2Ray故障排查总览：按症状找到对应的排查页面 | V2RAY机场推荐",
+    "description": "V2Ray故障排查入口页：按“无法连接、订阅更新失败、超时、核心启动失败、TLS 错误、DNS 错误、系统代理异常”七类症状分流，帮你先定位故障层级，再进入对应页面逐项检查。",
+    "canonical": "https://v2rayjichang.blog/troubleshooting/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray故障排查：先判断症状，再逐层定位"
+  },
+  {
+    "path": "/troubleshooting/subscription/",
+    "title": "V2Ray订阅更新失败：原因分析与逐项修复方法 | V2RAY机场推荐",
+    "description": "V2Ray订阅更新失败时，从订阅地址可达性、订阅内容格式、更新是否需要走代理、账户状态和客户端版本五个方面排查，并说明如何在不泄露订阅链接的前提下向服务商求助。",
+    "canonical": "https://v2rayjichang.blog/troubleshooting/subscription/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray订阅更新失败的排查与修复"
+  },
+  {
+    "path": "/troubleshooting/system-proxy/",
+    "title": "V2Ray系统代理异常：设置不生效与退出后断网排查 | V2RAY机场推荐",
+    "description": "V2Ray系统代理异常的排查方法：处理系统代理未生效、被其他软件覆盖、部分应用不走代理、关闭客户端后无法上网等问题，结合 v2rayN 的四种系统代理模式说明检查与修复步骤。",
+    "canonical": "https://v2rayjichang.blog/troubleshooting/system-proxy/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray系统代理异常的排查与恢复"
+  },
+  {
+    "path": "/troubleshooting/timeout/",
+    "title": "V2Ray节点超时：延迟测试失败与访问卡顿的排查 | V2RAY机场推荐",
+    "description": "V2Ray节点超时怎么处理：区分延迟测试超时与实际访问超时，按节点状态、本地网络、传输方式、MTU 与 UDP、路由规则的顺序排查，并给出向服务商反馈时应提供的脱敏信息。",
+    "canonical": "https://v2rayjichang.blog/troubleshooting/timeout/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray节点超时：从测试结果到实际访问的排查方法"
+  },
+  {
+    "path": "/troubleshooting/tls/",
+    "title": "V2Ray TLS错误：证书校验、SNI 与握手失败排查 | V2RAY机场推荐",
+    "description": "V2Ray TLS错误的排查指南：从系统时间、serverName（SNI）与证书不符、ALPN 和指纹设置、网络中间设备干扰等方面逐项检查，并解释为什么不应随手开启 allowInsecure。",
+    "canonical": "https://v2rayjichang.blog/troubleshooting/tls/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray TLS错误：握手与证书问题的排查"
+  },
+  {
+    "path": "/updates/",
+    "title": "资料更新日志：品牌数据、价格与链接核验记录 | V2RAY机场推荐",
+    "description": "V2RAY机场推荐资料更新日志：记录品牌数据导入、价格核实日期、推广链接核验结果、兼容性状态调整与新增内容，所有日期均为真实变更日期。",
+    "canonical": "https://v2rayjichang.blog/updates/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "资料更新日志"
+  },
+  {
+    "path": "/v2ray/history/",
+    "title": "V2Ray发展历史：从 Project V 到 V2Fly 与 Xray 的时间线 | V2RAY机场推荐",
+    "description": "V2Ray发展历史时间线：从 2015 年 v2ray/v2ray-core 仓库创建，到 V2Fly 社区接手维护、v5 版本发布，再到 Xray-core 分叉独立演进。每个节点均注明可核查的官方来源。",
+    "canonical": "https://v2rayjichang.blog/v2ray/history/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray 发展历史：可核查的关键时间节点"
+  },
+  {
+    "path": "/v2ray/",
+    "title": "V2Ray是什么：V2Ray核心、协议、客户端下载与使用入门（2026） | V2RAY机场推荐",
+    "description": "V2Ray 是 Project V 的开源代理核心。本页讲清 V2Ray 的定义、入站/出站/路由架构、VMess 与 VLESS 等协议，v2rayN、v2rayNG 官方下载与最新版本，以及 V2Ray 机场的协议和订阅怎么核对。",
+    "canonical": "https://v2rayjichang.blog/v2ray/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-03",
+    "h1": "V2Ray：定义、架构、客户端与使用入门"
+  },
+  {
+    "path": "/v2ray/project-v/",
+    "title": "Project V是什么：V2Ray 生态的项目组成与分工地图 | V2RAY机场推荐",
+    "description": "Project V 生态地图：梳理 v2ray-core、官方文档站、规则数据仓库、安装脚本与示例模板等官方项目，以及 Xray、第三方客户端等周边项目的分工，帮助读者分清谁维护什么。",
+    "canonical": "https://v2rayjichang.blog/v2ray/project-v/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "Project V 生态：项目组成与分工"
+  },
+  {
+    "path": "/v2ray/vpn/",
+    "title": "V2Ray VPN是什么：V2Ray 与传统 VPN 的区别与适用场景 | V2RAY机场推荐",
+    "description": "V2Ray VPN 这个说法从何而来？本文比较 V2Ray 代理核心与 IPsec、WireGuard 等传统 VPN 在工作层级、流量接管、分流方式和部署上的差异，并说明 TUN 模式的作用以及两者各自适合的场景。",
+    "canonical": "https://v2rayjichang.blog/v2ray/vpn/",
+    "robots": "index, follow, max-image-preview:large",
+    "lastmod": "2026-12-02",
+    "h1": "V2Ray VPN：V2Ray 与传统 VPN 有什么不同"
+  }
+]

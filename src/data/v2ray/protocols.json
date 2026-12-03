@@ -1,0 +1,58 @@
+[
+  {
+    "id": "vmess",
+    "name": "VMess",
+    "layer": "proxy-protocol",
+    "doc": "/protocols/vmess/",
+    "spec": "https://www.v2fly.org/config/protocols/vmess.html"
+  },
+  {
+    "id": "vless",
+    "name": "VLESS",
+    "layer": "proxy-protocol",
+    "doc": "/protocols/vless/",
+    "spec": "https://xtls.github.io/config/inbounds/vless.html"
+  },
+  {
+    "id": "trojan",
+    "name": "Trojan",
+    "layer": "proxy-protocol",
+    "doc": "/protocols/trojan/",
+    "spec": "https://www.v2fly.org/config/protocols/trojan.html"
+  },
+  {
+    "id": "shadowsocks",
+    "name": "Shadowsocks",
+    "layer": "proxy-protocol",
+    "doc": "/protocols/shadowsocks/",
+    "spec": "https://shadowsocks.org/"
+  },
+  {
+    "id": "shadowsocks-2022",
+    "name": "Shadowsocks 2022",
+    "layer": "proxy-protocol",
+    "doc": "/protocols/shadowsocks/",
+    "spec": "https://github.com/Shadowsocks-NET/shadowsocks-specs"
+  },
+  {
+    "id": "hysteria2",
+    "name": "Hysteria 2",
+    "layer": "proxy-protocol",
+    "doc": null,
+    "spec": "https://v2.hysteria.network/"
+  },
+  {
+    "id": "tuic",
+    "name": "TUIC",
+    "layer": "proxy-protocol",
+    "doc": null,
+    "spec": "https://github.com/tuic-protocol/tuic"
+  },
+  {
+    "id": "wireguard",
+    "name": "WireGuard",
+    "layer": "proxy-protocol",
+    "doc": null,
+    "spec": "https://www.wireguard.com/"
+  }
+]

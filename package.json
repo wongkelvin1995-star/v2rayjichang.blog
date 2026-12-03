@@ -1,0 +1,33 @@
+{
+  "name": "v2rayjichang-blog",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "V2RAY机场推荐 · V2Ray协议知识、客户端兼容性与20家机场资料（v2rayjichang.blog）",
+  "scripts": {
+    "import": "node scripts/import-brands.mjs && node scripts/build-v2ray-data.mjs && node scripts/build-keywords.mjs",
+    "dev": "astro dev",
+    "build": "node scripts/import-brands.mjs && node scripts/build-v2ray-data.mjs && node scripts/build-keywords.mjs && astro build && node scripts/postbuild.mjs",
+    "preview": "astro preview --port 4322",
+    "typecheck": "astro check",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "seo:audit": "node scripts/seo-audit.mjs",
+    "test:e2e": "node scripts/e2e.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
+    "verify": "npm run typecheck && npm run lint && npm run test && npm run build && npm run seo:audit",
+    "fetch:releases": "node scripts/fetch-releases.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "playwright": "^1.65.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}

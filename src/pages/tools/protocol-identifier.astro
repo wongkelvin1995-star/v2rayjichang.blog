@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolData from '../../components/ToolData.astro';
+const self = '/tools/protocol-identifier/';
+---
+<BaseLayout title="V2Ray分享链接协议识别：本地解析vmess、vless与trojan链接" description="V2Ray分享链接协议识别工具：粘贴vmess、vless、trojan、ss、hysteria2、tuic链接，在浏览器本地解析协议、传输方式、TLS或REALITY、流控、端口与SNI，敏感字段自动打码，并列出官方文档声明支持的客户端。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '分享链接协议识别', href: self }]}>
+  <ToolData only={['clients']} />
+  <section class="section" style="padding-top:20px">
+    <div class="wrap">
+      <span class="eyebrow">Share Link Identifier</span>
+      <h1>V2Ray分享链接协议识别</h1>
+      <p class="muted" style="max-width:860px">支持 <code>vmess://</code>、<code>vless://</code>、<code>trojan://</code>、<code>ss://</code>、<code>hysteria2://</code>、<code>hy2://</code>、<code>tuic://</code>，可一行一条粘贴多条。解析只读取链接里写明的参数，无法判断节点是否在线。</p>
+      <div class="notice small" style="margin:14px 0">
+        <strong>隐私说明：</strong>解析完全在你的浏览器中完成，页面不会上传、保存或请求任何地址。输出里的 UUID、密码与服务器地址只显示前 4 个字符。即便如此，也不要在论坛、群聊或截图中公开真实链接；分享链接等同于账号凭据。示例请使用 <code>&lt;your-uuid&gt;</code>、<code>example.com</code> 这类占位符。
+      </div>
+      <form class="card" id="pi-form" style="margin:16px 0" onsubmit="return false">
+        <label class="field">分享链接（每行一条）
+          <textarea id="pi-input" rows="6" spellcheck="false" autocomplete="off" placeholder="vless://<your-uuid>@example.com:443?type=ws&security=tls&sni=example.com#demo"></textarea>
+        </label>
+        <div class="row" style="margin-top:12px">
+          <button class="btn btn-primary btn-sm" type="button" id="pi-run">本地解析</button>
+          <button class="btn btn-sm" type="button" id="pi-demo">填入占位示例</button>
+          <button class="btn btn-sm" type="button" id="pi-clear">清空</button>
+        </div>
+      </form>
+      <div id="pi-sum" class="result-box" aria-live="polite"><p class="mb0 muted">粘贴链接后点击“本地解析”。</p></div>
+      <div class="table-wrap" style="margin-top:14px" id="pi-table" hidden>
+        <table>
+          <caption>敏感字段已打码；“—”表示链接中没有该参数。</caption>
+          <thead><tr><th>#</th><th>协议</th><th>传输</th><th>安全层</th><th>流控</th><th class="num">端口</th><th>服务器</th><th>SNI</th><th>凭据</th><th>其他</th></tr></thead>
+          <tbody id="pi-rows"></tbody>
+        </table>
+      </div>
+      <h2 style="margin-top:28px">官方文档声明支持这些项目的客户端</h2>
+      <p class="muted small">按上方识别出的全部协议、传输方式与安全层取交集。官方文档声明支持（文档层面，非连接测试）；机场节点能否连接还取决于机场下发的完整配置，见 <a href="/compatibility/">兼容性查询中心</a>。</p>
+      <div id="pi-clients" class="grid grid-3" aria-live="polite"></div>
+      <p class="muted small" style="margin-top:16px">相关：<a href="/tools/format-checker/">订阅格式检测</a> · <a href="/tools/protocol-checker/">协议兼容性检查</a> · <a href="/protocols/">协议百科</a> · <a href="/security/subscription/">订阅链接安全</a></p>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { loadData, esc, label, clientsSupporting, sourceLinks, DOC_NOTE } from '../../scripts/tooldata';
+  import { parseLink, keysOf } from '../../scripts/sharelink';
+  const { clients, meta } = loadData();
+  const input = document.getElementById('pi-input') as HTMLTextAreaElement;
+  const dash = (v: string | null | undefined) => (v ? esc(v) : '—');
+
+  function run() {
+    const lines = input.value.split(/\r?\n/).map((s) => s.trim()).filter(Boolean).slice(0, 200);
+    const sum = document.getElementById('pi-sum')!;
+    const table = document.getElementById('pi-table')!;
+    const out = document.getElementById('pi-clients')!;
+    if (!lines.length) { sum.innerHTML = '<p class="mb0 muted">没有输入内容。</p>'; table.hidden = true; out.innerHTML = ''; return; }
+    const parsed = lines.map((l) => parseLink(l));
+    const ok = parsed.filter((p) => !p.error);
+    document.getElementById('pi-rows')!.innerHTML = parsed.map((p, i) => p.error
+      ? `<tr><td>${i + 1}</td><td colspan="9" class="muted">${esc(p.error)}</td></tr>`
+      : `<tr><td>${i + 1}</td><td><span class="tag proto">${esc(p.protocol ? label(meta, p.protocol) : p.scheme)}</span>${p.method ? `<div class="xs muted mono">${esc(p.method)}</div>` : ''}</td><td>${dash(p.transportKey ? label(meta, p.transportKey) : p.transport)}</td><td>${dash(p.securityKey ? label(meta, p.securityKey) : p.security)}</td><td class="mono xs">${dash(p.flow)}</td><td class="num">${dash(p.port)}</td><td class="xs mono">${dash(p.host)}</td><td class="xs mono">${dash(p.sni)}</td><td class="xs mono">${dash(p.credential)}</td><td class="xs">${esc(p.extras.join('；')) || '—'}${p.remark ? `<div class="muted">备注：${esc(p.remark.slice(0, 40))}</div>` : ''}</td></tr>`).join('');
+    table.hidden = false;
+    const keys = [...new Set(ok.flatMap(keysOf))];
+    const byProto = ok.reduce<Record<string, number>>((m, p) => { const k = p.protocol ? label(meta, p.protocol) : p.scheme; m[k] = (m[k] ?? 0) + 1; return m; }, {});
+    const notes: string[] = [];
+    if (keys.includes('reality') || keys.includes('xtls-vision')) notes.push('检测到 REALITY 或 XTLS Vision：这两项来自 Xray 项目，需要 Xray 系核心或文档中单独实现了它们的客户端。');
+    if (ok.some((p) => p.transport && !p.transportKey && !/quic/.test(p.transport))) notes.push('部分传输方式（如 kcp、h2、quic）不在本站收录的对照项内，下方客户端列表没有把它们计入。');
+    sum.innerHTML = `<p class="mb0">共 ${lines.length} 行，成功解析 <strong>${ok.length}</strong> 条：${Object.entries(byProto).map(([k, n]) => `${esc(k)} × ${n}`).join('，') || '无'}。</p>`
+      + (notes.length ? `<p class="small mb0" style="margin-top:6px">${notes.join('<br>')}</p>` : '');
+    if (!keys.length) { out.innerHTML = '<div class="card"><p class="mb0 muted">没有可对照的项目。</p></div>'; return; }
+    const hits = clientsSupporting(clients, keys);
+    const sl = clients.filter((c) => c.support['share-link']).map((c) => esc(c.name)).join('、');
+    out.innerHTML = (hits.length
+      ? hits.map((c) => `<div class="card"><div class="row" style="justify-content:space-between;gap:8px"><strong><a href="${esc(c.page)}">${esc(c.name)}</a></strong>${c.kind === 'core' ? '<span class="tag">核心</span>' : `<span class="tag">${esc(c.os.map((o) => meta.osLabels[o] ?? o).join(' / '))}</span>`}</div><p class="xs muted mb0" style="margin-top:6px">${DOC_NOTE}：${sourceLinks(meta, c, keys)}</p><p class="small mb0" style="margin-top:8px">版本 <span class="mono">${esc(c.version ?? '—')}</span> · <a href="${esc(c.download)}">下载页</a></p></div>`).join('')
+      : `<div class="card"><p class="mb0">收录的客户端中，没有官方文档同时写明 ${keys.map((k) => esc(label(meta, k))).join(' + ')}。可在 <a href="/compatibility/matrix/">兼容矩阵</a> 逐项查看。</p></div>`)
+      + `<div class="card"><p class="small mb0">另外，官方文档写明可导入分享链接的客户端：${sl || '—'}。其他客户端是否能直接粘贴链接，以其官方文档为准。</p></div>`;
+  }
+
+  document.getElementById('pi-run')!.addEventListener('click', run);
+  document.getElementById('pi-clear')!.addEventListener('click', () => { input.value = ''; run(); });
+  document.getElementById('pi-demo')!.addEventListener('click', () => {
+    input.value = [
+      'vless://00000000-0000-0000-0000-000000000000@example.com:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=example.com&pbk=PLACEHOLDER&sid=00#reality-demo',
+      'trojan://placeholder-password@example.com:443?type=ws&security=tls&sni=example.com&path=%2Fdemo#trojan-ws-demo',
+      'hy2://placeholder-password@example.com:443?sni=example.com#hy2-demo',
+    ].join('\n');
+    run();
+  });
+</script>

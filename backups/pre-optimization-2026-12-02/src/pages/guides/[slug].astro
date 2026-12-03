@@ -1,0 +1,16 @@
+---
+import DocLayout from '../../layouts/DocLayout.astro';
+import { guides } from '../../utils/content';
+
+export function getStaticPaths() {
+  return guides.map((p) => ({ params: { slug: p.slug }, props: { slug: p.slug } }));
+}
+const { slug } = Astro.props as { slug: string };
+const doc = guides.find((p) => p.slug === slug)!;
+const { Content } = doc;
+const nav = guides.map((p) => ({ href: `/guides/${p.slug}/`, label: p.frontmatter.navLabel }));
+const extra = { title: '延伸阅读', items: [{ href: '/subscriptions/', label: '订阅知识' }, { href: '/compatibility/', label: '兼容性查询' }, { href: '/pricing/', label: '价格中心' }, { href: '/tools/', label: '实用工具' }] };
+---
+<DocLayout fm={doc.frontmatter} headings={doc.getHeadings()} section={{ name: '选购指南', href: '/guides/' }} nav={nav} extraNav={extra} schemaType="Article">
+  <Content />
+</DocLayout>

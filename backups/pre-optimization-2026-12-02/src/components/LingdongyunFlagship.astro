@@ -1,0 +1,65 @@
+---
+// Lingdongyun Network Flagship MAX — 首页首屏后的灵动云旗舰专区
+import StatusBadge from './StatusBadge.astro';
+import RegisterButton from './RegisterButton.astro';
+import { brandBySlug, pricing, yuan } from '../utils/site';
+const b = brandBySlug('lingdongyun')!;
+const plans = pricing.lingdongyun.filter((p) => p.prices.monthly && !p.name.includes('定制'));
+---
+<section class="section" id="flagship" aria-labelledby="flagship-title">
+  <div class="wrap">
+    <div class="flagship">
+      <div>
+        <span class="ribbon">★ 第一编辑推荐 · Lingdongyun Network Flagship</span>
+        <h2 id="flagship-title" style="margin-top:14px">灵动云旗舰品牌专区</h2>
+        <div class="row" style="margin-bottom:12px">
+          <div class="monogram" aria-hidden="true">灵</div>
+          <div>
+            <strong style="font-size:20px">灵动云</strong>
+            <div class="muted xs">LOGO：未取得品牌授权素材，暂以文字标识展示</div>
+          </div>
+        </div>
+        <p>灵动云在本站编辑推荐顺序中固定排在第一位。按公开历史档案，它提供月付到三年付的完整周期、700GB 与 1.5TB 的高流量档，以及三档一次性总量包。线路资料为 IEPL/IPLC 与常规 BGP 调度（品牌说明，未独立验证），地区覆盖香港、台湾、日本、新加坡、美国。</p>
+        <p><strong>客户端使用政策：</strong>Windows、macOS、Android 提供官方客户端，iOS 按客服指引使用 Nextin。<strong>第三方订阅领取条件：</strong>{b.compat.thirdPartySub.note}</p>
+        <div class="notice info small">
+          第三方订阅政策只说明“可以领取配置”，不代表支持全部 V2Ray 协议、客户端或订阅格式。领取时请向客服确认配置格式与适用客户端。本站资料中：
+          V2Ray兼容性 <StatusBadge status={b.compat.v2ray.status} />，VMess <StatusBadge status={b.compat.vmess.status} />，VLESS <StatusBadge status={b.compat.vless.status} />（历史后台样本）。
+        </div>
+        <div class="row" style="margin-top:16px">
+          <span class="coupon-row" style="flex:1;min-width:240px">
+            <span>优惠码 <code>ld888</code> <span class="muted xs">8折（用户已确认）</span></span>
+            <button class="btn btn-sm" type="button" data-copy="ld888" aria-label="复制灵动云优惠码 ld888">复制</button>
+          </span>
+        </div>
+        <p class="muted xs" style="margin-top:6px">{b.coupon.scope}</p>
+      </div>
+      <div class="stack">
+        <div class="table-wrap">
+          <table>
+            <caption>灵动云周期套餐（历史公开档案标价，元）</caption>
+            <thead><tr><th>套餐</th><th>流量</th><th class="num">月付</th><th class="num">年付</th><th>第三方订阅</th></tr></thead>
+            <tbody>
+              {plans.map((p) => (
+                <tr>
+                  <td class="nowrap">{p.name}</td>
+                  <td class="nowrap">{p.traffic.raw}</td>
+                  <td class="num">{yuan(p.prices.monthly?.value)}</td>
+                  <td class="num">{yuan(p.prices.yearly?.value)}</td>
+                  <td>{p.name === '破晓' || p.name === '凌霄' ? <StatusBadge status="conditional_supported" note="可联系客服领取第三方订阅配置" /> : <StatusBadge status="official_client_only" />}</td>
+                </tr>
+              ))}
+              <tr><td>穿云（年付）</td><td class="nowrap">70GB/月</td><td class="num">—</td><td class="num">¥99</td><td><StatusBadge status="official_client_only" /></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted xs mb0">穿云年付 ¥99 折合 ¥8.25/月，需一次付清，并非可按月购买。</p>
+        <div class="grid grid-2" style="gap:10px">
+          <a class="btn" href="/brands/lingdongyun/">品牌完整详情</a>
+          <a class="btn" href="/brands/lingdongyun/#pricing">查看全部套餐</a>
+        </div>
+        <RegisterButton brand={b} label="前往灵动云注册（推广链接）" />
+        <p class="muted xs mb0">商业披露：该入口为推广链接，本站可能获得佣金；排序为编辑推荐，不是测速排名。</p>
+      </div>
+    </div>
+  </div>
+</section>
