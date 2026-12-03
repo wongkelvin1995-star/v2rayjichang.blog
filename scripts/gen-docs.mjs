@@ -105,3 +105,6 @@ console.log('✔ 生成 5 份数据审计文档');
 
 // 内部审计（audits/*.md）
 execFileSync(process.execPath, [path.join(root, 'scripts/gen-audits.mjs')], { stdio: 'inherit' });
+
+// GitHub 仓库首页 README（机场目录、测速、SEO 标题与描述）
+execFileSync(process.execPath, [path.join(root, 'scripts/gen-readme.mjs')], { stdio: 'inherit' });
