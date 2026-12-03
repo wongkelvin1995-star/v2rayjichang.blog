@@ -168,6 +168,41 @@ for (const [p, html] of pages) {
   if (h1) h1Map.set(h1, [...(h1Map.get(h1) ?? []), p]);
 }
 for (const [h, ps] of h1Map) if (ps.length > 1) E(`H1 重复「${h}」：${ps.join(', ')}`);
+
+// 标题关键词位置与冲突（只检查整页目标，不含 #锚点 的品牌子意图）：
+//  1) 目标关键词必须出现在 Title 与 H1 中（忽略空格与标点，“V2Ray机场推荐（2026）”视为包含“V2Ray机场推荐2026”）；
+//  2) 目标关键词应位于 Title 开头（警告）；
+//  3) 页面 Title 的主词（第一个冒号/括号/竖线之前）不得等于另一个 URL 的目标关键词，也不得与其他页面主词相同（错误）。
+const kwNorm = (s) => s.toLowerCase().replace(/[\s（）()·、，,。：:｜|—\-–/]+/g, '');
+const titleOf = (html) => ((html.match(/<title>([^<]*)<\/title>/) || [])[1] ?? '').replace(/&amp;/g, '&').replace(/ \| V2RAY机场推荐$/, '');
+const h1Of = (html) => stripTags((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || ['', ''])[1]);
+const headOf = (t) => t.split(/[：:（(｜|—]/)[0].toLowerCase().replace(/\s+/g, '');
+const kwOwner = new Map();
+for (const k of km) {
+  if (k.Status !== 'published') continue;
+  const u = k['Target URL'].replace(SITE, '');
+  if (u.includes('#') || !pages.has(u)) continue;
+  kwOwner.set(k.Keyword.toLowerCase().replace(/\s+/g, ''), u);
+  const html = pages.get(u);
+  const t = kwNorm(titleOf(html));
+  // 年份前置的变体（如“2026 V2Ray机场推荐”）按词组匹配：年份与主词都出现即可，主词需在开头
+  const yearFirst = k.Keyword.match(/^(\d{4})\s*(.+)$/);
+  const parts = yearFirst ? [kwNorm(yearFirst[2]), yearFirst[1]] : [kwNorm(k.Keyword)];
+  const has = (s) => parts.every((x) => s.includes(x));
+  const pos = t.indexOf(parts[0]);
+  if (!has(t)) E(`关键词「${k.Keyword}」不在目标页 Title 中：${u}`);
+  else if (pos > 0) W(`关键词「${k.Keyword}」不在 Title 开头（位置 ${pos}）：${u}`);
+  if (!has(kwNorm(h1Of(html)))) E(`关键词「${k.Keyword}」不在目标页 H1 中：${u}`);
+}
+const heads = new Map();
+for (const [p, html] of pages) {
+  if (p.startsWith('/404') || /<meta name="robots" content="[^"]*noindex/.test(html)) continue;
+  const h = headOf(titleOf(html));
+  heads.set(h, [...(heads.get(h) ?? []), p]);
+  const owner = kwOwner.get(h);
+  if (owner && owner !== p) E(`标题主词冲突：${p} 的标题以「${h}」开头，该关键词属于 ${owner}`);
+}
+for (const [h, ps] of heads) if (ps.length > 1) E(`标题主词重复「${h}」：${ps.join(', ')}`);
 // 301 跳转：来源不得仍有页面，目标必须存在
 const rm = JSON.parse(readFileSync(path.join(root, 'seo/redirect-map.json'), 'utf8'));
 if (!existsSync(path.join(dist, '_redirects'))) E('缺少 dist/_redirects');

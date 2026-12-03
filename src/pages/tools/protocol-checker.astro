@@ -5,12 +5,12 @@ import { ITEM_LABEL, PROTOCOL_KEYS, TRANSPORT_KEYS, SECURITY_KEYS, RELEASES_FETC
 const self = '/tools/protocol-checker/';
 const opts = (keys: string[]) => keys.map((k) => ({ k, l: ITEM_LABEL[k] ?? k }));
 ---
-<BaseLayout title="V2Ray协议兼容性检查：协议、传输与TLS/REALITY客户端对照" description="V2Ray协议兼容性检查工具：选择VMess、VLESS、Trojan、Shadowsocks等协议，再选WebSocket、gRPC、XHTTP等传输方式与TLS、REALITY、XTLS Vision，逐个客户端查看官方文档是否写明支持，附文档来源。结果为文档层面，非连接测试。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '协议兼容性检查', href: self }]}>
+<BaseLayout title="V2Ray协议检测：协议、传输与TLS/REALITY客户端兼容性对照" description="V2Ray协议兼容性检查工具：选择VMess、VLESS、Trojan、Shadowsocks等协议，再选WebSocket、gRPC、XHTTP等传输方式与TLS、REALITY、XTLS Vision，逐个客户端查看官方文档是否写明支持，附文档来源。结果为文档层面，非连接测试。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '协议兼容性检查', href: self }]}>
   <ToolData only={['clients']} />
   <section class="section" style="padding-top:20px">
     <div class="wrap">
       <span class="eyebrow">Protocol Compatibility Checker</span>
-      <h1>V2Ray协议兼容性检查</h1>
+      <h1>V2Ray协议检测：客户端兼容性检查</h1>
       <p class="muted" style="max-width:860px">选择一组节点参数，逐个客户端对照它（或它内置核心）的官方文档是否写明支持。表中的“✓”都附有文档来源，含义是<strong>官方文档声明支持（文档层面，非连接测试）</strong>；“官方文档未写明”只表示本站没有找到明确的官方说明，不是“不支持”的结论。客户端版本核查日期 {fmtDate(RELEASES_FETCHED_AT)}。</p>
       <form class="card" id="pk-form" style="margin:16px 0" onsubmit="return false">
         <div class="form-grid">

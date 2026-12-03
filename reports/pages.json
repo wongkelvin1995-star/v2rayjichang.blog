@@ -159,7 +159,7 @@
     "canonical": "https://v2rayjichang.blog/brands/flashleap/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "闪跃 FlashLeap机场资料"
+    "h1": "闪跃机场资料"
   },
   {
     "path": "/brands/flycat/",
@@ -177,7 +177,7 @@
     "canonical": "https://v2rayjichang.blog/brands/flyv/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "FLYV（飞V）机场资料"
+    "h1": "FLYV机场资料"
   },
   {
     "path": "/brands/globalcloud/",
@@ -222,7 +222,7 @@
     "canonical": "https://v2rayjichang.blog/brands/lightspeed/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "光速云 LightSpeed机场资料"
+    "h1": "光速云机场资料"
   },
   {
     "path": "/brands/lingdongyun/",
@@ -249,7 +249,7 @@
     "canonical": "https://v2rayjichang.blog/brands/stardream/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "星岛梦 StarDream机场资料"
+    "h1": "星岛梦机场资料"
   },
   {
     "path": "/brands/twilight/",
@@ -267,7 +267,7 @@
     "canonical": "https://v2rayjichang.blog/brands/u1s1/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "U1S1（有一说一）机场资料"
+    "h1": "U1S1机场资料"
   },
   {
     "path": "/brands/v2yun/",
@@ -276,7 +276,7 @@
     "canonical": "https://v2rayjichang.blog/brands/v2yun/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "唯兔云（V2云）机场资料"
+    "h1": "唯兔云机场资料"
   },
   {
     "path": "/brands/wavenet/",
@@ -375,7 +375,7 @@
     "canonical": "https://v2rayjichang.blog/compare/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "V2Ray机场多品牌对比工具"
+    "h1": "V2Ray机场对比工具"
   },
   {
     "path": "/compare/v2ray-clash/",
@@ -519,7 +519,7 @@
     "canonical": "https://v2rayjichang.blog/download/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "V2Ray客户端下载中心"
+    "h1": "V2Ray下载中心：客户端官方下载"
   },
   {
     "path": "/download/ios/",
@@ -685,12 +685,12 @@
   },
   {
     "path": "/pricing/annual/",
-    "title": "V2Ray机场年付价格：年付套餐、折月成本与一次付清说明 | V2RAY机场推荐",
+    "title": "V2Ray年付机场：年付套餐价格、折月成本与一次付清说明 | V2RAY机场推荐",
     "description": "V2Ray机场年付套餐比较：列出20家机场全部年付套餐的年付总价、年付折月与每GB成本，说明年付需一次付清、不能按折月价按月购买，并对比月付连续12个月的成本。",
     "canonical": "https://v2rayjichang.blog/pricing/annual/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "V2Ray机场年付套餐比较"
+    "h1": "V2Ray年付机场套餐比较"
   },
   {
     "path": "/pricing/",
@@ -699,25 +699,25 @@
     "canonical": "https://v2rayjichang.blog/pricing/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "V2Ray机场套餐价格中心"
+    "h1": "V2Ray机场价格中心"
   },
   {
     "path": "/pricing/monthly/",
-    "title": "V2Ray机场月付价格：20家月付套餐与流量排序比较 | V2RAY机场推荐",
+    "title": "V2Ray月付机场：20家月付套餐价格与流量排序比较 | V2RAY机场推荐",
     "description": "V2Ray机场月付套餐比较：汇总20家机场全部月付周期套餐的月付价格、每月流量与每GB成本，可按价格、流量排序，并标注历史限时价。",
     "canonical": "https://v2rayjichang.blog/pricing/monthly/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "V2Ray机场月付套餐比较"
+    "h1": "V2Ray月付机场套餐比较"
   },
   {
     "path": "/pricing/pay-as-you-go/",
-    "title": "按量付费V2Ray机场：一次性流量包价格与每GB成本 | V2RAY机场推荐",
+    "title": "V2Ray按量付费机场：一次性流量包价格与每GB成本 | V2RAY机场推荐",
     "description": "按量付费V2Ray机场：汇总16家机场的一次性流量包价格、总流量与每GB成本，说明按量包与月付套餐的区别、适用人群与购买前注意事项。",
     "canonical": "https://v2rayjichang.blog/pricing/pay-as-you-go/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "按量付费V2Ray机场"
+    "h1": "V2Ray按量付费机场"
   },
   {
     "path": "/pricing/value/",
@@ -888,7 +888,7 @@
     "canonical": "https://v2rayjichang.blog/ranking/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "V2Ray机场编辑推荐榜"
+    "h1": "V2Ray机场排行：编辑推荐榜"
   },
   {
     "path": "/security/",
@@ -1000,12 +1000,12 @@
   },
   {
     "path": "/tools/protocol-checker/",
-    "title": "V2Ray协议兼容性检查：协议、传输与TLS/REALITY客户端对照 | V2RAY机场推荐",
+    "title": "V2Ray协议检测：协议、传输与TLS/REALITY客户端兼容性对照 | V2RAY机场推荐",
     "description": "V2Ray协议兼容性检查工具：选择VMess、VLESS、Trojan、Shadowsocks等协议，再选WebSocket、gRPC、XHTTP等传输方式与TLS、REALITY、XTLS Vision，逐个客户端查看官方文档是否写明支持，附文档来源。结果为文档层面，非连接测试。",
     "canonical": "https://v2rayjichang.blog/tools/protocol-checker/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "V2Ray协议兼容性检查"
+    "h1": "V2Ray协议检测：客户端兼容性检查"
   },
   {
     "path": "/tools/protocol-identifier/",
@@ -1023,7 +1023,7 @@
     "canonical": "https://v2rayjichang.blog/tools/traffic-calculator/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-03",
-    "h1": "V2Ray机场流量计算器"
+    "h1": "V2Ray流量计算器"
   },
   {
     "path": "/troubleshooting/connection/",

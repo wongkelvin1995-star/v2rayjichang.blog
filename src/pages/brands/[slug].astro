@@ -40,7 +40,7 @@ const discountText = b.coupon.discount ? `${Math.round(b.coupon.discount * 10)}�
 const description = `${b.displayName}机场资料（${b.checkedDate}）：${b.network.regions ? `${b.network.regions.replace(/，共.*$/, '')}节点，` : ''}${protoText ? `${protoText}协议，` : ''}最低月付${yuan(b.minMonthly.price)}，优惠码${b.coupon.code}${discountText ? `（${discountText}）` : ''}；${perms.length ? `订阅规则：${perms.map((p) => `${perms.length > 1 ? scopeText(p, plansAll) : ''}${p.import_permission === 'allowed' ? '支持第三方客户端' : p.import_permission === 'conditional' ? '可申请第三方订阅' : '使用官方客户端'}`).join('，')}` : '各系统 V2Ray 客户端下载'}${hasChart ? '，附节点延迟测试图' : ''}。`;
 const schema = [
   {
-    '@context': 'https://schema.org', '@type': 'Article', headline: `${b.displayName}机场资料`, description,
+    '@context': 'https://schema.org', '@type': 'Article', headline: `${b.name}机场资料`, description,
     inLanguage: 'zh-CN', datePublished: SITE.contentDate, dateModified: SITE.contentDate,
     author: { '@type': 'Person', name: SITE.author, url: abs('/about/') },
     publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url }, mainEntityOfPage: abs(`/brands/${b.slug}/`),
@@ -58,7 +58,7 @@ const schema = [
             <div class="monogram" aria-hidden="true" style="width:58px;height:58px;font-size:26px">{b.name.slice(0, 1)}</div>
             <div>
               <div class="kicker">站方展示顺序 #{String(b.order).padStart(2, '0')}{b.order === 1 ? ' · 首位推荐' : ''}</div>
-              <h1 style="margin:0">{b.displayName}机场资料</h1>
+              <h1 style="margin:0">{b.name}机场资料</h1>
               <div class="muted small">{b.englishName}{b.englishNameSource === 'pinyin' ? '（拼音）' : ''}{b.aliases.length ? ` · 别名：${b.aliases.join('、')}` : ''}</div>
             </div>
           </div>

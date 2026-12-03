@@ -15,11 +15,11 @@ const faq = [
 ];
 const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 ---
-<BaseLayout title="按量付费V2Ray机场：一次性流量包价格与每GB成本" description={`按量付费V2Ray机场：汇总${brandsWith.length}家机场的一次性流量包价格、总流量与每GB成本，说明按量包与月付套餐的区别、适用人群与购买前注意事项。`} crumbs={[{ name: '套餐价格', href: '/pricing/' }, { name: '按量付费', href: '/pricing/pay-as-you-go/' }]} schema={schema}>
+<BaseLayout title="V2Ray按量付费机场：一次性流量包价格与每GB成本" description={`按量付费V2Ray机场：汇总${brandsWith.length}家机场的一次性流量包价格、总流量与每GB成本，说明按量包与月付套餐的区别、适用人群与购买前注意事项。`} crumbs={[{ name: '套餐价格', href: '/pricing/' }, { name: '按量付费', href: '/pricing/pay-as-you-go/' }]} schema={schema}>
   <section class="section" style="padding-top:20px">
     <div class="wrap">
       <span class="eyebrow">Pay As You Go</span>
-      <h1>按量付费V2Ray机场</h1>
+      <h1>V2Ray按量付费机场</h1>
       <p class="muted" style="max-width:880px">按量付费在机场里通常以“一次性总量包”出现：一次购买固定流量，不按月重置。下表 {rows.length} 个流量包来自 {brandsWith.length} 家机场的历史公开档案（核实 2026-12-01），按每GB成本从低到高排列。</p>
       <div class="table-wrap">
         <table>

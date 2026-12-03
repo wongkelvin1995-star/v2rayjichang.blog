@@ -422,7 +422,7 @@
     "url": "/brands/flashleap/",
     "status": "published",
     "title": "闪跃机场怎么样：VLESS协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
-    "h1": "闪跃 FlashLeap机场资料",
+    "h1": "闪跃机场资料",
     "keywords": [
       "闪跃机场",
       "闪跃优惠码",
@@ -444,7 +444,7 @@
     "url": "/brands/flyv/",
     "status": "published",
     "title": "FLYV机场怎么样：Shadowsocks协议、套餐价格、优惠码与节点测速 | V2RAY机场推荐",
-    "h1": "FLYV（飞V）机场资料",
+    "h1": "FLYV机场资料",
     "keywords": [
       "FLYV机场",
       "FLYV优惠码",
@@ -499,7 +499,7 @@
     "url": "/brands/lightspeed/",
     "status": "published",
     "title": "光速云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
-    "h1": "光速云 LightSpeed机场资料",
+    "h1": "光速云机场资料",
     "keywords": [
       "光速云机场",
       "光速云优惠码",
@@ -532,7 +532,7 @@
     "url": "/brands/stardream/",
     "status": "published",
     "title": "星岛梦机场怎么样：Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
-    "h1": "星岛梦 StarDream机场资料",
+    "h1": "星岛梦机场资料",
     "keywords": [
       "星岛梦机场",
       "星岛梦优惠码",
@@ -554,7 +554,7 @@
     "url": "/brands/u1s1/",
     "status": "published",
     "title": "U1S1机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
-    "h1": "U1S1（有一说一）机场资料",
+    "h1": "U1S1机场资料",
     "keywords": [
       "U1S1机场",
       "U1S1优惠码",
@@ -565,7 +565,7 @@
     "url": "/brands/v2yun/",
     "status": "published",
     "title": "唯兔云机场怎么样：VLESS/Shadowsocks协议、套餐价格、优惠码与订阅规则 | V2RAY机场推荐",
-    "h1": "唯兔云（V2云）机场资料",
+    "h1": "唯兔云机场资料",
     "keywords": [
       "唯兔云机场",
       "唯兔云优惠码",
@@ -712,7 +712,7 @@
     "url": "/compare/",
     "status": "published",
     "title": "V2Ray机场对比工具：2至4家品牌价格、套餐与订阅权限比较 | V2RAY机场推荐",
-    "h1": "V2Ray机场多品牌对比工具",
+    "h1": "V2Ray机场对比工具",
     "keywords": [
       "V2Ray机场对比"
     ]
@@ -861,7 +861,7 @@
     "url": "/download/",
     "status": "published",
     "title": "V2Ray下载：Windows、Android、iOS、macOS、Linux客户端官方下载 | V2RAY机场推荐",
-    "h1": "V2Ray客户端下载中心",
+    "h1": "V2Ray下载中心：客户端官方下载",
     "keywords": [
       "V2Ray下载"
     ]
@@ -1040,7 +1040,7 @@
     "url": "/pricing/",
     "status": "published",
     "title": "V2Ray机场价格对比：20家套餐月付、年付与流量 | V2RAY机场推荐",
-    "h1": "V2Ray机场套餐价格中心",
+    "h1": "V2Ray机场价格中心",
     "keywords": [
       "V2Ray机场价格"
     ]
@@ -1048,8 +1048,8 @@
   {
     "url": "/pricing/annual/",
     "status": "published",
-    "title": "V2Ray机场年付价格：年付套餐、折月成本与一次付清说明 | V2RAY机场推荐",
-    "h1": "V2Ray机场年付套餐比较",
+    "title": "V2Ray年付机场：年付套餐价格、折月成本与一次付清说明 | V2RAY机场推荐",
+    "h1": "V2Ray年付机场套餐比较",
     "keywords": [
       "V2Ray年付机场"
     ]
@@ -1057,8 +1057,8 @@
   {
     "url": "/pricing/monthly/",
     "status": "published",
-    "title": "V2Ray机场月付价格：20家月付套餐与流量排序比较 | V2RAY机场推荐",
-    "h1": "V2Ray机场月付套餐比较",
+    "title": "V2Ray月付机场：20家月付套餐价格与流量排序比较 | V2RAY机场推荐",
+    "h1": "V2Ray月付机场套餐比较",
     "keywords": [
       "V2Ray月付机场"
     ]
@@ -1066,8 +1066,8 @@
   {
     "url": "/pricing/pay-as-you-go/",
     "status": "published",
-    "title": "按量付费V2Ray机场：一次性流量包价格与每GB成本 | V2RAY机场推荐",
-    "h1": "按量付费V2Ray机场",
+    "title": "V2Ray按量付费机场：一次性流量包价格与每GB成本 | V2RAY机场推荐",
+    "h1": "V2Ray按量付费机场",
     "keywords": [
       "V2Ray按量付费机场"
     ]
@@ -1260,7 +1260,7 @@
     "url": "/ranking/",
     "status": "published",
     "title": "V2Ray机场排行榜：20家编辑推荐顺序与选购理由 | V2RAY机场推荐",
-    "h1": "V2Ray机场编辑推荐榜",
+    "h1": "V2Ray机场排行：编辑推荐榜",
     "keywords": [
       "V2Ray机场排行"
     ]
@@ -1400,8 +1400,8 @@
   {
     "url": "/tools/protocol-checker/",
     "status": "published",
-    "title": "V2Ray协议兼容性检查：协议、传输与TLS/REALITY客户端对照 | V2RAY机场推荐",
-    "h1": "V2Ray协议兼容性检查",
+    "title": "V2Ray协议检测：协议、传输与TLS/REALITY客户端兼容性对照 | V2RAY机场推荐",
+    "h1": "V2Ray协议检测：客户端兼容性检查",
     "keywords": [
       "V2Ray协议检测"
     ]
@@ -1417,7 +1417,7 @@
     "url": "/tools/traffic-calculator/",
     "status": "published",
     "title": "V2Ray流量计算器：估算每月流量并比较每GB价格 | V2RAY机场推荐",
-    "h1": "V2Ray机场流量计算器",
+    "h1": "V2Ray流量计算器",
     "keywords": [
       "V2Ray流量计算"
     ]

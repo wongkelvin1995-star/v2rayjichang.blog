@@ -4,10 +4,10 @@ import SortableTable from '../../components/SortableTable.astro';
 import { yuan } from '../../utils/site';
 import { monthlyPlans, perGb, isLimited } from '../../utils/plans';
 ---
-<BaseLayout title="V2Ray机场月付价格：20家月付套餐与流量排序比较" description="V2Ray机场月付套餐比较：汇总20家机场全部月付周期套餐的月付价格、每月流量与每GB成本，可按价格、流量排序，并标注历史限时价。" crumbs={[{ name: '套餐价格', href: '/pricing/' }, { name: '月付套餐', href: '/pricing/monthly/' }]}>
+<BaseLayout title="V2Ray月付机场：20家月付套餐价格与流量排序比较" description="V2Ray机场月付套餐比较：汇总20家机场全部月付周期套餐的月付价格、每月流量与每GB成本，可按价格、流量排序，并标注历史限时价。" crumbs={[{ name: '套餐价格', href: '/pricing/' }, { name: '月付套餐', href: '/pricing/monthly/' }]}>
   <section class="section" style="padding-top:20px">
     <div class="wrap">
-      <h1>V2Ray机场月付套餐比较</h1>
+      <h1>V2Ray月付机场套餐比较</h1>
       <p class="muted" style="max-width:880px">共 {monthlyPlans.length} 个月付周期套餐。月付适合首次试用或用量不稳定的用户：先用一个月确认客户端、订阅与线路是否适合，再考虑长周期。价格为历史公开档案标价，未叠加优惠码；“起”为起价。点击表头可排序。</p>
       <SortableTable id="monthly-table">
         <table>
