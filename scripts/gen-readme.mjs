@@ -14,7 +14,7 @@ const perms = J('src/data/v2ray/package-permissions.json');
 const checked = brands[0].checkedDate;
 
 const PROTO = { vless: 'VLESS', vmess: 'VMess', trojan: 'Trojan', shadowsocks: 'Shadowsocks', hysteria2: 'Hysteria 2', tuic: 'TUIC' };
-const PERM = { allowed: '支持第三方客户端', conditional: '指定套餐可申请第三方订阅', official_client_only: '仅官方客户端', discouraged: '不推荐第三方导入' };
+const PERM = { allowed: '✅ 支持', conditional: '指定套餐可申请', official_client_only: '仅官方客户端', discouraged: '不推荐' };
 const esc = (s) => String(s ?? '—').replace(/\|/g, '\\|').replace(/\n/g, ' ');
 const yuan = (n) => (n == null ? '—' : `¥${Number(n).toFixed(2).replace(/\.?0+$/, '')}`);
 const disc = (b) => (b.coupon.discount ? `${Math.round(b.coupon.discount * 100) / 10}折` : '以结算页为准');
@@ -22,7 +22,9 @@ const permText = (slug) => {
   const ps = perms.filter((p) => p.airport_id === slug && p.publication_status === 'published');
   if (!ps.length) return '—';
   if (ps.length === 1) return PERM[ps[0].import_permission] ?? ps[0].import_permission;
-  return ps.map((p) => `${p.package_scope.length <= 3 ? p.package_scope.join('、') : '其他套餐'}：${PERM[p.import_permission]}`).join('；');
+  // 多条规则（灵动云）：只显示条件套餐，例如“破晓、凌霄可申请”；其余套餐为官方客户端，细节见资料页
+  const cond = ps.find((p) => p.import_permission === 'conditional');
+  return cond ? `${cond.package_scope.join('、')}可申请` : ps.map((p) => PERM[p.import_permission]).join(' / ');
 };
 
 // 构建产物里的真实 Title / Description（与线上一致）
@@ -80,13 +82,14 @@ md += `## ✈️ V2Ray 机场资料与注册入口（${brands.length} 家）\n\n
 md += `> - 序号是**编辑推荐顺序，不是测速或兼容性排名**。\n`;
 md += `> - 价格、协议、优惠码与订阅规则来自站长提供的品牌资料（核查日期 ${checked}），实付金额以结算页为准。\n`;
 md += `> - **注册链接为推广链接**，本站可能获得佣金（[推广披露](${SITE}/disclosure/)）。\n\n`;
-md += `| # | 机场 | 节点协议 | 最低月付 | 优惠码 | 第三方客户端 | 资料指南 | 注册 |\n|:-:|---|---|---|---|---|:-:|:-:|\n`;
+md += `| # | 机场 | 节点协议 | 最低月付 | 优惠码 | 第三方导入 | 资料指南 | 注册 |\n|:-:|---|---|---|---|---|:-:|:-:|\n`;
 for (const b of brands) {
   const proto = (b.protocols ?? []).map((p) => PROTO[p] ?? p).join(' / ') || '—';
   const reg = b.affiliate.status === 'active' ? `[注册 →](${b.affiliate.url})` : '暂停';
-  md += `| ${String(b.order).padStart(2, '0')} | **${esc(b.name)}**${b.englishName && b.englishName !== b.name ? `<br><sub>${esc(b.englishName)}</sub>` : ''} | ${esc(proto)} | ${yuan(b.minMonthly.price)} | \`${esc(b.coupon.code)}\` ${disc(b)} | ${esc(permText(b.slug))} | [${esc(b.name)}指南](${SITE}/brands/${b.slug}/) | ${reg} |\n`;
+  md += `| ${String(b.order).padStart(2, '0')} | **${esc(b.name)}** | ${esc(proto)} | ${yuan(b.minMonthly.price)} | \`${esc(b.coupon.code)}\`<br>${disc(b)} | ${esc(permText(b.slug))} | [指南](${SITE}/brands/${b.slug}/) | ${reg} |\n`;
 }
 md += `\n**注意**\n\n`;
+md += `- “第三方导入”指能否把订阅导入 v2rayN、Clash 等第三方客户端：“✅ 支持”“仅官方客户端”“不推荐”均来自品牌资料原文。灵动云只有破晓、凌霄可经客服领取第三方订阅，其余套餐使用官方客户端。\n`;
 md += `- 节点协议不等于客户端可导入。能否用 v2rayN 等第三方客户端，要看机场是否提供订阅以及订阅格式。\n`;
 md += `- 逐家规则可以在 [兼容性查询](${SITE}/compatibility/) 里核对。\n\n`;
 

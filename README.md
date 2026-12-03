@@ -42,31 +42,32 @@ V2Ray 是 Project V 的开源代理核心程序，由 V2Fly 社区维护（[v2fl
 > - 价格、协议、优惠码与订阅规则来自站长提供的品牌资料（核查日期 2026-12-03），实付金额以结算页为准。
 > - **注册链接为推广链接**，本站可能获得佣金（[推广披露](https://v2rayjichang.blog/disclosure/)）。
 
-| # | 机场 | 节点协议 | 最低月付 | 优惠码 | 第三方客户端 | 资料指南 | 注册 |
+| # | 机场 | 节点协议 | 最低月付 | 优惠码 | 第三方导入 | 资料指南 | 注册 |
 |:-:|---|---|---|---|---|:-:|:-:|
-| 01 | **灵动云**<br><sub>LingDongYun / LingDong Cloud</sub> | Shadowsocks | ¥20 | `ld888` 8折 | 破晓、凌霄：指定套餐可申请第三方订阅；其他套餐：仅官方客户端 | [灵动云指南](https://v2rayjichang.blog/brands/lingdongyun/) | [注册 →](https://varnexa.lingdongaff.com/#/?code=kvkETGFJ) |
-| 02 | **暮光加速**<br><sub>Twilight</sub> | VLESS | ¥20 | `mm88` 8折 | 不推荐第三方导入 | [暮光加速指南](https://v2rayjichang.blog/brands/twilight/) | [注册 →](https://varnexa.twilightaff.com/#/?code=8zm4oNsw) |
-| 03 | **微风网络**<br><sub>Breezenet</sub> | VLESS | ¥25 | `weifeng90` 9折 | 仅官方客户端 | [微风网络指南](https://v2rayjichang.blog/brands/breezenet/) | [注册 →](https://edp01.breezenetaff.com/#/?code=x2GbcDWz) |
-| 04 | **飞猫云**<br><sub>FlyCat Cloud</sub> | VLESS / Shadowsocks | ¥25 | `flycat888` 8折 | 支持第三方客户端 | [飞猫云指南](https://v2rayjichang.blog/brands/flycat/) | [注册 →](https://flycat1.flycatvipaff.cc/#/?code=N50J15HY) |
-| 05 | **大佬云**<br><sub>DalaoYun</sub> | VLESS | ¥19.99 | `dly888` 7折 | 不推荐第三方导入 | [大佬云指南](https://v2rayjichang.blog/brands/dalaoyun/) | [注册 →](https://a01vipaff.dalaoyunaff.com/#/?code=9xplPtHj) |
-| 06 | **隐形人**<br><sub>Invisible Network</sub> | VLESS | ¥24 | `yxr888` 8折 | 不推荐第三方导入 | [隐形人指南](https://v2rayjichang.blog/brands/invisible/) | [注册 →](https://varnexa.invisibleaff.com/#/?code=ZpUDThgK) |
-| 07 | **梯子云**<br><sub>LadderCloud</sub> | VLESS | ¥25 | `tzy888` 8折 | 支持第三方客户端 | [梯子云指南](https://v2rayjichang.blog/brands/laddercloud/) | [注册 →](https://tiziy01.ladderaff.com/#/?code=LGBPYVFE) |
-| 08 | **FLYV**<br><sub>FlyV</sub> | Shadowsocks | ¥25 | `fly20` 8折 | 仅官方客户端 | [FLYV指南](https://v2rayjichang.blog/brands/flyv/) | [注册 →](https://varnexa.flyvaff.com/#/?code=l8EXSlJz) |
-| 09 | **浪网**<br><sub>WaveNet</sub> | VLESS | ¥30 | `lw888` 8折 | 仅官方客户端 | [浪网指南](https://v2rayjichang.blog/brands/wavenet/) | [注册 →](https://varnexa.wavenetaff.com/#/?code=FYTbyfNp) |
-| 10 | **无忧连接**<br><sub>WorryFree</sub> | VLESS / Trojan / Hysteria 2 | ¥19 | `wuyou666` 8折 | 仅官方客户端 | [无忧连接指南](https://v2rayjichang.blog/brands/worryfree/) | [注册 →](https://wep01.worryfreeaff.com/#/?code=PQKobbDW) |
-| 11 | **Firefly** | VLESS | ¥25 | `firefly` 8折 | 仅官方客户端 | [Firefly指南](https://v2rayjichang.blog/brands/firefly/) | [注册 →](https://vip02.fireflyaff.com/#/?code=xoDD1QBg) |
-| 12 | **唯兔云**<br><sub>OnlyRabbit</sub> | VLESS / Shadowsocks | ¥19.9 | `rabbit` 9折 | 仅官方客户端 | [唯兔云指南](https://v2rayjichang.blog/brands/v2yun/) | [注册 →](https://fast.v2yunvipaff.com/#/?code=5K47xDoS) |
-| 13 | **灵猫网络**<br><sub>Civet</sub> | VLESS / Shadowsocks | ¥25 | `lingmao` 8折 | 仅官方客户端 | [灵猫网络指南](https://v2rayjichang.blog/brands/civet/) | [注册 →](https://vip02.civetaff.com/#/?code=hYsychWj) |
-| 14 | **全球云**<br><sub>Quanqiuyun</sub> | VLESS / Shadowsocks | ¥20 | `qq88` 8折 | 不推荐第三方导入 | [全球云指南](https://v2rayjichang.blog/brands/globalcloud/) | [注册 →](https://n3oplhjnm.quanqiugttt1.club/#/?code=DY5IJGU0) |
-| 15 | **跨界云**<br><sub>Kuajie</sub> | VLESS / Trojan / Shadowsocks | ¥20 | `kuajie` 8折 | 不推荐第三方导入 | [跨界云指南](https://v2rayjichang.blog/brands/kuajie/) | [注册 →](https://vip02.kuajieaff.com/#/?code=RRYaGiux) |
-| 16 | **闪跃**<br><sub>FlashLeap</sub> | VLESS | ¥24 | `shanyue` 8折 | 不推荐第三方导入 | [闪跃指南](https://v2rayjichang.blog/brands/flashleap/) | [注册 →](https://vip02.flashleapaff.com/#/?code=lD8lLXqy) |
-| 17 | **Sogo云**<br><sub>SOGO Cloud</sub> | VLESS / Shadowsocks | ¥25 | `SOGO10000` 9折 | 仅官方客户端 | [Sogo云指南](https://v2rayjichang.blog/brands/sogo/) | [注册 →](https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM) |
-| 18 | **星岛梦**<br><sub>StarDream</sub> | Shadowsocks | ¥25 | `nmw888` 9折 | 不推荐第三方导入 | [星岛梦指南](https://v2rayjichang.blog/brands/stardream/) | [注册 →](https://vip05.xdmaffvip.com/#/?code=hwCvKvoe) |
-| 19 | **光速云**<br><sub>LightSpeed</sub> | VLESS / Shadowsocks | ¥23 | `AMM` 8折 | 不推荐第三方导入 | [光速云指南](https://v2rayjichang.blog/brands/lightspeed/) | [注册 →](https://eszqd.guangzssytt.cyou/#/?code=nnRRD56A) |
-| 20 | **U1S1** | VLESS / Shadowsocks | ¥20 | `U1S1` 8折 | 不推荐第三方导入 | [U1S1指南](https://v2rayjichang.blog/brands/u1s1/) | [注册 →](https://pkdj7.vipaff.cc/#/?code=YChFoeTg) |
+| 01 | **灵动云** | Shadowsocks | ¥20 | `ld888`<br>8折 | 破晓、凌霄可申请 | [指南](https://v2rayjichang.blog/brands/lingdongyun/) | [注册 →](https://varnexa.lingdongaff.com/#/?code=kvkETGFJ) |
+| 02 | **暮光加速** | VLESS | ¥20 | `mm88`<br>8折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/twilight/) | [注册 →](https://varnexa.twilightaff.com/#/?code=8zm4oNsw) |
+| 03 | **微风网络** | VLESS | ¥25 | `weifeng90`<br>9折 | 仅官方客户端 | [指南](https://v2rayjichang.blog/brands/breezenet/) | [注册 →](https://edp01.breezenetaff.com/#/?code=x2GbcDWz) |
+| 04 | **飞猫云** | VLESS / Shadowsocks | ¥25 | `flycat888`<br>8折 | ✅ 支持 | [指南](https://v2rayjichang.blog/brands/flycat/) | [注册 →](https://flycat1.flycatvipaff.cc/#/?code=N50J15HY) |
+| 05 | **大佬云** | VLESS | ¥19.99 | `dly888`<br>7折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/dalaoyun/) | [注册 →](https://a01vipaff.dalaoyunaff.com/#/?code=9xplPtHj) |
+| 06 | **隐形人** | VLESS | ¥24 | `yxr888`<br>8折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/invisible/) | [注册 →](https://varnexa.invisibleaff.com/#/?code=ZpUDThgK) |
+| 07 | **梯子云** | VLESS | ¥25 | `tzy888`<br>8折 | ✅ 支持 | [指南](https://v2rayjichang.blog/brands/laddercloud/) | [注册 →](https://tiziy01.ladderaff.com/#/?code=LGBPYVFE) |
+| 08 | **FLYV** | Shadowsocks | ¥25 | `fly20`<br>8折 | 仅官方客户端 | [指南](https://v2rayjichang.blog/brands/flyv/) | [注册 →](https://varnexa.flyvaff.com/#/?code=l8EXSlJz) |
+| 09 | **浪网** | VLESS | ¥30 | `lw888`<br>8折 | 仅官方客户端 | [指南](https://v2rayjichang.blog/brands/wavenet/) | [注册 →](https://varnexa.wavenetaff.com/#/?code=FYTbyfNp) |
+| 10 | **无忧连接** | VLESS / Trojan / Hysteria 2 | ¥19 | `wuyou666`<br>8折 | 仅官方客户端 | [指南](https://v2rayjichang.blog/brands/worryfree/) | [注册 →](https://wep01.worryfreeaff.com/#/?code=PQKobbDW) |
+| 11 | **Firefly** | VLESS | ¥25 | `firefly`<br>8折 | 仅官方客户端 | [指南](https://v2rayjichang.blog/brands/firefly/) | [注册 →](https://vip02.fireflyaff.com/#/?code=xoDD1QBg) |
+| 12 | **唯兔云** | VLESS / Shadowsocks | ¥19.9 | `rabbit`<br>9折 | 仅官方客户端 | [指南](https://v2rayjichang.blog/brands/v2yun/) | [注册 →](https://fast.v2yunvipaff.com/#/?code=5K47xDoS) |
+| 13 | **灵猫网络** | VLESS / Shadowsocks | ¥25 | `lingmao`<br>8折 | 仅官方客户端 | [指南](https://v2rayjichang.blog/brands/civet/) | [注册 →](https://vip02.civetaff.com/#/?code=hYsychWj) |
+| 14 | **全球云** | VLESS / Shadowsocks | ¥20 | `qq88`<br>8折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/globalcloud/) | [注册 →](https://n3oplhjnm.quanqiugttt1.club/#/?code=DY5IJGU0) |
+| 15 | **跨界云** | VLESS / Trojan / Shadowsocks | ¥20 | `kuajie`<br>8折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/kuajie/) | [注册 →](https://vip02.kuajieaff.com/#/?code=RRYaGiux) |
+| 16 | **闪跃** | VLESS | ¥24 | `shanyue`<br>8折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/flashleap/) | [注册 →](https://vip02.flashleapaff.com/#/?code=lD8lLXqy) |
+| 17 | **Sogo云** | VLESS / Shadowsocks | ¥25 | `SOGO10000`<br>9折 | 仅官方客户端 | [指南](https://v2rayjichang.blog/brands/sogo/) | [注册 →](https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM) |
+| 18 | **星岛梦** | Shadowsocks | ¥25 | `nmw888`<br>9折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/stardream/) | [注册 →](https://vip05.xdmaffvip.com/#/?code=hwCvKvoe) |
+| 19 | **光速云** | VLESS / Shadowsocks | ¥23 | `AMM`<br>8折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/lightspeed/) | [注册 →](https://eszqd.guangzssytt.cyou/#/?code=nnRRD56A) |
+| 20 | **U1S1** | VLESS / Shadowsocks | ¥20 | `U1S1`<br>8折 | 不推荐 | [指南](https://v2rayjichang.blog/brands/u1s1/) | [注册 →](https://pkdj7.vipaff.cc/#/?code=YChFoeTg) |
 
 **注意**
 
+- “第三方导入”指能否把订阅导入 v2rayN、Clash 等第三方客户端：“✅ 支持”“仅官方客户端”“不推荐”均来自品牌资料原文。灵动云只有破晓、凌霄可经客服领取第三方订阅，其余套餐使用官方客户端。
 - 节点协议不等于客户端可导入。能否用 v2rayN 等第三方客户端，要看机场是否提供订阅以及订阅格式。
 - 逐家规则可以在 [兼容性查询](https://v2rayjichang.blog/compatibility/) 里核对。
 
