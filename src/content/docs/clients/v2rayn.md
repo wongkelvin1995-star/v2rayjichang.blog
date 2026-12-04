@@ -7,7 +7,7 @@ section: "clients"
 order: 1
 navLabel: "V2RayN"
 checkedDate: "2026-12-02"
-updated: "2026-12-02"
+updated: "2026-12-04"
 primaryKeyword: "v2rayN"
 secondaryKeywords: ["v2rayN是什么", "v2rayN怎么用", "v2rayN支持协议", "v2rayN内核", "v2rayN支持平台"]
 intent: "informational"
