@@ -1,6 +1,6 @@
 # BRAND_LINK_AUDIT · 推广链接审计
 
-> 由 `scripts/gen-docs.mjs` 根据站点数据自动生成（2026-12-03）。资料核查日期 2026-12-01；数据来源优先级：用户确认 > 最新 MD > 历史 MD > 公开资料。
+> 由 `scripts/gen-docs.mjs` 根据站点数据自动生成（2026-12-04）。资料核查日期 2026-12-01；数据来源优先级：用户确认 > 最新 MD > 历史 MD > 公开资料。
 > 链接检测时间：2026-12-02T09:50:34.626Z（scripts/check-links.mjs，单次 HTTP 请求，记录状态码、最终地址与页面标题）。
 
 所有推广链接保持用户提供的原样（不改大小写、参数与格式），统一 `rel="sponsored nofollow noopener noreferrer"`，并在按钮旁标注推广披露。

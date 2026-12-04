@@ -1,15 +1,15 @@
 ---
-title: "V2RayN 是什么：开发者、支持平台、内核与协议说明"
-description: "V2RayN（v2rayN）是 2dust 维护的开源桌面图形客户端，面向 Windows、Linux、macOS，支持 Xray、sing-box 等内核。本文按官方 README 与 Wiki 整理平台、内核、协议与许可证信息，核查日期 2026-12-02。"
-h1: "V2RayN 客户端是什么：平台、内核与协议全览"
+title: "v2rayN：下载、安装与使用教程，支持平台、内核与协议说明（2026）"
+description: "v2rayN 是 2dust 维护的开源桌面客户端，支持 Windows、Linux、macOS 与 Xray、sing-box 等内核。本页说明官方下载渠道、安装与使用三步入门，以及支持的平台、内核与协议，核查日期 2026-12-02。"
+h1: "v2rayN：下载、安装与使用入门，平台、内核与协议全览"
 path: "/clients/v2rayn/"
 section: "clients"
 order: 1
 navLabel: "V2RayN"
 checkedDate: "2026-12-02"
 updated: "2026-12-02"
-primaryKeyword: "V2RayN"
-secondaryKeywords: ["v2rayN是什么", "v2rayN支持协议", "v2rayN内核", "v2rayN支持平台"]
+primaryKeyword: "v2rayN"
+secondaryKeywords: ["v2rayN是什么", "v2rayN怎么用", "v2rayN支持协议", "v2rayN内核", "v2rayN支持平台"]
 intent: "informational"
 references:
   - title: "2dust/v2rayN · GitHub 仓库 README"
@@ -49,6 +49,16 @@ V2RayN（仓库名 v2rayN）是 GitHub 用户 2dust 维护的开源桌面客户�
 理解 V2RayN 的关键在于“分层”：V2RayN 负责界面、订阅管理、路由规则、系统代理和 DNS 设置，而真正完成协议握手、加密和转发的是它调用的内核程序。所以讨论“V2RayN 支持什么”，其实要分成两问——界面能识别什么配置，内核能跑通什么协议。
 
 名称里带 V2Ray，并不表示它隶属于 V2Ray 项目。V2Ray 的发展脉络可阅读 [V2Ray 是什么](/v2ray/)，两个主要内核的区别见 [V2Ray 与 Xray 对比](/compare/v2ray-xray/)。本站与 2dust、V2Fly、Project X 均无任何官方关系。
+
+## v2rayN 快速上手：下载、安装与使用
+
+| 步骤 | 做什么 | 详细说明 |
+| --- | --- | --- |
+| 1. 下载 | 只从官方 GitHub 仓库 2dust/v2rayN 的 Releases 页面下载，按系统（Windows 10+、macOS 13.6+、Linux）和 CPU 架构选择安装包；本站不托管安装包 | [v2rayN下载](/clients/v2rayn/download/) |
+| 2. 安装 | 解压或安装后运行；建议先用 GPG 签名校验文件，再首次启动 | [v2rayN下载 · 校验与便携版](/clients/v2rayn/download/) |
+| 3. 使用 | 添加并更新订阅 → 选择节点 → 开启系统代理；需要全局接管时再考虑 TUN 模式 | [v2rayN使用教程](/clients/v2rayn/guide/) |
+
+v2rayN 本身不带节点。导入前先确认服务商是否开放第三方订阅、订阅是不是分享链接格式，否则即使安装成功也无法连接。下面几节说明它支持的平台、内核和协议，帮你判断手上的节点能不能用。
 
 ## 开发者与许可证
 
@@ -112,7 +122,13 @@ Xray-core 的 README 在 Windows、macOS、Linux 图形客户端栏目里都列�
 
 ## 与服务商订阅的关系
 
-V2RayN 不提供任何节点。能否把某家服务商的订阅导入 V2RayN，取决于对方是否开放第三方订阅、给出的是哪种格式。本站目前唯一可公开的品牌规则是：[灵动云](/brands/lingdongyun/) 的破晓、凌霄套餐可联系客服领取第三方订阅配置，格式在领取时由客服说明；其他套餐使用官方客户端。其余品牌的兼容资料以 [兼容性查询中心](/compatibility/) 公布的核查结果为准。
+V2RayN 不提供任何节点。能否把某家服务商的订阅导入 V2RayN，取决于对方是否开放第三方订阅、给出的是哪种格式。按本站收录的品牌资料（2026-12-03）：
+
+- [灵动云](/brands/lingdongyun/) 的破晓、凌霄套餐可联系客服领取第三方订阅配置，格式在领取时由客服说明；其他套餐使用官方客户端。
+- [飞猫云](/brands/flycat/)、[梯子云](/brands/laddercloud/) 的资料写明支持第三方客户端导入，但列出的客户端里没有 v2rayN，导入前请先确认订阅格式。
+- 其余品牌的资料写明使用官方客户端或不推荐第三方导入。
+
+逐家规则以 [兼容性查询中心](/compatibility/) 为准。
 
 ## 延伸阅读
 

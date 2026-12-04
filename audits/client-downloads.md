@@ -1,6 +1,6 @@
 # 客户端下载核查（client-downloads）
 
-> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-03），不发布到网站。
+> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-04），不发布到网站。
 > 数据来自 GitHub REST API（repos + releases/latest）与 iTunes Lookup API，抓取时间 2026-12-02T14:59:35.838Z。
 
 ## 白名单来源

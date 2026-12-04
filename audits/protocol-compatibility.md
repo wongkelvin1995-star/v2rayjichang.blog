@@ -1,6 +1,6 @@
 # 协议兼容性（protocol-compatibility）
 
-> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-03），不发布到网站。
+> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-04），不发布到网站。
 > 客户端列为第 2 级证据（官方文档），✓ 表示文档声明支持；空白表示未收录说明，不计为支持。
 
 | 客户端 | vmess | vless | trojan | shadowsocks | shadowsocks-2022 | hysteria2 | tuic | wireguard | tcp | websocket | grpc | httpupgrade | xhttp | tls | reality | xtls-vision | share-link | base64-subscription | clash-yaml | sing-box-json |

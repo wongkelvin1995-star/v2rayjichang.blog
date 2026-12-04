@@ -1,6 +1,6 @@
 # 内容质量（content-quality）
 
-> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-03），不发布到网站。
+> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-04），不发布到网站。
 > 汉字数只统计正文中的汉字（不含 frontmatter 与代码块）。
 
 | 页面 | 汉字数 | FAQ | 参考来源 | H2 数 | 违禁词 |
@@ -8,7 +8,7 @@
 | /clients/shadowrocket/ | 1030 | 5 | 3 | 6 | — |
 | /clients/v2rayn/download/ | 1025 | 5 | 4 | 6 | — |
 | /clients/v2rayn/guide/ | 1191 | 5 | 4 | 8 | — |
-| /clients/v2rayn/ | 1280 | 6 | 5 | 10 | — |
+| /clients/v2rayn/ | 1530 | 6 | 5 | 11 | — |
 | /clients/v2rayng/download/ | 1016 | 5 | 4 | 8 | — |
 | /clients/v2rayng/guide/ | 1015 | 5 | 4 | 8 | — |
 | /clients/v2rayng/ | 1176 | 5 | 5 | 9 | — |

@@ -334,12 +334,12 @@
   },
   {
     "path": "/clients/v2rayn/",
-    "title": "V2RayN 是什么：开发者、支持平台、内核与协议说明 | V2RAY机场推荐",
-    "description": "V2RayN（v2rayN）是 2dust 维护的开源桌面图形客户端，面向 Windows、Linux、macOS，支持 Xray、sing-box 等内核。本文按官方 README 与 Wiki 整理平台、内核、协议与许可证信息，核查日期 2026-12-02。",
+    "title": "v2rayN：下载、安装与使用教程，支持平台、内核与协议说明（2026） | V2RAY机场推荐",
+    "description": "v2rayN 是 2dust 维护的开源桌面客户端，支持 Windows、Linux、macOS 与 Xray、sing-box 等内核。本页说明官方下载渠道、安装与使用三步入门，以及支持的平台、内核与协议，核查日期 2026-12-02。",
     "canonical": "https://v2rayjichang.blog/clients/v2rayn/",
     "robots": "index, follow, max-image-preview:large",
     "lastmod": "2026-12-02",
-    "h1": "V2RayN 客户端是什么：平台、内核与协议全览"
+    "h1": "v2rayN：下载、安装与使用入门，平台、内核与协议全览"
   },
   {
     "path": "/clients/v2rayng/download/",

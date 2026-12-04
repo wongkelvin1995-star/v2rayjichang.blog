@@ -1,6 +1,6 @@
 # 最终验收（final-acceptance）
 
-> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-03），不发布到网站。
+> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-04），不发布到网站。
 > 依据 reports/seo-audit.json、reports/e2e.json 与单元测试。
 
 | 类别 | 检查 | 结果 |

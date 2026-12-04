@@ -1,6 +1,6 @@
 # 机场套餐权限（airport-package-permissions）
 
-> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-03），不发布到网站。
+> 内部审计文件，由 `scripts/gen-audits.mjs` 生成（2026-12-04），不发布到网站。
 > 只有 publication_status = published 的记录出现在前台。
 
 | # | 机场 | 套餐范围 | 导入权限 | 条件 | 核查层级 | 发布状态 |
