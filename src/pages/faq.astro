@@ -19,8 +19,8 @@ const schema = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEnti
         <section style="margin-bottom:30px" aria-labelledby={`cat-${c}`}>
           <h2 id={`cat-${c}`}>{CAT[c]}</h2>
           <div class="faq-list">
-            {general.filter((g) => g.category === c).map((f, i) => (
-              <details id={f.id} open={i === 0}>
+            {general.filter((g) => g.category === c).map((f) => (
+              <details id={f.id} open>
                 <summary>{f.q}</summary>
                 <div class="ans">
                   {f.a}

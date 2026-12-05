@@ -312,7 +312,7 @@ const schema = [
     <div class="wrap grid home-faq">
       <div>
         <h2 id="faq-h">V2Ray机场常见问题</h2>
-        <FaqList items={homeFaq} open={1} />
+        <FaqList items={homeFaq} />
         <p class="small" style="margin-top:12px"><a href="/faq/">查看全部 {general.length} 条问答 →</a></p>
         <h3 style="margin-top:28px">专题文章</h3>
         <ul class="small">{articles.map((a) => <li><a href={`/articles/${a.slug}/`}>{a.frontmatter.h1}</a> <span class="muted xs">{GROUPS[a.frontmatter.group]}</span></li>)}</ul>

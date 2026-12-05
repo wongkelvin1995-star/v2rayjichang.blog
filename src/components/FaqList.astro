@@ -1,11 +1,12 @@
 ---
 import type { Faq } from '../utils/content';
-interface Props { items: Faq[]; open?: number }
-const { items, open = 0 } = Astro.props;
+// 常见问题默认全部展开（答案直接可见，便于阅读与搜索引擎抓取）；访客仍可点击收起
+interface Props { items: Faq[] }
+const { items } = Astro.props;
 ---
 <div class="faq-list">
-  {items.map((f, i) => (
-    <details open={i < open}>
+  {items.map((f) => (
+    <details open>
       <summary>{f.q}</summary>
       <div class="ans">{f.a}</div>
     </details>
